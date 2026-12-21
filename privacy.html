@@ -9,7 +9,7 @@
     --bg: #ffffff;
     --text: #1c1c1e;
     --muted: #6c6c70;
-    --accent: #009b00;
+    --accent: #00752b;
   }
   @media (prefers-color-scheme: dark) {
     :root {
@@ -30,8 +30,9 @@
   h2 { font-size: 20px; margin: 32px 0 8px; }
   p, li { margin: 0 0 10px; }
   ul { padding-left: 22px; }
+  li + li { margin-top: 12px; }
   .muted { color: var(--muted); font-size: 15px; }
-  a { color: var(--accent); }
+  a { color: var(--accent); overflow-wrap: anywhere; }
 </style>
 </head>
 <body>
@@ -39,65 +40,79 @@
 
 <article>
   <h1>InGym Privacy Policy</h1>
-  <p class="muted">Effective November 29, 2026</p>
+  <p class="muted">Effective <time datetime="2026-12-22">December 22, 2026</time></p>
 
-  <h2>Summary</h2>
-  <p>InGym is a diary for workouts, food and body measurements. All your data stays on your device and in your personal iCloud. The developer has no access to it: the app has no server, no accounts, no ads, no analytics and no tracking.</p>
+  <h2>Where your data goes</h2>
+  <p>InGym stores your diary on your devices. You don’t need an InGym account. I’m Viktor Baranov, the developer of InGym. I don’t run a server for your diary or have access to your private iCloud backups. InGym has no ads, analytics or tracking.</p>
+  <p>Features vary by device and app version. You decide whether to connect Apple Health, back up your diary to iCloud, share a file or send me an email.</p>
 
-  <h2>Data the app stores</h2>
+  <h2>What InGym saves on your device</h2>
   <ul>
-    <li>Workouts, sets, programs, your own exercises and equipment.</li>
-    <li>Food diary, your own foods and water intake.</li>
-    <li>Body measurements and progress photos.</li>
-    <li>Reminders and app settings.</li>
+    <li><strong>Training.</strong> InGym uses your workouts, sets, effort ratings, notes, programs, equipment and training locations to plan sessions and track progress. It compares workouts to show trends, estimate when you might reach a goal and help you test changes to exercise order or rest times. You can name a training location and list its equipment. InGym doesn’t use GPS.</li>
+    <li><strong>Personal plan.</strong> Your answers about age, sex, experience, goals, schedule and health restrictions help InGym select exercises and adjust your plan. Restrictions can include joint or back problems, high blood pressure and pregnancy.</li>
+    <li><strong>Nutrition.</strong> InGym uses your food and water diary, nutrition targets, recipes, food preferences and pantry to suggest meals, adjust portions and build menus and shopping lists. It also saves your shopping list changes.</li>
+    <li><strong>Measurements and photos.</strong> You can record height, weight, body measurements, body fat, muscle mass and progress photos to follow changes over time. InGym can use your recorded weight for goals based on body weight.</li>
   </ul>
-  <p>This data is stored on the device only and is not sent to the developer.</p>
+  <p>InGym also saves your settings, reminders and import history. It makes training suggestions, progress estimates and meal plans on your device.</p>
 
-  <h2>iCloud copy</h2>
-  <p>When you ask for it, and optionally once a day automatically, the app saves a copy of your data to your iCloud Drive (the app's folder). Apple stores it under your iCloud account terms. The developer has no access to it.</p>
-  <p>You can also save the same copy as one file, or export your workout log as CSV, JSON or PDF. The file is made on the device and goes only where you choose in the system share sheet (for example, Mail or Files). Restoring from a file reads only the file you pick.</p>
-
-  <h2>Apple Health (HealthKit)</h2>
-  <p>With your permission the app writes to Health:</p>
+  <h2>Apple Health and Apple Watch</h2>
+  <p>You choose which types of data InGym can read from or write to Apple Health through HealthKit.</p>
   <ul>
-    <li>height, weight and body mass index from measurements;</li>
-    <li>energy, protein, fat, carbohydrates and water from the food diary;</li>
-    <li>a strength workout with heart rate and active energy — the InGym Apple Watch app, while a workout runs on the iPhone (can be turned off in the app settings: "Record workouts on Apple Watch");</li>
-    <li>only if you turn on "Save workouts and body composition" in the app settings: a finished strength workout (start and end time) that no watch or other app recorded, and waist circumference and body fat percentage from measurements.</li>
+    <li>InGym can read your biological sex to choose exercise photos. You can change that choice in the app.</li>
+    <li>InGym can read workouts, heart rate and active energy to show your workout results. On Apple Watch, it can also read resting energy to show total calories and your Activity rings for the day.</li>
+    <li>If you turn on “Show workouts from Health”, you can see other apps’ workouts, distance and active energy in the log. InGym doesn’t copy these workouts into its own diary.</li>
+    <li>If you turn on “Take weight from Health”, InGym saves weight readings from scales or other apps in your measurements for days without a weight entry. If you delete an imported reading, InGym keeps a local record of the date to avoid importing it again.</li>
+    <li>InGym can write height, weight, body mass index, dietary energy, protein, fat, carbohydrates and water to Health. With “Save workouts and body composition” on, it can also write waist circumference, body fat percentage and completed strength workouts that a watch or another app hasn’t recorded.</li>
   </ul>
-  <p>The app reads from Health:</p>
+  <p>Your iPhone and paired Apple Watch exchange workout plans, sets, timer updates and progress. You can send a workout to your watch in advance and train without your phone. The watch keeps unsent sets and sends them to your iPhone when it reconnects. If you enable automatic recording and grant Health access, the watch saves the strength workout, heart rate and active energy in Health.</p>
+  <p>InGym doesn’t use Health data for advertising, marketing or tracking. A workout image you choose to share can show heart rate and calories. A backup file you create can contain weight from Health.</p>
+  <p>To change permissions, open Health, go to your profile, choose Apps under Privacy and select InGym. Revoking access stops future access to the types you turn off. It doesn’t erase earlier entries. Apple handles <a href="https://support.apple.com/en-us/108779">Health data and its iCloud sync</a> separately from InGym backups.</p>
+
+  <h2>Backups and exports</h2>
+  <p><strong>InGym backup in iCloud.</strong> You can save a backup to your personal iCloud Drive. If you turn on automatic backups, InGym checks when you open the app. It tries to make a backup if you haven’t had a successful automatic backup in the past 24 hours. Apple stores these backups under your Apple Account.</p>
+  <p>The iCloud backup includes your workout log, programs, custom exercises and equipment, food and water records, measurements you entered yourself and photos, including progress photos. InGym leaves out weight, heart rate and energy readings from Health. It also leaves out your personal plan questionnaire, exercise goals, meal plans, pantry and shopping list.</p>
+  <p><strong>Backup file.</strong> A file you save yourself can contain more information, including weight imported from Health, personal plan answers and drafts, coach assignments, goals and comparison results, recipe ingredients, menus, pantry items, shopping list changes and import history. Choose a destination you trust. Anyone with access to the file may be able to read these details.</p>
+  <p>You can also export your workout log as CSV, JSON or PDF. InGym prepares exports on your device. You choose where to save or send them.</p>
+
+  <h2>Camera, photos and imports</h2>
+  <p>You can take or select photos for exercises, equipment, program covers and your progress diary. InGym keeps these images in the app. If you enable saving progress photos to your photo library, InGym also saves pictures you take for that diary to Photos. You can change camera and photo permissions in your device settings.</p>
+  <p>InGym can read workout notes from a photo or PDF and nutrition information from a product label. It recognizes text on your device. You can also paste a plan, import a program or a CSV file of past workouts, or restore a backup from a file you select. InGym doesn’t send these materials to me or to an online recognition service.</p>
+
+  <h2>What you choose to share</h2>
   <ul>
-    <li>your biological sex, to choose male or female exercise photos (you can change this choice in the app settings);</li>
-    <li>workouts, heart rate and active energy, if you allow it, to show the heart rate and calories of a workout recorded by your watch in the workout summary and the journal, and on Apple Watch during the workout;</li>
-    <li>on Apple Watch during a workout, if you allow it: resting energy (to show total calories) and today's Activity rings (Move, Exercise, Stand).</li>
-    <li>only if you turn on "Show workouts from Health" in the app settings: workouts of other apps with their distance and active energy, to show them under the day in the journal.</li>
-    <li>only if you turn on "Take weight from Health" in the app settings: body weight recorded by scales and other apps, to save it as the weight of that day in your measurements, on days that have no weight yet.</li>
+    <li><strong>Workout images.</strong> You can take a selfie or create a card with workout results. Some layouts include average heart rate and calories from Health. Check the preview before saving or sending it. The Instagram button saves the image to Photos, copies the InGym App Store link to your clipboard and opens the image in Instagram. You decide whether to post it.</li>
+    <li><strong>Programs and reports.</strong> A shared program can include exercises, descriptions, notes and planned sets. You can send a coach your workout results, goals or a comparison of sessions. Review any personal details you’ve entered before sharing.</li>
+    <li><strong>Shopping lists.</strong> A shared list shows product names and quantities. It also shows which items you’ve marked as bought or already at home.</li>
   </ul>
-  <p>Health data never leaves the device, is not shared with third parties, is not used for advertising or marketing and is not included in the app's iCloud copy. Weight taken from Health is kept with your measurements on the device and is left out of the iCloud copy; it is included only in a copy you save as a file yourself. You can revoke access at any time in Settings → Health → Data Access &amp; Devices → InGym.</p>
+  <p>You choose the app or recipient. The service you use handles what you send under its own privacy policy. Deleting the original in InGym won’t remove a copy someone else received.</p>
 
-  <h2>Camera and photos</h2>
-  <p>The camera and the photo library are used only when you add a photo of an exercise, equipment, a program cover or a progress photo, and when you bring a workout over from a photo of the notes. Photos are stored in the app. A photo of workout notes is read on the device itself; it is not sent anywhere or saved. If "Save photo diary images to the photo library" is on in the app settings, progress photos taken with the camera are also saved to your photo library. The workout image and text from "Share" are made on the device and go only where you choose in the system share sheet (for example, "Save Image" or a messenger).</p>
+  <h2>Notifications, widgets and Siri</h2>
+  <p>InGym schedules reminders and rest alerts on your device. Notifications, widgets, the watch face and Live Activities may show your schedule, current exercise, timers or weekly progress, including on a locked screen. You can remove widgets and change notification previews and Live Activity settings on your device.</p>
+  <p>You can use Siri or Shortcuts to start a workout, set a rest timer or log your weight. Apple processes Siri requests according to your device settings. InGym saves the weight you provide and can write it to Health with your permission.</p>
 
-  <h2>Notifications</h2>
-  <p>Reminders and the rest timer use local notifications created on the device; nothing is sent anywhere.</p>
+  <h2>Purchases</h2>
+  <p>Apple processes subscriptions and one-time purchases through the App Store. InGym checks the product, purchase status, subscription expiry and renewal status to provide access and show your plan. It can also check when you first downloaded the app to determine which features you keep from earlier versions. I don’t receive your payment card details. You can manage subscriptions in your Apple Account settings.</p>
 
-  <h2>Purchases and subscription</h2>
-  <p>The "InGym Premium" subscription and one-time purchases are processed by Apple through the App Store. The app receives only a confirmation that a purchase is active. Payment details are not available to the app or the developer. You can manage or cancel the subscription in your Apple ID settings or in the app: More → Purchases → Manage Subscription.</p>
+  <h2>Support and email</h2>
+  <p>If you email me, I receive your email address and the message and attachments you send. I use them to answer your questions and investigate problems.</p>
+  <p>The standard contact form prepares a draft with the app version and build, device model, system version, language, region, units and purchase or demo status. It may include workout and program counts, whether you imported an older diary and an error message. You can edit or remove these details before sending.</p>
+  <p>The separate “Need help?” form lets you choose whether to include the app version and where the problem occurred. Neither form automatically sends a message or attaches your diary.</p>
+  <p>Your email may remain in my support mailbox after I reply so I can follow up on the same issue. Removing InGym doesn’t delete emails. To request deletion of a conversation, email <a href="mailto:ingym.support@gmail.com">ingym.support@gmail.com</a> and identify the message or thread.</p>
 
-  <h2>Links and feedback</h2>
-  <p>Tell a Friend, Rate the App and Contact Developer open system screens, the App Store or Mail, where the rules of those services apply. An email to the developer contains what you write and a few lines that help us answer: the app version, the device model (for example, iPhone18,1) and the iOS version, the app language, region and units, whether you have Premium or other purchases, the number of your workouts and programs, and whether your data was moved from an older version of the app. If you open it from an error screen, it also contains the text of that error. All of this is visible in the email, and you can remove it before sending.</p>
+  <h2>How to delete your data</h2>
+  <p>Your saved entries stay on your device until you delete them, replace your diary by restoring a backup or delete the app. I can’t view or erase your local diary or private backups for you.</p>
+  <ul>
+    <li>To remove workouts and sets for a date range, go to More → Settings → Delete Workouts. InGym also requests removal of the corresponding workouts it recorded on that iPhone in Health. This doesn’t remove workouts recorded by Apple Watch or other apps.</li>
+    <li>To remove local app data, delete InGym from each device where you use it. Delete any remaining Health entries in Health and saved images in Photos.</li>
+    <li>To stop new automatic backups, turn off “Automatic iCloud backup” in InGym settings. An existing manual backup can still contain deleted entries. Remove backups separately in <a href="https://support.apple.com/en-us/108922">iCloud storage settings</a> and delete exported files wherever you saved them.</li>
+  </ul>
 
   <h2>Children</h2>
-  <p>The app is not directed to children under 13 and does not knowingly collect data about them.</p>
+  <p>InGym is not directed to children under 13. I don’t knowingly collect personal information from children under 13.</p>
 
-  <h2>Deleting data</h2>
-  <p>To delete all data, delete the app from the device. The iCloud copy can be deleted in Settings → your name → iCloud → Manage Storage. Data the app saved to Health stays there after the app is deleted; you can delete it in the Health app.</p>
-
-  <h2>Changes</h2>
-  <p>If this policy changes, the new version will be published on this page with a new date.</p>
-
-  <h2>Contact</h2>
-  <p>Privacy questions: <a href="mailto:ingym.support@gmail.com">ingym.support@gmail.com</a></p>
+  <h2>This page and policy updates</h2>
+  <p>GitHub Pages hosts this policy. When you visit this page, <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub logs your IP address for security</a>. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> for details. Apple’s services follow the <a href="https://www.apple.com/legal/privacy/en-ww/">Apple Privacy Policy</a>.</p>
+  <p>I’ll publish any updates here with a new effective date. For privacy questions or requests, contact me at <a href="mailto:ingym.support@gmail.com">ingym.support@gmail.com</a>.</p>
 </article>
 
 </main>
