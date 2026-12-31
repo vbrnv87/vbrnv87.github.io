@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="AdBlocker works in Safari on iPhone and iPad. You can block ads, update filters and add sites one at a time for free. No account is needed.">
+  <link rel="canonical" href="https://vbrnv87.github.io/adblocker/">
+  <title>AdBlocker support</title>
+  <style>
+    :root { color-scheme:light dark; --paper:#f9fbf5; --ink:#16231e; --body:#263a32; --note:#46564f; --link:#236520; --line:#d3ddce; --soft:#eaf4df; }
+    @media (prefers-color-scheme:dark) {
+      :root { --paper:#090d0f; --ink:#f1f6ed; --body:#dce7e1; --note:#b6c4bd; --link:#a5d94f; --line:#31443c; --soft:#182823; }
+    }
+    * { box-sizing:border-box }
+    body { margin:0; color:var(--body); background:var(--paper); font:1.0625rem/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; -webkit-text-size-adjust:100%; overflow-wrap:anywhere; }
+    main { max-width:45rem; margin:auto; padding:clamp(2rem,6vw,4.7rem) clamp(1.25rem,4vw,2rem) 4rem; }
+    h1,h2 { color:var(--ink); line-height:1.16; text-wrap:balance; }
+    h1 { font-size:clamp(2.2rem,6vw,3rem); margin:.6rem 0; letter-spacing:-.025em; }
+    h2 { font-size:1.4rem; letter-spacing:-.012em; margin:2.1rem 0 .65rem; }
+    p { margin:0 0 .9rem; }
+    a { color:var(--link); text-underline-offset:.18em; }
+    a:focus-visible { outline:3px solid currentColor; outline-offset:3px; }
+    .brand { display:flex; align-items:center; gap:.68rem; color:var(--ink); font-size:1.25rem; font-weight:650; }
+    .brand { margin-right:auto; letter-spacing:-.03em; }
+    .mark { width:1.75rem; height:1.75rem; flex-shrink:0; }
+    nav, .links { display:flex; flex-wrap:wrap; align-items:center; gap:.75rem 1.15rem; }
+    nav { padding-bottom:1.45rem; border-bottom:1px solid var(--line); margin-bottom:1.8rem; }
+    nav a, .links a { padding-block:.5rem; }
+    article:focus { outline:none; }
+    article { display:none; }
+    #en, article:target { display:block; }
+    article:target ~ #en { display:none; }
+    details { margin:0; }
+    summary { cursor:pointer; padding-block:.5rem; color:var(--link); }
+    summary:focus-visible { outline:3px solid currentColor; outline-offset:3px; }
+    .languages { display:grid; grid-template-columns:repeat(auto-fit,minmax(11.5rem,1fr)); gap:.125rem .875rem; padding:.75rem 1rem; border-radius:.75rem; background:var(--soft); }
+    .languages a { padding:.375rem 0; }
+    details[open] { width:100%; }
+    .summary a { display:inline-block; text-underline-offset:.2em; }
+    .summary p:last-child { margin-bottom:0; }
+    @media print { nav, .links { display:none; } }
+    .meta,footer { font-size:.94rem; color:var(--note); }
+    .meta { text-wrap:balance; }
+    .summary { margin:1.65rem 0; padding:1.15rem 1.3rem; color:var(--ink); background:var(--soft); border-radius:1rem; }
+    footer { border-top:1px solid var(--line); margin-top:2rem; padding-top:1.25rem; }
+    @media print { h1,h2 { break-after:avoid } body { background:white; color:black; font-size:11pt } main { padding:0 } }
+    article { scroll-margin-block-start:clamp(2rem,6vw,4.7rem); }
+    .languages { grid-template-columns:repeat(auto-fit,minmax(min(100%,11.5rem),1fr)); }
+    .brand { text-decoration:none; }
+    .mark { width:2.1rem; height:2.1rem; }
+    .summary a { font-weight:600; }
+    .links { margin-bottom:.8rem; }
+    .lede { color:var(--note); margin-top:.85rem; }
+    @media (max-width:38rem) { .brand { flex-basis:100%; } nav { gap:.3rem 1rem; } }
+  </style>
+</head>
+<body>
+<main>
+  <article id="ru" lang="ru" tabindex="-1" data-title="Поддержка AdBlocker">
+    <nav aria-label="Навигация по странице">
+      <a class="brand" href="./#ru"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="leaf-ru" x1="20%" y1="15%" x2="74%" y2="95%"><stop stop-color="#f6ff26"/><stop offset=".47" stop-color="#8ef500"/><stop offset="1" stop-color="#00b928"/></linearGradient></defs><rect width="64" height="64" rx="17" fill="#061f0b"/><path d="M30 5.3Q32 4 34 5.3C49 15 52 10 54 16L30.4 36.2Q29.9 36.6 29.3 36.1L21.5 28.7Q20 27.5 18.5 28.8L16.7 30.3Q15.3 32 16.8 33.4L27.4 44Q29.6 45.7 31.7 43.9L54.3 23C55 40 47 50 34 58Q32 59.3 29.3 58C14 49 8 38 9.3 17Q9.7 13.7 13 12.8Q23 10 30 5.3Z" fill="url(#leaf-ru)"/></svg>AdBlocker</a>
+      <a href="privacy.html#ru">Политика конфиденциальности</a>
+      <details>
+        <summary>Язык · Русский</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Поддержка AdBlocker</h1>
+    <p class="meta">iPhone · iPad · AdBlocker 2.0</p>
+    <p class="lede">AdBlocker работает в Safari на iPhone и iPad. Блокировать рекламу, обновлять фильтры и добавлять сайты по одному можно бесплатно. Регистрация не нужна.</p>
+    <div class="summary">
+      <p><strong>Написать в поддержку</strong> · <a href="mailto:adspornblock@gmail.com">adspornblock@gmail.com</a></p>
+      <p>Опишите, что вы нажали, чего ожидали и что произошло. Укажите модель устройства, версии AdBlocker и iOS или iPadOS. Не присылайте личные списки сайтов, историю просмотра, пароли и платёжные данные.</p>
+    </div>
+
+    <section>
+      <h2>Как убрать рекламу в Safari?</h2>
+      <p>На вкладке «Защита» нажмите «Убрать рекламу бесплатно». Если пропустили настройку, включите переключатель «Блокировка рекламы».</p>
+      <p>Когда появится подсказка, нажмите «Открыть Настройки». Если открылся главный экран Настроек, перейдите в «Приложения» → Safari → «Расширения». Выберите «AdBlocker — Реклама». Включите «Использование расширения». Для блокировки рекламы достаточно этого расширения.</p>
+      <p>Вернитесь в AdBlocker. Когда Safari подтвердит применение правил, обновите страницу. Большой список может обрабатываться дольше минуты. Счётчик показывает число действующих правил. Safari не сообщает приложению, сколько объявлений заблокировано.</p>
+    </section>
+
+    <section>
+      <h2>Как заблокировать сайт?</h2>
+      <p>При первом запуске нажмите «Заблокировать сайт». Позже откройте «Правила» → «Свои правила» и нажмите «Добавить правило» или плюс. Вставьте ссылку, например <code>https://social.example/feed</code>. Проверьте, что в предпросмотре указан <code>social.example</code>, и нажмите «Добавить».</p>
+      <p>При первой настройке нажмите в AdBlocker «Включить и открыть Настройки». Если «Свои правила» уже включены, но разрешения ещё нет, нажмите «Открыть Настройки». В настройках Safari разрешите отдельное расширение «AdBlocker — Свои правила» и вернитесь в AdBlocker.</p>
+      <p>Если разрешение уже есть, а фильтр выключен, нажмите «Включить». Когда и фильтр, и расширение включены, просто дождитесь, пока Safari применит новое правило.</p>
+      <p>Правило действует на домен и его поддомены. Чтобы заблокировать один поддомен со всеми его поддоменами, введите полное имя без <code>https://</code>. Для удаления адреса смахните строку влево.</p>
+    </section>
+
+    <section>
+      <h2>Почему реклама осталась?</h2>
+      <p>Проверьте статус на вкладке «Защита», разрешение для расширения и список доверенных сайтов. Для частного доступа в Safari нужно отдельное разрешение. Чтобы обновить включённые фильтры, нажмите «Ещё» → «Обновить сейчас». При этом может использоваться мобильный интернет. В разделе «Источники фильтров» можно проверить каждый список.</p>
+      <p>Иногда реклама загружается с того же адреса, что и страница или видео. Блокировка этого адреса может помешать загрузке содержимого. Фильтры AdBlocker действуют только в Safari.</p>
+    </section>
+
+    <section>
+      <h2>Что делать, если сайт перестал работать?</h2>
+      <p>Откройте меню страницы в адресной строке Safari. Временно выключите блокировку контента для этого сайта и обновите страницу. Это может затронуть и другие блокировщики. Проверьте, заработал ли сайт, и включите блокировку в том же меню. Подробные шаги есть в AdBlocker в разделе «Ещё» → «Сайт не работает».</p>
+    </section>
+
+    <section>
+      <h2>Как сохранить свои правила при обновлении?</h2>
+      <p>Обновляйте AdBlocker на том же устройстве, не удаляя приложение. Откройте «Правила» → «Свои правила», очистите поиск и нажмите «Показать все правила», если видите эту кнопку. При ошибке чтения разблокируйте устройство и нажмите «Прочитать правила ещё раз». Проверьте пропущенные записи и при необходимости добавьте домен в поддерживаемом формате.</p>
+    </section>
+
+    <section>
+      <h2>Почему виджет просит открыть приложение?</h2>
+      <p>Система может приостановить фоновое обновление. Откройте вкладку «Защита» и дождитесь ответа Safari. Чтобы включить один фильтр, воспользуйтесь его переключателем в приложении. Через Пункт управления и «Команды» можно переключать сразу несколько фильтров. Разрешения для расширений по-прежнему нужно дать в Настройках.</p>
+    </section>
+
+    <section>
+      <h2>Что даёт подписка?</h2>
+      <p>По подписке на месяц или год можно блокировать трекеры и известные сайты для взрослых, скрывать уведомления о файлах cookie и всплывающие окна, добавлять доверенные сайты, вставлять несколько адресов сразу, импортировать и экспортировать списки. Цены и условия доступны в разделе «Ещё» → «Посмотреть подписки». Фильтр сайтов для взрослых работает только в Safari и может пропустить отдельные сайты.</p>
+    </section>
+
+    <section>
+      <h2>Как восстановить покупку или отменить подписку?</h2>
+      <p>Войдите в Аккаунт Apple, с которого совершили покупку. Нажмите «Ещё» → «Восстановить покупки». При ошибке проверьте подключение к интернету и попробуйте ещё раз. Восстановление покупки не возвращает удалённые списки.</p>
+      <p>Подписка продлевается автоматически. Чтобы отменить её, откройте «Настройки» → ваше имя → «Подписки» → AdBlocker минимум за 24 часа до конца текущего периода. Удаление приложения не отменяет подписку. Когда подписка закончится, платные фильтры и исключения перестанут действовать. Записи останутся на устройстве.</p>
+      <p><a href="https://support.apple.com/ru-ru/118428">Управление подписками</a></p>
+    </section>
+
+    <footer>
+      <div class="links">
+        <a href="privacy.html#ru">Политика конфиденциальности</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Условия использования</a>
+        <a href="https://apps.apple.com/app/id1585844334">Открыть в App Store</a>
+      </div>
+      <p>Сайт размещён на GitHub Pages. В целях безопасности GitHub регистрирует IP-адреса посетителей. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Общее заявление GitHub о конфиденциальности</a></p>
+    </footer>
+  </article>
+
+  <article id="uk" lang="uk" tabindex="-1" data-title="Підтримка AdBlocker">
+    <nav aria-label="Навігація сторінкою">
+      <a class="brand" href="./#uk"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="leaf-uk" x1="20%" y1="15%" x2="74%" y2="95%"><stop stop-color="#f6ff26"/><stop offset=".47" stop-color="#8ef500"/><stop offset="1" stop-color="#00b928"/></linearGradient></defs><rect width="64" height="64" rx="17" fill="#061f0b"/><path d="M30 5.3Q32 4 34 5.3C49 15 52 10 54 16L30.4 36.2Q29.9 36.6 29.3 36.1L21.5 28.7Q20 27.5 18.5 28.8L16.7 30.3Q15.3 32 16.8 33.4L27.4 44Q29.6 45.7 31.7 43.9L54.3 23C55 40 47 50 34 58Q32 59.3 29.3 58C14 49 8 38 9.3 17Q9.7 13.7 13 12.8Q23 10 30 5.3Z" fill="url(#leaf-uk)"/></svg>AdBlocker</a>
+      <a href="privacy.html#uk">Політика конфіденційності</a>
+      <details>
+        <summary>Мова · Українська</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Підтримка AdBlocker</h1>
+    <p class="meta">iPhone · iPad · AdBlocker 2.0</p>
+    <p class="lede">AdBlocker працює в Safari на iPhone та iPad. Ви можете безкоштовно блокувати рекламу, оновлювати фільтри й додавати сайти по одному. Реєстрація не потрібна.</p>
+    <div class="summary">
+      <p><strong>Написати до служби підтримки</strong> · <a href="mailto:adspornblock@gmail.com">adspornblock@gmail.com</a></p>
+      <p>Опишіть, що ви натиснули, чого очікували й що сталося. Укажіть модель пристрою й версії AdBlocker та iOS або iPadOS. Не надсилайте приватні вебадреси, історію перегляду, паролі й платіжні дані.</p>
+    </div>
+
+    <section>
+      <h2>Як заблокувати рекламу в Safari?</h2>
+      <p>На вкладці «Захист» натисніть «Блокувати рекламу безкоштовно». Якщо ви пропустили налаштування, увімкніть перемикач «Блокування реклами».</p>
+      <p>Коли з’явиться підказка, натисніть «Відкрити Параметри». Якщо відкрився головний екран Параметрів, перейдіть у «Програми» → Safari → «Розширення». Виберіть «AdBlocker — Реклама». Увімкніть «Дозволити розширення». Щоб блокувати рекламу, достатньо цього розширення.</p>
+      <p>Поверніться в AdBlocker. Коли Safari підтвердить, що правила діють, перезавантажте сторінку. Опрацювання великого списку може тривати понад хвилину. Лічильник показує кількість активних правил. Safari не повідомляє програмі, скільки оголошень заблоковано.</p>
+    </section>
+
+    <section>
+      <h2>Як заблокувати сайт?</h2>
+      <p>Під час першого запуску натисніть «Заблокувати сайт». Згодом відкрийте «Правила» → «Власні правила» і натисніть «Додати правило» або знак плюса. Вставте посилання, наприклад <code>https://social.example/feed</code>. Переконайтеся, що в попередньому перегляді вказано <code>social.example</code>, і натисніть «Додати».</p>
+      <p>Під час першого налаштування натисніть в AdBlocker «Увімкнути й відкрити Параметри». Якщо «Власні правила» уже ввімкнено, але дозволу ще немає, натисніть «Відкрити Параметри». У параметрах Safari дозвольте окреме розширення «AdBlocker — Власні правила» і поверніться в AdBlocker.</p>
+      <p>Якщо дозвіл уже є, а фільтр вимкнено, натисніть «Увімкнути». Коли фільтр і розширення ввімкнено, просто дочекайтеся, поки Safari застосує нове правило.</p>
+      <p>Правило поширюється на домен і його піддомени. Щоб заблокувати один піддомен з усіма його піддоменами, введіть повну назву без <code>https://</code>. Щоб видалити адресу, проведіть пальцем по ній ліворуч.</p>
+    </section>
+
+    <section>
+      <h2>Чому реклама досі з’являється?</h2>
+      <p>Перевірте стан на вкладці «Захист», дозвіл для розширення й список довірених сайтів. Для приватного перегляду потрібен окремий дозвіл. Щоб оновити активні фільтри, виберіть «Ще» → «Оновити зараз». На це можуть витрачатися мобільні дані. У розділі «Джерела фільтрів» можна перевірити кожен список.</p>
+      <p>Іноді реклама завантажується з тієї самої адреси, що й сторінка або відео. Якщо заблокувати цю адресу, вміст також може не завантажитися. AdBlocker фільтрує сторінки лише в Safari.</p>
+    </section>
+
+    <section>
+      <h2>Що робити, якщо сайт перестав працювати?</h2>
+      <p>У рядку адреси Safari відкрийте меню сторінки. Тимчасово вимкніть блокувальники вмісту для цього сайту й перезавантажте сторінку. Це може вплинути й на інші блокувальники. Перевірте, чи працює сайт, і знову ввімкніть блокування в тому самому меню. Покрокові вказівки є в AdBlocker у розділі «Ще» → «Сайт не працює».</p>
+    </section>
+
+    <section>
+      <h2>Як зберегти свої правила під час оновлення?</h2>
+      <p>Оновлюйте AdBlocker на тому самому пристрої, не видаляючи програму. Відкрийте «Правила» → «Власні правила», очистьте поле пошуку й натисніть «Показати всі правила», якщо бачите цю кнопку. Якщо не вдається прочитати список, відімкніть пристрій і натисніть «Прочитати правила ще раз». Перевірте пропущені записи й за потреби додайте домен у підтримуваному форматі.</p>
+    </section>
+
+    <section>
+      <h2>Чому віджет просить відкрити AdBlocker?</h2>
+      <p>Система може призупинити фонове оновлення. Відкрийте вкладку «Захист» і дочекайтеся відповіді Safari. Щоб увімкнути один фільтр, скористайтеся його перемикачем у програмі. У Центрі керування або за допомогою швидких команд можна перемикати кілька фільтрів одночасно. Дозволи для розширень потрібно надати в Параметрах.</p>
+    </section>
+
+    <section>
+      <h2>Що дає передплата?</h2>
+      <p>З передплатою на місяць або рік можна блокувати трекери й відомі сайти для дорослих, приховувати повідомлення про файли cookie та спливні вікна, додавати довірені сайти, вставляти кілька адрес одночасно, імпортувати й експортувати списки. Ціни й умови доступні в розділі «Ще» → «Переглянути тарифи». Фільтр сайтів для дорослих працює лише в Safari й може пропускати окремі сайти.</p>
+    </section>
+
+    <section>
+      <h2>Як відновити покупку або скасувати передплату?</h2>
+      <p>Увійдіть в обліковий запис Apple, з якого здійснили покупку. Натисніть «Ще» → «Відновити покупки». Якщо сталася помилка, перевірте підключення до інтернету й спробуйте ще раз. Відновлення покупки не поверне видалені списки.</p>
+      <p>Передплата продовжується автоматично. Щоб скасувати її, відкрийте «Параметри», торкніться свого імені й виберіть AdBlocker у списку передплат принаймні за 24 години до кінця поточного періоду. Видалення програми не скасовує передплату. Коли передплата завершиться, платні фільтри й винятки тимчасово перестануть діяти. Ваші записи залишаться на пристрої.</p>
+      <p><a href="https://support.apple.com/uk-ua/118428">Керування передплатами</a></p>
+    </section>
+
+    <footer>
+      <div class="links">
+        <a href="privacy.html#uk">Політика конфіденційності</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Умови використання</a>
+        <a href="https://apps.apple.com/app/id1585844334">Переглянути в App Store</a>
+      </div>
+      <p>Сайт розміщено на GitHub Pages. З міркувань безпеки GitHub реєструє IP-адреси відвідувачів. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Загальна заява GitHub про конфіденційність</a></p>
+    </footer>
+  </article>
+
+  <article id="de" lang="de" tabindex="-1" data-title="Hilfe zu AdBlocker">
+    <nav aria-label="Seitennavigation">
+      <a class="brand" href="./#de"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="leaf-de" x1="20%" y1="15%" x2="74%" y2="95%"><stop stop-color="#f6ff26"/><stop offset=".47" stop-color="#8ef500"/><stop offset="1" stop-color="#00b928"/></linearGradient></defs><rect width="64" height="64" rx="17" fill="#061f0b"/><path d="M30 5.3Q32 4 34 5.3C49 15 52 10 54 16L30.4 36.2Q29.9 36.6 29.3 36.1L21.5 28.7Q20 27.5 18.5 28.8L16.7 30.3Q15.3 32 16.8 33.4L27.4 44Q29.6 45.7 31.7 43.9L54.3 23C55 40 47 50 34 58Q32 59.3 29.3 58C14 49 8 38 9.3 17Q9.7 13.7 13 12.8Q23 10 30 5.3Z" fill="url(#leaf-de)"/></svg>AdBlocker</a>
+      <a href="privacy.html#de">Datenschutzrichtlinie</a>
+      <details>
+        <summary>Sprache · Deutsch</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Hilfe zu AdBlocker</h1>
+    <p class="meta">iPhone · iPad · AdBlocker 2.0</p>
+    <p class="lede">AdBlocker funktioniert in Safari auf dem iPhone und iPad. Du kannst kostenlos Werbung blockieren, Filter aktualisieren und einzelne Websites hinzufügen. Du brauchst kein Konto.</p>
+    <div class="summary">
+      <p><strong>Support kontaktieren</strong> · <a href="mailto:adspornblock@gmail.com">adspornblock@gmail.com</a></p>
+      <p>Beschreibe kurz, worauf du getippt hast, was du erwartet hast und was passiert ist. Nenne dein Gerätemodell sowie die Versionen von AdBlocker und iOS oder iPadOS. Lass private Webadressen, deinen Browserverlauf, Passwörter und Zahlungsdaten weg.</p>
+    </div>
+
+    <section>
+      <h2>Wie blockiere ich Werbung in Safari?</h2>
+      <p>Öffne den Tab „Schutz“ und tippe auf „Werbung kostenlos blockieren“. Hast du die Einrichtung übersprungen, aktiviere „Werbung blockieren“.</p>
+      <p>Tippe auf „Einstellungen öffnen“, wenn du dazu aufgefordert wirst. Öffnet sich die Hauptseite der Einstellungen, gehe zu „Apps“ → „Safari“ → „Erweiterungen“. Wähle „AdBlocker — Werbung“. Aktiviere „Erweiterung erlauben“. Um Werbung zu blockieren, brauchst du nur diese Erweiterung.</p>
+      <p>Kehre zu AdBlocker zurück. Sobald Safari bestätigt, dass die Regeln aktiv sind, lade die Seite neu. Bei großen Listen kann das länger als eine Minute dauern. Der Zähler zeigt die Anzahl der aktiven Regeln an. Safari teilt AdBlocker nicht mit, wie viele Anzeigen blockiert wurden.</p>
+    </section>
+
+    <section>
+      <h2>Wie sperre ich eine Website?</h2>
+      <p>Tippe beim ersten Start auf „Website blockieren“. Später öffnest du „Regeln“ → „Eigene Regeln“ und tippst auf „Regel hinzufügen“ oder das Pluszeichen. Füge einen Link wie <code>https://social.example/feed</code> ein. Prüfe, ob in der Vorschau <code>social.example</code> steht, und tippe auf „Hinzufügen“.</p>
+      <p>Tippe bei der ersten Einrichtung in AdBlocker auf „Einschalten und Einstellungen öffnen“. Sind „Eigene Regeln“ schon aktiv und fehlt nur die Berechtigung, tippe auf „Einstellungen öffnen“. Erlaube in den Safari-Einstellungen die separate Erweiterung „AdBlocker — Eigene Regeln“ und kehre zu AdBlocker zurück.</p>
+      <p>Ist die Erweiterung bereits erlaubt, der Filter aber noch aus, tippe auf „Einschalten“. Sind beide aktiv, warte einfach, bis Safari die neue Regel anwendet.</p>
+      <p>Die Regel gilt für die Domain und ihre Subdomains. Möchtest du nur eine Subdomain samt ihren eigenen Subdomains sperren, gib ihren vollständigen Namen ohne <code>https://</code> ein. Wische auf einer Adresse nach links, um sie zu löschen.</p>
+    </section>
+
+    <section>
+      <h2>Warum sehe ich weiterhin Werbung?</h2>
+      <p>Prüfe den Status unter „Schutz“, die Berechtigung der Erweiterung und deine vertrauenswürdigen Websites. Für privates Surfen ist eine eigene Berechtigung nötig. Unter „Mehr“ → „Jetzt aktualisieren“ kannst du aktive Filter aktualisieren. Dabei können mobile Daten anfallen. Unter „Filterquellen“ kannst du jede Liste prüfen.</p>
+      <p>Manche Anzeigen werden von derselben Adresse geladen wie die Seite oder das Video. Sperrst du diese Adresse, wird unter Umständen auch der Inhalt blockiert. AdBlocker filtert nur Seiten in Safari.</p>
+    </section>
+
+    <section>
+      <h2>Was tun, wenn eine Seite nicht mehr funktioniert?</h2>
+      <p>Öffne in der Adressleiste von Safari das Seitenmenü. Schalte die Inhaltsblocker für diese Website aus und lade die Seite neu. Das kann sich auch auf andere Blocker auswirken. Teste die Seite und schalte die Inhaltsblocker im selben Menü wieder ein. Eine Anleitung findest du in AdBlocker unter „Mehr“ → „Website funktioniert nicht“.</p>
+    </section>
+
+    <section>
+      <h2>Wie behalte ich meine Regeln bei einem Update?</h2>
+      <p>Aktualisiere AdBlocker auf demselben Gerät, ohne die App zu löschen. Öffne „Regeln“ → „Eigene Regeln“, leere das Suchfeld und tippe auf „Alle Regeln anzeigen“, falls die Taste angezeigt wird. Wenn sich die Liste nicht lesen lässt, entsperre dein Gerät und tippe auf „Regeln erneut einlesen“. Prüfe übersprungene Einträge und füge bei Bedarf eine Domain im unterstützten Format hinzu.</p>
+    </section>
+
+    <section>
+      <h2>Warum fordert mich das Widget auf, AdBlocker zu öffnen?</h2>
+      <p>Das System kann ein Update im Hintergrund anhalten. Öffne „Schutz“ und warte auf die Antwort von Safari. Um nur einen Filter einzuschalten, nutze seinen Schalter in der App. Im Kontrollzentrum oder über Kurzbefehle kannst du mehrere Filter zugleich umschalten. Die Berechtigungen erteilst du weiterhin in den Einstellungen.</p>
+    </section>
+
+    <section>
+      <h2>Was ist im Abo enthalten?</h2>
+      <p>Mit einem Monats- oder Jahresabo kannst du Tracker und bekannte Websites für Erwachsene blockieren, Cookie-Hinweise und Pop-ups ausblenden, vertrauenswürdige Websites hinzufügen, mehrere Adressen auf einmal einfügen und Listen importieren oder exportieren. Preise und Bedingungen findest du unter „Mehr“ → „Abos ansehen“. Der Filter für Erwachseneninhalte funktioniert nur in Safari und erfasst nicht alle Websites.</p>
+    </section>
+
+    <section>
+      <h2>Wie stelle ich mein Abo wieder her oder kündige es?</h2>
+      <p>Melde dich mit dem Apple Account an, den du für den Kauf verwendet hast. Tippe auf „Mehr“ → „Käufe wiederherstellen“. Prüfe bei einem Fehler die Internetverbindung und versuche es erneut. Gelöschte Listen lassen sich so nicht wiederherstellen.</p>
+      <p>Abos verlängern sich automatisch. Öffne zum Kündigen mindestens 24 Stunden vor Ablauf des aktuellen Zeitraums „Einstellungen“ → dein Name → „Abonnements“ → AdBlocker. Durch das Löschen der App wird das Abo nicht gekündigt. Nach Ablauf des Abos pausieren die kostenpflichtigen Filter und Ausnahmen. Deine Einträge bleiben auf dem Gerät.</p>
+      <p><a href="https://support.apple.com/de-de/118428">Abonnements verwalten</a></p>
+    </section>
+
+    <footer>
+      <div class="links">
+        <a href="privacy.html#de">Datenschutzrichtlinie</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Nutzungsbedingungen</a>
+        <a href="https://apps.apple.com/app/id1585844334">Im App Store ansehen</a>
+      </div>
+      <p>Diese Website wird auf GitHub Pages gehostet. GitHub protokolliert die IP-Adressen der Besucher aus Sicherheitsgründen. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Allgemeine Datenschutzerklärung von GitHub</a></p>
+    </footer>
+  </article>
+
+  <article id="es" lang="es" tabindex="-1" data-title="Soporte de AdBlocker">
+    <nav aria-label="Navegación por la página">
+      <a class="brand" href="./#es"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="leaf-es" x1="20%" y1="15%" x2="74%" y2="95%"><stop stop-color="#f6ff26"/><stop offset=".47" stop-color="#8ef500"/><stop offset="1" stop-color="#00b928"/></linearGradient></defs><rect width="64" height="64" rx="17" fill="#061f0b"/><path d="M30 5.3Q32 4 34 5.3C49 15 52 10 54 16L30.4 36.2Q29.9 36.6 29.3 36.1L21.5 28.7Q20 27.5 18.5 28.8L16.7 30.3Q15.3 32 16.8 33.4L27.4 44Q29.6 45.7 31.7 43.9L54.3 23C55 40 47 50 34 58Q32 59.3 29.3 58C14 49 8 38 9.3 17Q9.7 13.7 13 12.8Q23 10 30 5.3Z" fill="url(#leaf-es)"/></svg>AdBlocker</a>
+      <a href="privacy.html#es">Política de privacidad</a>
+      <details>
+        <summary>Idioma · Español (España)</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Soporte de AdBlocker</h1>
+    <p class="meta">iPhone · iPad · AdBlocker 2.0</p>
+    <p class="lede">AdBlocker funciona en Safari en el iPhone y el iPad. Puedes bloquear anuncios, actualizar los filtros y añadir sitios web de uno en uno sin coste. No necesitas una cuenta.</p>
+    <div class="summary">
+      <p><strong>Contactar con el equipo de soporte</strong> · <a href="mailto:adspornblock@gmail.com">adspornblock@gmail.com</a></p>
+      <p>Cuéntanos qué has pulsado, qué esperabas y qué ha ocurrido. Indica el modelo de tu dispositivo y las versiones de AdBlocker y de iOS o iPadOS. No envíes direcciones privadas, el historial de navegación, contraseñas ni datos de pago.</p>
+    </div>
+
+    <section>
+      <h2>¿Cómo bloqueo los anuncios en Safari?</h2>
+      <p>Abre la pestaña «Protección» y pulsa «Bloquear anuncios gratis». Si te has saltado la configuración inicial, activa «Bloquear anuncios».</p>
+      <p>Cuando se te indique, pulsa «Abrir Ajustes». Si se abre la pantalla principal de Ajustes, ve a Apps → Safari → Extensiones. Selecciona «AdBlocker — Publicidad». Activa «Permitir extensión». Para bloquear anuncios solo necesitas esta extensión.</p>
+      <p>Vuelve a AdBlocker. Cuando Safari confirme que las reglas están activas, vuelve a cargar la página. Si la lista es grande, Safari puede tardar más de un minuto en procesarla. El contador indica cuántas reglas están activas. Safari no le comunica a AdBlocker cuántos anuncios ha bloqueado.</p>
+    </section>
+
+    <section>
+      <h2>¿Cómo bloqueo un sitio web?</h2>
+      <p>La primera vez que abras AdBlocker, pulsa «Bloquear un sitio». Más adelante, ve a «Reglas» → «Reglas personalizadas» y pulsa «Añadir regla» o el signo más. Pega un enlace como <code>https://social.example/feed</code>. Comprueba que en la vista previa aparezca <code>social.example</code> y pulsa «Añadir».</p>
+      <p>La primera vez, pulsa «Activar y abrir Ajustes» en AdBlocker. Si ya has activado «Reglas personalizadas» y solo falta el permiso, pulsa «Abrir Ajustes». En los ajustes de Safari, permite el uso de la extensión independiente «AdBlocker — Reglas personalizadas» y vuelve a AdBlocker.</p>
+      <p>Si la extensión ya tiene permiso y el filtro está desactivado, pulsa «Activar». Cuando ambos estén activos, solo tienes que esperar a que Safari aplique la nueva regla.</p>
+      <p>La regla se aplica al dominio y a sus subdominios. Si solo quieres bloquear un subdominio y los que dependen de él, introduce su nombre completo sin <code>https://</code>. Para eliminar una dirección, desliza el dedo hacia la izquierda sobre ella.</p>
+    </section>
+
+    <section>
+      <h2>¿Por qué sigo viendo anuncios?</h2>
+      <p>Comprueba el estado en «Protección», el permiso de la extensión y la lista de sitios de confianza. La navegación privada requiere un permiso aparte. Para actualizar los filtros activos, pulsa «Más» → «Actualizar ahora». La actualización puede consumir datos móviles. En «Fuentes de los filtros» puedes consultar cada lista.</p>
+      <p>Algunos anuncios se cargan desde la misma dirección que la página o el vídeo. Bloquear esa dirección también puede impedir que se cargue el contenido. AdBlocker solo filtra las páginas que abres en Safari.</p>
+    </section>
+
+    <section>
+      <h2>¿Qué hago si una página deja de funcionar?</h2>
+      <p>Abre el menú de la página en la barra de direcciones de Safari. Desactiva los bloqueadores de contenido para ese sitio y vuelve a cargar la página. Esto también puede afectar a otros bloqueadores. Comprueba si la página funciona y vuelve a activar el bloqueo desde el mismo menú. En AdBlocker encontrarás los pasos en «Más» → «Un sitio web no funciona».</p>
+    </section>
+
+    <section>
+      <h2>¿Cómo conservo mis reglas al actualizar la app?</h2>
+      <p>Actualiza AdBlocker en el mismo dispositivo sin eliminar la app. Ve a «Reglas» → «Reglas personalizadas», borra el texto de búsqueda y pulsa «Mostrar todas las reglas» si aparece este botón. Si no se puede leer la lista, desbloquea el dispositivo y pulsa «Volver a leer las reglas». Revisa las entradas omitidas y, si hace falta, añade un dominio con un formato compatible.</p>
+    </section>
+
+    <section>
+      <h2>¿Por qué me pide el widget que abra AdBlocker?</h2>
+      <p>El sistema puede pausar una actualización en segundo plano. Abre «Protección» y espera a que Safari responda. Para activar un solo filtro, usa su interruptor en la app. El centro de control y Atajos permiten cambiar varios filtros a la vez. Aun así, tienes que dar permiso a las extensiones en Ajustes.</p>
+    </section>
+
+    <section>
+      <h2>¿Qué incluye la suscripción?</h2>
+      <p>Con la suscripción mensual o anual puedes bloquear rastreadores y sitios conocidos para adultos, ocultar avisos de cookies y ventanas emergentes, añadir sitios de confianza, pegar varias direcciones a la vez e importar o exportar listas. Consulta los precios y las condiciones en «Más» → «Ver planes». El filtro de contenido para adultos solo funciona en Safari y puede pasar por alto algunos sitios.</p>
+    </section>
+
+    <section>
+      <h2>¿Cómo restauro una compra o cancelo mi suscripción?</h2>
+      <p>Inicia sesión con la cuenta de Apple que usaste para la compra. Pulsa «Más» → «Restaurar compras». Si se produce un error, comprueba la conexión e inténtalo de nuevo. Restaurar la compra no recupera las listas eliminadas.</p>
+      <p>La suscripción se renueva automáticamente. Para cancelarla, ve a Ajustes → tu nombre → Suscripciones → AdBlocker al menos 24 horas antes de que termine el periodo actual. Eliminar la app no cancela la suscripción. Cuando finalice el acceso, se pausarán los filtros de pago y las excepciones. Tus entradas seguirán en el dispositivo.</p>
+      <p><a href="https://support.apple.com/es-es/118428">Gestionar suscripciones</a></p>
+    </section>
+
+    <footer>
+      <div class="links">
+        <a href="privacy.html#es">Política de privacidad</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Condiciones de uso</a>
+        <a href="https://apps.apple.com/app/id1585844334">Ver en App Store</a>
+      </div>
+      <p>GitHub Pages aloja este sitio web. GitHub registra las direcciones IP de los visitantes por motivos de seguridad. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Declaración general de privacidad de GitHub</a></p>
+    </footer>
+  </article>
+
+  <article id="es-MX" lang="es-MX" tabindex="-1" data-title="Soporte de AdBlocker">
+    <nav aria-label="Navegación de la página">
+      <a class="brand" href="./#es-MX"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="leaf-es-MX" x1="20%" y1="15%" x2="74%" y2="95%"><stop stop-color="#f6ff26"/><stop offset=".47" stop-color="#8ef500"/><stop offset="1" stop-color="#00b928"/></linearGradient></defs><rect width="64" height="64" rx="17" fill="#061f0b"/><path d="M30 5.3Q32 4 34 5.3C49 15 52 10 54 16L30.4 36.2Q29.9 36.6 29.3 36.1L21.5 28.7Q20 27.5 18.5 28.8L16.7 30.3Q15.3 32 16.8 33.4L27.4 44Q29.6 45.7 31.7 43.9L54.3 23C55 40 47 50 34 58Q32 59.3 29.3 58C14 49 8 38 9.3 17Q9.7 13.7 13 12.8Q23 10 30 5.3Z" fill="url(#leaf-es-MX)"/></svg>AdBlocker</a>
+      <a href="privacy.html#es-MX">Política de privacidad</a>
+      <details>
+        <summary>Idioma · Español (México)</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Soporte de AdBlocker</h1>
+    <p class="meta">iPhone · iPad · AdBlocker 2.0</p>
+    <p class="lede">AdBlocker funciona en Safari en tu iPhone o iPad. Puedes bloquear anuncios, actualizar los filtros y agregar sitios web de uno en uno sin costo. No necesitas una cuenta.</p>
+    <div class="summary">
+      <p><strong>Contactar al equipo de soporte</strong> · <a href="mailto:adspornblock@gmail.com">adspornblock@gmail.com</a></p>
+      <p>Cuéntanos qué tocaste, qué esperabas y qué pasó. Incluye el modelo de tu dispositivo y las versiones de AdBlocker y de iOS o iPadOS. No envíes direcciones privadas, el historial de navegación, contraseñas ni datos de pago.</p>
+    </div>
+
+    <section>
+      <h2>¿Cómo bloqueo los anuncios en Safari?</h2>
+      <p>Abre la pestaña “Protección” y toca “Bloquear anuncios gratis”. Si omitiste la configuración inicial, activa “Bloquear anuncios”.</p>
+      <p>Cuando se te indique, toca “Abrir Configuración”. Si se abre la pantalla principal de Configuración, ve a Apps → Safari → Extensiones. Selecciona “AdBlocker — Publicidad”. Activa “Permitir extensión”. Para bloquear anuncios, basta con esa extensión.</p>
+      <p>Regresa a AdBlocker. Cuando Safari confirme que las reglas están activas, vuelve a cargar la página. Si la lista es grande, Safari puede tardar más de un minuto en procesarla. El contador indica cuántas reglas están activas. Safari no le informa a AdBlocker cuántos anuncios bloqueó.</p>
+    </section>
+
+    <section>
+      <h2>¿Cómo bloqueo un sitio web?</h2>
+      <p>La primera vez que abras AdBlocker, toca “Bloquear un sitio”. Después, ve a “Reglas” → “Reglas personalizadas” y toca “Agregar regla” o el signo de más. Pega un enlace como <code>https://social.example/feed</code>. Verifica que <code>social.example</code> aparezca en la vista previa y toca “Agregar”.</p>
+      <p>La primera vez, toca “Activar y abrir Configuración” en AdBlocker. Si ya activaste “Reglas personalizadas” y solo falta el permiso, toca “Abrir Configuración”. En la configuración de Safari, permite el uso de la extensión independiente “AdBlocker — Reglas personalizadas” y regresa a AdBlocker.</p>
+      <p>Si la extensión ya tiene permiso y el filtro está desactivado, toca “Activar”. Cuando ambos estén activos, solo espera a que Safari aplique la nueva regla.</p>
+      <p>La regla abarca el dominio y sus subdominios. Si solo quieres bloquear un subdominio y los que dependen de él, ingresa su nombre completo sin <code>https://</code>. Para eliminar una dirección, desliza el dedo hacia la izquierda sobre ella.</p>
+    </section>
+
+    <section>
+      <h2>¿Por qué sigo viendo anuncios?</h2>
+      <p>Revisa el estado en “Protección”, el permiso de la extensión y tus sitios de confianza. La navegación privada requiere un permiso aparte. Para actualizar los filtros activos, toca “Más” → “Actualizar ahora”. La actualización puede usar datos celulares. En “Fuentes de los filtros” puedes revisar cada lista.</p>
+      <p>Algunos anuncios se cargan desde la misma dirección que la página o el video. Bloquear esa dirección también puede impedir que se cargue el contenido. AdBlocker solo filtra las páginas que abres en Safari.</p>
+    </section>
+
+    <section>
+      <h2>¿Qué hago si una página deja de funcionar?</h2>
+      <p>Abre el menú de la página en la barra de direcciones de Safari. Desactiva los bloqueadores de contenido para ese sitio y vuelve a cargar la página. Esto también puede afectar a otros bloqueadores. Verifica si la página funciona y vuelve a activar el bloqueo desde el mismo menú. En AdBlocker, consulta las instrucciones en “Más” → “Un sitio web no funciona”.</p>
+    </section>
+
+    <section>
+      <h2>¿Cómo conservo mis reglas al actualizar la app?</h2>
+      <p>Actualiza AdBlocker en el mismo dispositivo sin eliminar la app. Ve a “Reglas” → “Reglas personalizadas”, borra el texto de búsqueda y toca “Mostrar todas las reglas” si aparece el botón. Si no se puede leer la lista, desbloquea el dispositivo y toca “Volver a leer las reglas”. Revisa las entradas omitidas y, si es necesario, agrega un dominio con un formato compatible.</p>
+    </section>
+
+    <section>
+      <h2>¿Por qué el widget me pide que abra AdBlocker?</h2>
+      <p>El sistema puede pausar una actualización en segundo plano. Abre “Protección” y espera a que Safari responda. Para activar un solo filtro, usa su interruptor en la app. Puedes cambiar varios filtros a la vez desde el centro de control o Atajos. Aun así, tienes que darles permiso a las extensiones en Configuración.</p>
+    </section>
+
+    <section>
+      <h2>¿Qué incluye la suscripción?</h2>
+      <p>Con la suscripción mensual o anual puedes bloquear rastreadores y sitios conocidos para adultos, ocultar avisos de cookies y ventanas emergentes, agregar sitios de confianza, pegar varias direcciones al mismo tiempo e importar o exportar listas. Consulta los precios y las condiciones en “Más” → “Ver planes”. El filtro de contenido para adultos solo funciona en Safari y puede pasar por alto algunos sitios.</p>
+    </section>
+
+    <section>
+      <h2>¿Cómo restauro una compra o cancelo mi suscripción?</h2>
+      <p>Inicia sesión con la cuenta de Apple que usaste para la compra. Toca “Más” → “Restaurar compras”. Si ocurre un error, revisa la conexión y vuelve a intentarlo. Restaurar la compra no recupera las listas eliminadas.</p>
+      <p>La suscripción se renueva automáticamente. Para cancelarla, ve a Configuración → tu nombre → Suscripciones → AdBlocker al menos 24 horas antes de que termine el período en curso. Eliminar la app no cancela la suscripción. Al finalizar el acceso, se pondrán en pausa los filtros de pago y las excepciones. Tus entradas se conservarán en el dispositivo.</p>
+      <p><a href="https://support.apple.com/es-mx/118428">Administrar suscripciones</a></p>
+    </section>
+
+    <footer>
+      <div class="links">
+        <a href="privacy.html#es-MX">Política de privacidad</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Términos de uso</a>
+        <a href="https://apps.apple.com/app/id1585844334">Ver en App Store</a>
+      </div>
+      <p>Este sitio se aloja en GitHub Pages. GitHub registra las direcciones IP de quienes lo visitan por motivos de seguridad. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Declaración general de privacidad de GitHub</a></p>
+    </footer>
+  </article>
+
+  <article id="fr" lang="fr" tabindex="-1" data-title="Assistance AdBlocker">
+    <nav aria-label="Navigation dans la page">
+      <a class="brand" href="./#fr"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="leaf-fr" x1="20%" y1="15%" x2="74%" y2="95%"><stop stop-color="#f6ff26"/><stop offset=".47" stop-color="#8ef500"/><stop offset="1" stop-color="#00b928"/></linearGradient></defs><rect width="64" height="64" rx="17" fill="#061f0b"/><path d="M30 5.3Q32 4 34 5.3C49 15 52 10 54 16L30.4 36.2Q29.9 36.6 29.3 36.1L21.5 28.7Q20 27.5 18.5 28.8L16.7 30.3Q15.3 32 16.8 33.4L27.4 44Q29.6 45.7 31.7 43.9L54.3 23C55 40 47 50 34 58Q32 59.3 29.3 58C14 49 8 38 9.3 17Q9.7 13.7 13 12.8Q23 10 30 5.3Z" fill="url(#leaf-fr)"/></svg>AdBlocker</a>
+      <a href="privacy.html#fr">Politique de confidentialité</a>
+      <details>
+        <summary>Langue · Français (France)</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Assistance AdBlocker</h1>
+    <p class="meta">iPhone · iPad · AdBlocker 2.0</p>
+    <p class="lede">AdBlocker fonctionne dans Safari sur iPhone et iPad. Vous pouvez bloquer les pubs, mettre les filtres à jour et ajouter des sites un par un gratuitement. Vous n’avez pas besoin de compte.</p>
+    <div class="summary">
+      <p><strong>Contacter l’assistance</strong> · <a href="mailto:adspornblock@gmail.com">adspornblock@gmail.com</a></p>
+      <p>Dites-nous où vous avez touché l’écran, ce que vous attendiez et ce qui s’est passé. Indiquez le modèle de votre appareil et les versions d’AdBlocker et d’iOS ou d’iPadOS. N’envoyez pas d’adresses privées, d’historique de navigation, de mots de passe ni de données de paiement.</p>
+    </div>
+
+    <section>
+      <h2>Comment bloquer les pubs dans Safari ?</h2>
+      <p>Ouvrez l’onglet « Protection » et touchez « Bloquer les pubs gratuitement ». Si vous avez passé l’étape de configuration, activez « Bloquer les pubs ».</p>
+      <p>Lorsque l’app vous y invite, touchez « Ouvrir Réglages ». Si l’écran principal de Réglages s’affiche, accédez à Apps → Safari → Extensions. Sélectionnez « AdBlocker — Publicité ». Activez « Autoriser l’extension ». Cette extension suffit pour bloquer les pubs.</p>
+      <p>Revenez dans AdBlocker. Dès que Safari confirme que les règles sont actives, rechargez la page. Pour une longue liste, le traitement peut prendre plus d’une minute. Le compteur indique le nombre de règles actives. Safari ne dit pas à AdBlocker combien de pubs il a bloquées.</p>
+    </section>
+
+    <section>
+      <h2>Comment bloquer un site ?</h2>
+      <p>Au premier lancement, touchez « Bloquer un site ». Par la suite, ouvrez « Règles » → « Règles personnalisées » et touchez « Ajouter une règle » ou le signe plus. Collez un lien tel que <code>https://social.example/feed</code>. Vérifiez que l’aperçu indique <code>social.example</code>, puis touchez « Ajouter ».</p>
+      <p>Lors de la première configuration, touchez « Activer et ouvrir Réglages » dans AdBlocker. Si les « Règles personnalisées » sont déjà actives et qu’il manque seulement l’autorisation, touchez « Ouvrir Réglages ». Dans les réglages de Safari, autorisez l’extension distincte « AdBlocker — Règles personnalisées », puis revenez dans AdBlocker.</p>
+      <p>Si l’extension est déjà autorisée mais que le filtre est désactivé, touchez « Activer ». Une fois le filtre et l’extension activés, il suffit d’attendre que Safari applique la nouvelle règle.</p>
+      <p>La règle s’applique au domaine et à ses sous-domaines. Pour bloquer uniquement un sous-domaine et les sous-domaines qui en dépendent, saisissez son nom complet sans <code>https://</code>. Pour supprimer une adresse, balayez-la vers la gauche.</p>
+    </section>
+
+    <section>
+      <h2>Pourquoi certaines pubs s’affichent-elles encore ?</h2>
+      <p>Vérifiez l’état affiché dans « Protection », l’autorisation de l’extension et vos sites de confiance. La navigation privée nécessite une autorisation distincte. Pour mettre à jour les filtres actifs, touchez « Plus » → « Mettre à jour maintenant ». La mise à jour peut utiliser des données mobiles. Vous pouvez consulter chaque liste dans « Sources des filtres ».</p>
+      <p>Certaines pubs proviennent de la même adresse que la page ou la vidéo. Bloquer cette adresse peut aussi empêcher le chargement du contenu. AdBlocker filtre uniquement les pages ouvertes dans Safari.</p>
+    </section>
+
+    <section>
+      <h2>Que faire si une page ne fonctionne plus ?</h2>
+      <p>Dans la barre d’adresse de Safari, ouvrez le menu de la page. Désactivez les bloqueurs de contenu pour ce site et rechargez la page. Cela peut aussi affecter les autres bloqueurs. Testez la page, puis réactivez le blocage dans le même menu. Dans AdBlocker, vous trouverez les étapes sous « Plus » → « Un site ne fonctionne pas ».</p>
+    </section>
+
+    <section>
+      <h2>Comment conserver mes règles lors d’une mise à jour ?</h2>
+      <p>Mettez AdBlocker à jour sur le même appareil sans supprimer l’app. Ouvrez « Règles » → « Règles personnalisées », effacez le texte de la recherche et touchez « Afficher toutes les règles » si le bouton apparaît. Si la liste est illisible, déverrouillez votre appareil et touchez « Relire les règles ». Vérifiez les entrées ignorées et ajoutez au besoin un domaine dans un format pris en charge.</p>
+    </section>
+
+    <section>
+      <h2>Pourquoi le widget me demande-t-il d’ouvrir AdBlocker ?</h2>
+      <p>Le système peut suspendre une mise à jour en arrière-plan. Ouvrez « Protection » et attendez la réponse de Safari. Pour activer un seul filtre, utilisez son interrupteur dans l’app. Le centre de contrôle et Raccourcis permettent de modifier plusieurs filtres à la fois. Vous devez toujours autoriser les extensions dans Réglages.</p>
+    </section>
+
+    <section>
+      <h2>Que comprend l’abonnement ?</h2>
+      <p>L’abonnement mensuel ou annuel permet de bloquer les traqueurs et les sites pour adultes connus, de masquer les avis sur les cookies et les pop-up, d’ajouter des sites de confiance, de coller plusieurs adresses à la fois et d’importer ou d’exporter des listes. Consultez les tarifs et les conditions sous « Plus » → « Voir les offres ». Le filtre pour adultes fonctionne uniquement dans Safari et peut laisser passer certains sites.</p>
+    </section>
+
+    <section>
+      <h2>Comment restaurer un achat ou résilier mon abonnement ?</h2>
+      <p>Connectez-vous au compte Apple utilisé pour l’achat. Touchez « Plus » → « Restaurer les achats ». En cas d’erreur, vérifiez votre connexion et réessayez. La restauration d’un achat ne récupère pas les listes supprimées.</p>
+      <p>L’abonnement se renouvelle automatiquement. Pour le résilier, allez dans Réglages → votre nom → Abonnements → AdBlocker au moins 24 heures avant la fin de la période en cours. Supprimer l’app ne résilie pas l’abonnement. À la fin de la période d’accès, les filtres payants et les exceptions sont suspendus. Vos entrées restent sur l’appareil.</p>
+      <p><a href="https://support.apple.com/fr-fr/118428">Gérer vos abonnements</a></p>
+    </section>
+
+    <footer>
+      <div class="links">
+        <a href="privacy.html#fr">Politique de confidentialité</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Conditions d’utilisation</a>
+        <a href="https://apps.apple.com/app/id1585844334">Voir sur l’App Store</a>
+      </div>
+      <p>Ce site est hébergé par GitHub Pages. GitHub enregistre les adresses IP des visiteurs à des fins de sécurité. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Déclaration générale de confidentialité de GitHub</a></p>
+    </footer>
+  </article>
+
+  <article id="fr-CA" lang="fr-CA" tabindex="-1" data-title="Soutien pour AdBlocker">
+    <nav aria-label="Navigation sur la page">
+      <a class="brand" href="./#fr-CA"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="leaf-fr-CA" x1="20%" y1="15%" x2="74%" y2="95%"><stop stop-color="#f6ff26"/><stop offset=".47" stop-color="#8ef500"/><stop offset="1" stop-color="#00b928"/></linearGradient></defs><rect width="64" height="64" rx="17" fill="#061f0b"/><path d="M30 5.3Q32 4 34 5.3C49 15 52 10 54 16L30.4 36.2Q29.9 36.6 29.3 36.1L21.5 28.7Q20 27.5 18.5 28.8L16.7 30.3Q15.3 32 16.8 33.4L27.4 44Q29.6 45.7 31.7 43.9L54.3 23C55 40 47 50 34 58Q32 59.3 29.3 58C14 49 8 38 9.3 17Q9.7 13.7 13 12.8Q23 10 30 5.3Z" fill="url(#leaf-fr-CA)"/></svg>AdBlocker</a>
+      <a href="privacy.html#fr-CA">Politique de confidentialité</a>
+      <details>
+        <summary>Langue · Français (Canada)</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Soutien pour AdBlocker</h1>
+    <p class="meta">iPhone · iPad · AdBlocker 2.0</p>
+    <p class="lede">AdBlocker fonctionne dans Safari sur iPhone et iPad. Vous pouvez bloquer les publicités, mettre les filtres à jour et ajouter des sites un à un sans frais. Aucun compte n’est requis.</p>
+    <div class="summary">
+      <p><strong>Joindre le soutien</strong> · <a href="mailto:adspornblock@gmail.com">adspornblock@gmail.com</a></p>
+      <p>Indiquez les commandes que vous avez touchées, le résultat attendu et ce qui s’est produit. Précisez le modèle de votre appareil ainsi que les versions d’AdBlocker et d’iOS ou d’iPadOS. N’envoyez pas d’adresses privées, d’historique de navigation, de mots de passe ni de renseignements de paiement.</p>
+    </div>
+
+    <section>
+      <h2>Comment bloquer les publicités dans Safari?</h2>
+      <p>Ouvrez l’onglet « Protection » et touchez « Bloquer les publicités gratuitement ». Si vous avez sauté l’étape de la configuration, activez « Bloquer les publicités ».</p>
+      <p>À l’invite, touchez « Ouvrir Réglages ». Si l’écran principal de Réglages s’affiche, allez dans Apps → Safari → Extensions. Sélectionnez « AdBlocker — Publicité ». Activez « Autoriser l’extension ». Cette extension suffit pour bloquer les publicités.</p>
+      <p>Retournez dans AdBlocker. Dès que Safari confirme que les règles sont actives, rechargez la page. Pour une longue liste, le traitement peut prendre plus d’une minute. Le compteur affiche le nombre de règles actives. Safari ne communique pas à AdBlocker le nombre de publicités bloquées.</p>
+    </section>
+
+    <section>
+      <h2>Comment bloquer un site?</h2>
+      <p>À la première ouverture, touchez « Bloquer un site ». Par la suite, allez dans « Règles » → « Règles personnalisées » et touchez « Ajouter une règle » ou le signe plus. Collez un lien comme <code>https://social.example/feed</code>. Vérifiez que l’aperçu affiche <code>social.example</code>, puis touchez « Ajouter ».</p>
+      <p>À la première configuration, touchez « Activer et ouvrir Réglages » dans AdBlocker. Si les « Règles personnalisées » sont déjà actives et qu’il manque seulement l’autorisation, touchez « Ouvrir Réglages ». Dans les réglages de Safari, autorisez l’extension distincte « AdBlocker — Règles personnalisées », puis retournez dans AdBlocker.</p>
+      <p>Si l’extension est déjà autorisée et que le filtre est désactivé, touchez « Activer ». Une fois le filtre et l’extension activés, attendez simplement que Safari applique la nouvelle règle.</p>
+      <p>La règle s’applique au domaine et à ses sous-domaines. Pour bloquer uniquement un sous-domaine et les sous-domaines qui en dépendent, saisissez son nom complet sans <code>https://</code>. Pour supprimer une adresse, balayez-la vers la gauche.</p>
+    </section>
+
+    <section>
+      <h2>Pourquoi certaines publicités s’affichent-elles encore?</h2>
+      <p>Vérifiez l’état affiché dans « Protection », l’autorisation de l’extension et vos sites de confiance. La navigation privée requiert une autorisation distincte. Touchez « Plus » → « Mettre à jour maintenant » pour mettre à jour les filtres actifs. La mise à jour peut utiliser des données cellulaires. Consultez chaque liste dans « Sources des filtres ».</p>
+      <p>Certaines publicités proviennent de la même adresse que la page ou la vidéo. Bloquer cette adresse peut aussi empêcher le chargement du contenu. AdBlocker filtre uniquement les pages ouvertes dans Safari.</p>
+    </section>
+
+    <section>
+      <h2>Que faire si une page ne fonctionne plus?</h2>
+      <p>Ouvrez le menu de la page dans la barre d’adresse de Safari. Désactivez les bloqueurs de contenu pour ce site et rechargez la page. Cette action peut aussi avoir un effet sur les autres bloqueurs. Vérifiez le fonctionnement de la page, puis réactivez le blocage dans le même menu. Dans AdBlocker, consultez la marche à suivre sous « Plus » → « Un site ne fonctionne pas ».</p>
+    </section>
+
+    <section>
+      <h2>Comment conserver mes règles lors d’une mise à jour?</h2>
+      <p>Mettez AdBlocker à jour sur le même appareil sans supprimer l’app. Ouvrez « Règles » → « Règles personnalisées », effacez le texte de la recherche et touchez « Afficher toutes les règles » si le bouton s’affiche. Si la liste est illisible, déverrouillez votre appareil et touchez « Relire les règles ». Vérifiez les entrées ignorées et ajoutez au besoin un domaine dans un format pris en charge.</p>
+    </section>
+
+    <section>
+      <h2>Pourquoi le widget me demande-t-il d’ouvrir AdBlocker?</h2>
+      <p>Le système peut suspendre une mise à jour en arrière-plan. Ouvrez « Protection » et attendez la réponse de Safari. Pour activer un seul filtre, utilisez son commutateur dans l’app. Le centre de contrôle et Raccourcis permettent de modifier plusieurs filtres à la fois. Vous devez toujours autoriser les extensions dans Réglages.</p>
+    </section>
+
+    <section>
+      <h2>Que comprend l’abonnement?</h2>
+      <p>L’abonnement mensuel ou annuel permet de bloquer les traqueurs et les sites pour adultes connus, de masquer les avis sur les témoins et les fenêtres intruses, d’ajouter des sites de confiance, de coller plusieurs adresses à la fois et d’importer ou d’exporter des listes. Consultez les prix et les conditions sous « Plus » → « Voir les forfaits ». Le filtre pour adultes fonctionne uniquement dans Safari et peut laisser passer certains sites.</p>
+    </section>
+
+    <section>
+      <h2>Comment restaurer un achat ou annuler mon abonnement?</h2>
+      <p>Connectez-vous au compte Apple utilisé pour l’achat. Touchez « Plus » → « Restaurer les achats ». En cas d’erreur, vérifiez votre connexion et réessayez. La restauration d’un achat ne récupère pas les listes supprimées.</p>
+      <p>L’abonnement se renouvelle automatiquement. Pour l’annuler, allez dans Réglages → votre nom → Abonnements → AdBlocker au moins 24 heures avant la fin de la période en cours. Supprimer l’app n’annule pas l’abonnement. À la fin de la période d’accès, les filtres payants et les exceptions sont suspendus. Vos entrées restent sur l’appareil.</p>
+      <p><a href="https://support.apple.com/fr-ca/118428">Gérer vos abonnements</a></p>
+    </section>
+
+    <footer>
+      <div class="links">
+        <a href="privacy.html#fr-CA">Politique de confidentialité</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Conditions d’utilisation</a>
+        <a href="https://apps.apple.com/app/id1585844334">Afficher dans l’App Store</a>
+      </div>
+      <p>Ce site est hébergé par GitHub Pages. GitHub enregistre les adresses IP des visiteurs à des fins de sécurité. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Déclaration générale de confidentialité de GitHub</a></p>
+    </footer>
+  </article>
+
+  <article id="pt-BR" lang="pt-BR" tabindex="-1" data-title="Suporte do AdBlocker">
+    <nav aria-label="Navegação da página">
+      <a class="brand" href="./#pt-BR"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="leaf-pt-BR" x1="20%" y1="15%" x2="74%" y2="95%"><stop stop-color="#f6ff26"/><stop offset=".47" stop-color="#8ef500"/><stop offset="1" stop-color="#00b928"/></linearGradient></defs><rect width="64" height="64" rx="17" fill="#061f0b"/><path d="M30 5.3Q32 4 34 5.3C49 15 52 10 54 16L30.4 36.2Q29.9 36.6 29.3 36.1L21.5 28.7Q20 27.5 18.5 28.8L16.7 30.3Q15.3 32 16.8 33.4L27.4 44Q29.6 45.7 31.7 43.9L54.3 23C55 40 47 50 34 58Q32 59.3 29.3 58C14 49 8 38 9.3 17Q9.7 13.7 13 12.8Q23 10 30 5.3Z" fill="url(#leaf-pt-BR)"/></svg>AdBlocker</a>
+      <a href="privacy.html#pt-BR">Política de Privacidade</a>
+      <details>
+        <summary>Idioma · Português (Brasil)</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Suporte do AdBlocker</h1>
+    <p class="meta">iPhone · iPad · AdBlocker 2.0</p>
+    <p class="lede">O AdBlocker funciona no Safari do iPhone e do iPad. Você pode bloquear anúncios, atualizar filtros e adicionar um site de cada vez gratuitamente. Não é preciso criar uma conta.</p>
+    <div class="summary">
+      <p><strong>Entrar em contato com o suporte</strong> · <a href="mailto:adspornblock@gmail.com">adspornblock@gmail.com</a></p>
+      <p>Conte onde você tocou, o que esperava e o que aconteceu. Informe o modelo do aparelho e as versões do AdBlocker e do iOS ou iPadOS. Não envie endereços privados, histórico de navegação, senhas ou dados de pagamento.</p>
+    </div>
+
+    <section>
+      <h2>Como bloquear anúncios no Safari?</h2>
+      <p>Abra a aba “Proteção” e toque em “Bloquear anúncios grátis”. Se pulou a configuração inicial, ative “Bloquear anúncios”.</p>
+      <p>Quando o app solicitar, toque em “Abrir Ajustes”. Se a tela inicial dos Ajustes aparecer, acesse Apps → Safari → Extensões. Selecione “AdBlocker — Anúncios”. Ative “Permitir Extensão”. Para bloquear anúncios, basta essa extensão.</p>
+      <p>Volte ao AdBlocker. Assim que o Safari confirmar que as regras estão ativas, recarregue a página. Uma lista grande pode levar mais de um minuto para ser processada. O contador mostra a quantidade de regras ativas. O Safari não informa ao AdBlocker quantos anúncios bloqueou.</p>
+    </section>
+
+    <section>
+      <h2>Como bloquear um site?</h2>
+      <p>Na primeira vez que abrir o AdBlocker, toque em “Bloquear um site”. Depois, acesse “Regras” → “Regras próprias” e toque em “Adicionar regra” ou no sinal de mais. Cole um link como <code>https://social.example/feed</code>. Confira se a prévia mostra <code>social.example</code> e toque em “Adicionar”.</p>
+      <p>Na primeira configuração, toque em “Ativar e abrir Ajustes” no AdBlocker. Se você já ativou “Regras próprias” e só falta a permissão, toque em “Abrir Ajustes”. Nos ajustes do Safari, permita o uso da extensão separada “AdBlocker — Regras próprias” e volte ao AdBlocker.</p>
+      <p>Se a extensão já tiver permissão e o filtro estiver desativado, toque em “Ativar”. Com os dois ativos, é só esperar que o Safari aplique a nova regra.</p>
+      <p>A regra vale para o domínio e seus subdomínios. Para bloquear só um subdomínio e os que estão abaixo dele, digite o nome completo desse subdomínio sem <code>https://</code>. Para apagar um endereço, deslize o dedo para a esquerda sobre ele.</p>
+    </section>
+
+    <section>
+      <h2>Por que ainda vejo anúncios?</h2>
+      <p>Confira o status na aba “Proteção”, a permissão da extensão e os sites confiáveis. A Navegação Privada exige uma permissão à parte. Para atualizar os filtros ativos, acesse “Mais” → “Atualizar agora”. A atualização pode usar dados móveis. Em “Fontes dos filtros”, você pode conferir cada lista.</p>
+      <p>Alguns anúncios vêm do mesmo endereço que a página ou o vídeo. Bloquear esse endereço pode impedir que o conteúdo carregue. O AdBlocker só filtra páginas no Safari.</p>
+    </section>
+
+    <section>
+      <h2>O que fazer se uma página parar de funcionar?</h2>
+      <p>Abra o menu da página na barra de endereços do Safari. Desative os bloqueadores de conteúdo para o site e recarregue a página. Isso também pode afetar outros bloqueadores. Teste o site e volte a ativar o bloqueio pelo mesmo menu. No AdBlocker, confira as instruções em “Mais” → “Um site não funciona”.</p>
+    </section>
+
+    <section>
+      <h2>Como manter minhas regras ao atualizar o app?</h2>
+      <p>Atualize o AdBlocker no mesmo aparelho, sem apagar o app. Acesse “Regras” → “Regras próprias”, limpe o campo de busca e toque em “Mostrar todas as regras” se o botão aparecer. Se a leitura da lista falhar, desbloqueie o aparelho e toque em “Ler as regras novamente”. Confira as entradas ignoradas e, se necessário, adicione um domínio no formato aceito.</p>
+    </section>
+
+    <section>
+      <h2>Por que o widget pede para abrir o AdBlocker?</h2>
+      <p>O sistema pode pausar uma atualização em segundo plano. Abra “Proteção” e aguarde a resposta do Safari. Para ativar um só filtro, use o seletor dele no app. A Central de Controle e o app Atalhos permitem alterar vários filtros de uma vez. Você ainda precisa autorizar as extensões nos Ajustes.</p>
+    </section>
+
+    <section>
+      <h2>O que está incluído na assinatura?</h2>
+      <p>Com a assinatura mensal ou anual, você pode bloquear rastreadores e sites adultos conhecidos, ocultar avisos de cookies e pop-ups, adicionar sites confiáveis, colar vários endereços de uma vez e importar ou exportar listas. Consulte os preços e as condições em “Mais” → “Ver planos”. O filtro de conteúdo adulto só funciona no Safari e pode deixar passar alguns sites.</p>
+    </section>
+
+    <section>
+      <h2>Como restaurar uma compra ou cancelar a assinatura?</h2>
+      <p>Inicie sessão na Conta Apple usada na compra. Toque em “Mais” → “Restaurar compras”. Se ocorrer um erro, confira a conexão e tente de novo. Restaurar a compra não recupera listas apagadas.</p>
+      <p>A assinatura se renova automaticamente. Para cancelar, acesse Ajustes → seu nome → Assinaturas → AdBlocker pelo menos 24 horas antes do fim do período atual. Apagar o app não cancela a assinatura. Ao fim do período de acesso, os filtros pagos e as exceções ficam em pausa. Suas entradas continuam no aparelho.</p>
+      <p><a href="https://support.apple.com/pt-br/118428">Gerenciar assinaturas</a></p>
+    </section>
+
+    <footer>
+      <div class="links">
+        <a href="privacy.html#pt-BR">Política de Privacidade</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Termos de Uso</a>
+        <a href="https://apps.apple.com/app/id1585844334">Ver na App Store</a>
+      </div>
+      <p>Este site usa o GitHub Pages para hospedagem. O GitHub registra os endereços IP de quem visita o site por motivos de segurança. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Declaração Geral de Privacidade do GitHub</a></p>
+    </footer>
+  </article>
+
+  <article id="en" lang="en" tabindex="-1" data-title="AdBlocker support">
+    <nav aria-label="Page navigation">
+      <a class="brand" href="./#en"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="leaf-en" x1="20%" y1="15%" x2="74%" y2="95%"><stop stop-color="#f6ff26"/><stop offset=".47" stop-color="#8ef500"/><stop offset="1" stop-color="#00b928"/></linearGradient></defs><rect width="64" height="64" rx="17" fill="#061f0b"/><path d="M30 5.3Q32 4 34 5.3C49 15 52 10 54 16L30.4 36.2Q29.9 36.6 29.3 36.1L21.5 28.7Q20 27.5 18.5 28.8L16.7 30.3Q15.3 32 16.8 33.4L27.4 44Q29.6 45.7 31.7 43.9L54.3 23C55 40 47 50 34 58Q32 59.3 29.3 58C14 49 8 38 9.3 17Q9.7 13.7 13 12.8Q23 10 30 5.3Z" fill="url(#leaf-en)"/></svg>AdBlocker</a>
+      <a href="privacy.html#en">Privacy Policy</a>
+      <details>
+        <summary>Language · English</summary>
+        <div class="languages">
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>AdBlocker support</h1>
+    <p class="meta">iPhone · iPad · AdBlocker 2.0</p>
+    <p class="lede">AdBlocker works in Safari on iPhone and iPad. You can block ads, update filters and add sites one at a time for free. No account is needed.</p>
+    <div class="summary">
+      <p><strong>Contact support</strong> · <a href="mailto:adspornblock@gmail.com">adspornblock@gmail.com</a></p>
+      <p>Tell us what you tapped, what you expected and what happened. Include your device model and the versions of AdBlocker and iOS or iPadOS. Please leave out private addresses, browsing history, passwords and payment details.</p>
+    </div>
+
+    <section>
+      <h2>How do I block ads in Safari?</h2>
+      <p>Open “Protection” and tap “Block ads for free”. If you skipped setup, turn on “Block Ads”.</p>
+      <p>Tap “Open Settings” when prompted. If the main Settings screen opens, go to Apps → Safari → Extensions. Choose “AdBlocker — Advertising” and turn on Allow Extension. This is the only extension you need for ads.</p>
+      <p>Return to AdBlocker. Wait for Safari to confirm that the rules are active, then reload the page. A large list can take over a minute. The counter shows active rules. Safari doesn’t tell AdBlocker how many ads it has blocked.</p>
+    </section>
+
+    <section>
+      <h2>How do I block a website?</h2>
+      <p>On first launch, tap “Block a site”. Later, go to “Rules” → “Custom Rules” and tap “Add rule” or the plus sign. Paste a link such as <code>https://social.example/feed</code>. Check that the preview shows <code>social.example</code>, then tap “Add”.</p>
+      <p>The first time you set this up, tap “Turn on and open Settings” in AdBlocker. If “Custom Rules” is on and only the permission is missing, tap “Open Settings”. Allow the separate “AdBlocker — Custom Rules” extension in Safari settings and return to AdBlocker.</p>
+      <p>If the extension already has permission but the filter is off, tap “Turn on”. Once both are on, just wait for Safari to apply the new rule.</p>
+      <p>The rule covers the domain and its subdomains. To block only a subdomain and its own subdomains, type its full name without <code>https://</code>. To remove an address, swipe left on it.</p>
+    </section>
+
+    <section>
+      <h2>Why do I still see ads?</h2>
+      <p>Check the status under “Protection”, the extension permission and your list of trusted sites. Private Browsing has a separate permission. To update active filters, choose “More” → “Update now”. This may use cellular data. Under “Filter sources”, you can check each list.</p>
+      <p>Some ads load from the same address as the page or video. Blocking that address can also prevent the content from loading. AdBlocker filters Safari pages only.</p>
+    </section>
+
+    <section>
+      <h2>What if a page stops working?</h2>
+      <p>In Safari, open the page menu in the address bar. Turn off content blockers for that site and reload. This may also affect other blockers. Test the page, then use the same menu to turn blocking back on. See “More” → “A site isn’t working” in AdBlocker for instructions.</p>
+    </section>
+
+    <section>
+      <h2>How do I keep my rules when I update?</h2>
+      <p>Update on the same device without deleting the app. In “Rules” → “Custom Rules”, clear the search. If you see “Show all rules”, tap it. If the list can’t be read, unlock your device and tap “Retry reading rules”. Check any skipped entries and add a supported domain if needed.</p>
+    </section>
+
+    <section>
+      <h2>Why does the widget ask me to open AdBlocker?</h2>
+      <p>The system can pause an update in the background. Open “Protection” and wait for Safari to respond. To enable one filter, use its switch in the app. Control Center and Shortcuts can change several filters at once. You still grant permissions in Settings.</p>
+    </section>
+
+    <section>
+      <h2>What’s included with a subscription?</h2>
+      <p>A monthly or yearly subscription adds filters for trackers, known adult sites, cookie notices and pop-ups. You can also add trusted sites, paste several addresses at once and import or export lists. Open “More” → “See plans” for prices and terms. The adult filter can miss sites and only works in Safari.</p>
+    </section>
+
+    <section>
+      <h2>How do I restore or cancel my subscription?</h2>
+      <p>Sign in with the Apple Account you used for the purchase. Open “More” → “Restore purchases”. If it fails, check your connection and try again. Restoring a purchase doesn’t recover deleted lists.</p>
+      <p>Subscriptions renew automatically. To cancel, go to Settings → your name → Subscriptions → AdBlocker at least 24 hours before the end of the current period. Deleting the app won’t cancel the subscription. When access ends, paid filters and exceptions pause. Your entries stay on the device.</p>
+      <p><a href="https://support.apple.com/en-us/118428">Managing subscriptions</a></p>
+    </section>
+
+    <footer>
+      <div class="links">
+        <a href="privacy.html#en">Privacy Policy</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a>
+        <a href="https://apps.apple.com/app/id1585844334">View on the App Store</a>
+      </div>
+      <p>GitHub Pages hosts this site. GitHub logs visitors’ IP addresses for security. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a></p>
+    </footer>
+  </article>
+</main>
+<script>
+  (() => {
+    const pages = Array.from(document.querySelectorAll("article[lang]"));
+    const find = value => pages.find(page => page.id.toLowerCase() === value);
+    const requested = new URLSearchParams(location.search).get("lang");
+    const fragment = () => find(location.hash.slice(1).toLowerCase());
+    const fromApp = () => {
+      const code = (requested || "").toLowerCase().replaceAll("_", "-");
+      const base = code.split("-")[0];
+      return find(code) || find(base === "pt" ? "pt-br" : base) || find("en");
+    };
+    const update = () => {
+      const page = fragment() || (requested ? fromApp() : find("en"));
+      if ((location.hash || requested) && location.hash !== "#" + page.id) {
+        location.replace("#" + page.id);
+      }
+      document.documentElement.lang = page.lang;
+      document.title = page.dataset.title;
+      for (const other of pages) other.querySelector("details").open = false;
+    };
+    addEventListener("hashchange", update);
+    update();
+  })();
+</script>
+</body>
+</html>

@@ -5,61 +5,811 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <meta name="referrer" content="no-referrer">
-  <title>AdBlocker Privacy Policy</title>
+  <meta name="description" content="Safari applies AdBlocker’s rules on your device. AdBlocker can’t see your browsing history, the pages you visit or the requests Safari blocks. You don’t need an AdBlocker account.">
+  <link rel="canonical" href="https://vbrnv87.github.io/adblocker/privacy.html">
+  <title>Privacy Policy · AdBlocker</title>
   <style>
-    :root { --paper: #f9fbf5; --ink: #16231e; --muted: #46564f; --link: #236520; --line: #d3ddce; }
-    @media (prefers-color-scheme: dark) {
-      :root { --paper: #0c1312; --ink: #f1f6ed; --muted: #b6c4bd; --link: #b4e665; --line: #31443c; }
+    :root { color-scheme:light dark; --paper:#f9fbf5; --ink:#16231e; --body:#263a32; --note:#46564f; --link:#236520; --line:#d3ddce; --soft:#eaf4df; }
+    @media (prefers-color-scheme:dark) {
+      :root { --paper:#090d0f; --ink:#f1f6ed; --body:#dce7e1; --note:#b6c4bd; --link:#a5d94f; --line:#31443c; --soft:#182823; }
     }
-    body { margin: 0; color: var(--ink); background: var(--paper); font: 17px/1.6 -apple-system, system-ui, sans-serif; }
-    main { max-width: 42rem; margin: auto; padding: 3rem clamp(1.15rem, 5vw, 3.5rem) 4rem; overflow-wrap: anywhere; }
-    header { padding-bottom: 1.15rem; border-bottom: 1px solid var(--line); }
-    h1 { margin: 0; font-size: clamp(2rem, 6vw, 2.85rem); line-height: 1.1; letter-spacing: -0.035em; }
-    h2 { margin: 2rem 0 0.6rem; font-size: 1.3rem; line-height: 1.25; }
-    p { margin: 0.6rem 0; }
-    header p { color: var(--muted); font-size: 0.94rem; }
-    .intro { font-size: 1.18rem; margin: 1.4rem 0; }
-    a { color: var(--link); text-underline-offset: 0.2em; }
-    a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+    * { box-sizing:border-box }
+    body { margin:0; color:var(--body); background:var(--paper); font:1.0625rem/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; -webkit-text-size-adjust:100%; overflow-wrap:anywhere; }
+    main { max-width:45rem; margin:auto; padding:clamp(2rem,6vw,4.7rem) clamp(1.25rem,4vw,2rem) 4rem; }
+    h1,h2 { color:var(--ink); line-height:1.16; text-wrap:balance; }
+    h1 { font-size:clamp(2.2rem,6vw,3rem); margin:.6rem 0; letter-spacing:-.025em; }
+    h2 { font-size:1.4rem; letter-spacing:-.012em; margin:2.1rem 0 .65rem; }
+    p { margin:0 0 .9rem; }
+    a { color:var(--link); text-underline-offset:.18em; }
+    a:focus-visible { outline:3px solid currentColor; outline-offset:3px; }
+    .brand { display:flex; align-items:center; gap:.68rem; color:var(--ink); font-size:1.25rem; font-weight:650; }
+    .brand { margin-right:auto; letter-spacing:-.03em; }
+    .mark { width:1.75rem; height:1.75rem; flex-shrink:0; }
+    nav, .links { display:flex; flex-wrap:wrap; align-items:center; gap:.75rem 1.15rem; }
+    nav { padding-bottom:1.45rem; border-bottom:1px solid var(--line); margin-bottom:1.8rem; }
+    nav a, .links a { padding-block:.5rem; }
+    article:focus { outline:none; }
+    article { display:none; }
+    #en, article:target { display:block; }
+    article:target ~ #en { display:none; }
+    details { margin:0; }
+    summary { cursor:pointer; padding-block:.5rem; color:var(--link); }
+    summary:focus-visible { outline:3px solid currentColor; outline-offset:3px; }
+    .languages { display:grid; grid-template-columns:repeat(auto-fit,minmax(11.5rem,1fr)); gap:.125rem .875rem; padding:.75rem 1rem; border-radius:.75rem; background:var(--soft); }
+    .languages a { padding:.375rem 0; }
+    details[open] { width:100%; }
+    .summary a { display:inline-block; text-underline-offset:.2em; }
+    .summary p:last-child { margin-bottom:0; }
+    @media print { nav, .links { display:none; } }
+    .meta,footer { font-size:.94rem; color:var(--note); }
+    .meta { text-wrap:balance; }
+    .summary { margin:1.65rem 0; padding:1.15rem 1.3rem; color:var(--ink); background:var(--soft); border-radius:1rem; }
+    footer { border-top:1px solid var(--line); margin-top:2rem; padding-top:1.25rem; }
+    @media print { h1,h2 { break-after:avoid } body { background:white; color:black; font-size:11pt } main { padding:0 } }
+    article { scroll-margin-block-start:clamp(2rem,6vw,4.7rem); }
+    .languages { grid-template-columns:repeat(auto-fit,minmax(min(100%,11.5rem),1fr)); }
+    .brand { text-decoration:none; }
+    .mark { width:2.1rem; height:2.1rem; }
+    .summary a { font-weight:600; }
+    .links { margin-bottom:.8rem; }
+    .lede { color:var(--note); margin-top:.85rem; }
+    @media (max-width:38rem) { .brand { flex-basis:100%; } nav { gap:.3rem 1rem; } }
   </style>
 </head>
 <body>
 <main>
-  <header>
-    <h1>AdBlocker Privacy Policy</h1>
-    <p>AdBlocker 2.0 for iPhone and iPad · Updated <time datetime="2026-12-15">December 15, 2026</time></p>
-  </header>
-  <p class="intro">Safari applies AdBlocker’s rules on your device. AdBlocker cannot see your browsing history, which pages you visit or which requests Safari blocks. You can use the app without an AdBlocker account.</p>
+  <article id="ru" lang="ru" tabindex="-1" data-title="Политика конфиденциальности · AdBlocker">
+    <nav aria-label="Навигация по странице">
+      <a class="brand" href="./#ru"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="leaf-ru" x1="20%" y1="15%" x2="74%" y2="95%"><stop stop-color="#f6ff26"/><stop offset=".47" stop-color="#8ef500"/><stop offset="1" stop-color="#00b928"/></linearGradient></defs><rect width="64" height="64" rx="17" fill="#061f0b"/><path d="M30 5.3Q32 4 34 5.3C49 15 52 10 54 16L30.4 36.2Q29.9 36.6 29.3 36.1L21.5 28.7Q20 27.5 18.5 28.8L16.7 30.3Q15.3 32 16.8 33.4L27.4 44Q29.6 45.7 31.7 43.9L54.3 23C55 40 47 50 34 58Q32 59.3 29.3 58C14 49 8 38 9.3 17Q9.7 13.7 13 12.8Q23 10 30 5.3Z" fill="url(#leaf-ru)"/></svg>AdBlocker</a>
+      <a href="./#ru">Поддержка</a>
+      <details>
+        <summary>Язык · Русский</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Политика конфиденциальности</h1>
+    <p class="meta">iPhone · iPad · AdBlocker 2.0 · <time datetime="2026-12-31">Обновлено 31 декабря 2026 года</time></p>
+    <p class="lede">Safari применяет правила AdBlocker на вашем устройстве. Приложение не видит историю просмотра, посещённые страницы и запросы, которые заблокировал Safari. Учётная запись AdBlocker не нужна.</p>
 
-  <h2>How blocking works</h2>
-  <p>You choose which content blockers to enable in Safari. The app builds rule lists on your device and gives them to Safari through its content blocker extensions. The counts you see in the app show how many rules are active. They do not measure traffic.</p>
-  <p>AdBlocker uses no advertising or analytics SDKs and does not sell personal information or track you across apps or websites.</p>
+    <section>
+      <h2>Как работает блокировка</h2>
+      <p>Вы выбираете, какие расширения включить. AdBlocker составляет списки правил на устройстве и передаёт их Safari через расширения блокировки контента. Счётчики показывают количество действующих правил. Приложение не измеряет трафик.</p>
+      <p>В AdBlocker нет рекламных и аналитических SDK. Разработчик не продаёт персональные данные и не отслеживает ваши действия в других приложениях и на сайтах.</p>
+    </section>
 
-  <h2>What stays on your device</h2>
-  <p>The app stores your custom rules, trusted sites, disabled rules and settings. It also keeps filter files, backup copies used for recovery, version and update information, and records of which rules Safari accepted. The app and its extensions share the files and settings needed to apply the rules and display filter status. The widget and Control Center can show this status to anyone who can see your screen.</p>
-  <p>When you paste addresses or choose a file, AdBlocker reads the input locally to prepare a preview. The app saves the rules you confirm. AdBlocker does not upload the input or your lists to the developer or the filter providers.</p>
+    <section>
+      <h2>Что хранится на устройстве</h2>
+      <p>AdBlocker сохраняет ваши правила, доверенные сайты, отключённые записи и настройки. Также на устройстве хранятся файлы фильтров, резервные копии для восстановления, сведения о версиях, обновлениях и списках правил, которые принял Safari. Приложение и расширения используют общие файлы и настройки, чтобы применять правила и показывать состояние фильтров. Любой, кто видит ваш экран, может узнать состояние фильтров по виджету или в Пункте управления.</p>
+      <p>Когда вы вставляете адреса или выбираете файл, AdBlocker читает данные на устройстве и показывает их для проверки. Приложение сохраняет подтверждённые правила. Оно не отправляет введённые данные и ваши списки разработчику или поставщикам фильтров.</p>
+    </section>
 
-  <h2>Filter updates</h2>
-  <p>The app includes filter lists that work offline. To check for updates to active filters, it connects to <a href="https://www.jsdelivr.com/terms/privacy-policy">jsDelivr</a> for HaGeZi lists and to <a href="https://easylist.to/">EasyList</a> for EasyList and EasyPrivacy. Automatic checks are on by default and can run in the background. You can turn them off in More and still update manually.</p>
-  <p>These services and their network providers receive ordinary connection information, including your IP address, the requested list, request time and, when available, cache identifiers for the public file. A file name can indicate the filter category you use. Each provider controls its own logs and retention periods.</p>
+    <section>
+      <h2>Обновления фильтров</h2>
+      <p>Встроенные списки работают без интернета. Чтобы проверить обновления включённых фильтров, AdBlocker обращается к <a href="https://www.jsdelivr.com/terms/privacy-policy">jsDelivr</a> за списками HaGeZi и к <a href="https://easylist.to/">EasyList</a> за списками EasyList и EasyPrivacy. Автоматические проверки включены по умолчанию и могут выполняться в фоновом режиме. На вкладке «Ещё» их можно отключить и по-прежнему обновлять списки вручную.</p>
+      <p>Эти сервисы и их сетевые провайдеры получают ваш IP-адрес, имя запрошенного списка, время запроса и, если они есть, идентификаторы кэша общедоступного файла. По имени файла можно определить категорию фильтра. Каждый поставщик сам ведёт журналы и устанавливает сроки их хранения.</p>
+    </section>
 
-  <h2>Purchases and Apple services</h2>
-  <p>Apple processes purchases, subscriptions, refunds and restorations. AdBlocker checks transaction details supplied by the App Store, such as the product, expiration date and revocation status, to determine Premium access. The developer does not receive your payment card details. Apple may provide reports and diagnostics to developers under your Apple settings and <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</p>
-  <p>If you use Siri or Shortcuts, Apple’s services may process your request, including an address you provide. Your device backup settings may include locally stored app data. AdBlocker does not run its own cloud sync service.</p>
+    <section>
+      <h2>Покупки и службы Apple</h2>
+      <p>Apple обрабатывает покупки, подписки, возвраты средств и восстановление покупок. Для проверки доступа к платным функциям AdBlocker использует сведения о транзакции из App Store, в том числе идентификатор товара, дату окончания действия и статус отзыва. Разработчик не получает реквизитов платёжной карты. Apple может предоставлять разработчикам отчёты и диагностические данные в соответствии с вашими настройками и своей политикой конфиденциальности.</p>
+      <p>При использовании Siri или «Команд» службы Apple могут обрабатывать ваш запрос, включая указанный вами адрес сайта. В зависимости от настроек данные приложения могут попасть в резервную копию устройства. У AdBlocker нет собственного сервиса облачной синхронизации.</p>
+      <p><a href="https://www.apple.com/legal/privacy/">Политика конфиденциальности Apple</a></p>
+    </section>
 
-  <h2>What you choose to share</h2>
-  <p>Copying an address puts it on the system clipboard. A text export includes all valid custom domains, even disabled ones and those hidden by search. It skips legacy entries with paths or ports and unsupported rules. It omits on/off states, trusted sites and settings. Sharing filter status includes the app version and category states, without your site lists or browsing history. You choose the recipient in the system share sheet. Files, clipboard contents and shared copies are subject to the settings and policies of the destinations you choose.</p>
-  <p>If you email the developer, your email address and message are used to answer your request. Please leave out private browsing details. For questions about the retention or deletion of your correspondence, contact the developer below.</p>
+    <section>
+      <h2>Чем вы делитесь</h2>
+      <p>При копировании адрес попадает в системный буфер обмена. Экспорт в текстовый файл включает все допустимые домены из ваших правил, даже отключённые или скрытые поиском. Приложение пропускает старые записи с путями или портами и неподдерживаемые правила. В файл не входят состояния переключателей, доверенные сайты и настройки.</p>
+      <p>Сводка о фильтрах содержит версию приложения и состояние каждой категории. В ней нет списков сайтов и истории просмотра. Получателя вы выбираете в системном меню «Поделиться». На файлы, содержимое буфера обмена и переданные копии распространяются настройки и правила выбранных вами сервисов.</p>
+      <p>Если вы пишете разработчику, он использует ваш адрес электронной почты и текст письма, чтобы ответить. Не включайте в письмо личные сведения о просмотренных страницах.</p>
+    </section>
 
-  <h2>Your controls and data retention</h2>
-  <p>You can turn off each extension in Settings → Apps → Safari → Extensions. Swipe left to delete an entry from Custom Rules or Trusted Sites. Switching off a filter or letting Premium expire keeps saved choices for later use. After changing rules, allow Safari to apply the new list.</p>
-  <p>Saved settings and rules remain on the device until changed or removed. The app replaces older filter copies as it updates. The system can clear cached downloads. To remove the app and its local data, choose Delete App. Offloading keeps your documents and settings. Manage device backups, exported files and shared copies separately. Deleting the app does not cancel a subscription. You can manage subscriptions in your Apple Account settings.</p>
+    <section>
+      <h2>Управление данными и сроки хранения</h2>
+      <p>Чтобы отключить отдельное расширение, откройте «Настройки» → «Приложения» → Safari → «Расширения». Для удаления записи в разделе «Свои правила» или «Доверенные сайты» смахните её влево. При отключении фильтра или окончании подписки приложение сохраняет ваш выбор. После изменения правил дайте Safari время применить новый список.</p>
+      <p>Правила и настройки остаются на устройстве, пока вы их не измените или не удалите. При обновлении приложение заменяет старые файлы фильтров. Система может очистить кэш загрузок.</p>
+      <p>Чтобы удалить AdBlocker и его локальные данные, выберите «Удалить приложение». При сгрузке документы и настройки сохраняются. Резервными копиями устройства, экспортированными файлами и отправленными копиями нужно управлять отдельно. Удаление приложения не отменяет подписку. Подписками можно управлять в настройках Аккаунта Apple.</p>
+    </section>
 
-  <h2>This page and policy updates</h2>
-  <p>GitHub Pages hosts this policy. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> logs visitor IP addresses for security. This page contains no analytics scripts. External links open services with their own privacy policies. Updates to this policy will appear here with a revised date.</p>
+    <section>
+      <h2>Об этой странице</h2>
+      <p>Здесь нет скриптов аналитики. Внешние ссылки ведут на сайты со своими политиками конфиденциальности.</p>
+    </section>
 
-  <h2>Contact</h2>
-  <p>For privacy questions or requests, email <a href="mailto:adspornblock@gmail.com">adspornblock@gmail.com</a>.</p>
+    <div class="summary">
+      <p><strong>Написать в поддержку</strong> · <a href="mailto:adspornblock@gmail.com">adspornblock@gmail.com</a></p>
+      <p>По вопросам конфиденциальности, хранения или удаления переписки напишите разработчику по адресу выше. Если политика изменится, на этой странице появится новая редакция с датой обновления.</p>
+    </div>
+
+    <footer>
+      <div class="links">
+        <a href="./#ru">Поддержка</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Условия использования</a>
+        <a href="https://apps.apple.com/app/id1585844334">Открыть в App Store</a>
+      </div>
+      <p>Сайт размещён на GitHub Pages. В целях безопасности GitHub регистрирует IP-адреса посетителей. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Общее заявление GitHub о конфиденциальности</a></p>
+    </footer>
+  </article>
+
+  <article id="uk" lang="uk" tabindex="-1" data-title="Політика конфіденційності · AdBlocker">
+    <nav aria-label="Навігація сторінкою">
+      <a class="brand" href="./#uk"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="leaf-uk" x1="20%" y1="15%" x2="74%" y2="95%"><stop stop-color="#f6ff26"/><stop offset=".47" stop-color="#8ef500"/><stop offset="1" stop-color="#00b928"/></linearGradient></defs><rect width="64" height="64" rx="17" fill="#061f0b"/><path d="M30 5.3Q32 4 34 5.3C49 15 52 10 54 16L30.4 36.2Q29.9 36.6 29.3 36.1L21.5 28.7Q20 27.5 18.5 28.8L16.7 30.3Q15.3 32 16.8 33.4L27.4 44Q29.6 45.7 31.7 43.9L54.3 23C55 40 47 50 34 58Q32 59.3 29.3 58C14 49 8 38 9.3 17Q9.7 13.7 13 12.8Q23 10 30 5.3Z" fill="url(#leaf-uk)"/></svg>AdBlocker</a>
+      <a href="./#uk">Підтримка</a>
+      <details>
+        <summary>Мова · Українська</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Політика конфіденційності</h1>
+    <p class="meta">iPhone · iPad · AdBlocker 2.0 · <time datetime="2026-12-31">Оновлено 31 грудня 2026 року</time></p>
+    <p class="lede">Safari застосовує правила AdBlocker на вашому пристрої. Програма не бачить історії перегляду, відвіданих сторінок і запитів, які заблокував Safari. Обліковий запис AdBlocker не потрібен.</p>
+
+    <section>
+      <h2>Як працює блокування</h2>
+      <p>Ви вибираєте, які розширення ввімкнути. AdBlocker формує списки правил на пристрої й передає їх Safari через розширення для блокування вмісту. Лічильники показують кількість активних правил. Вони не вимірюють трафік.</p>
+      <p>В AdBlocker немає рекламних чи аналітичних SDK. Розробник не продає персональні дані й не відстежує ваші дії в інших програмах і на сайтах.</p>
+    </section>
+
+    <section>
+      <h2>Що залишається на пристрої</h2>
+      <p>AdBlocker зберігає ваші правила, довірені сайти, вимкнені правила й параметри. На пристрої також є файли фільтрів, резервні копії для відновлення, відомості про версії, оновлення та списки правил, які прийняв Safari. Програма й розширення спільно використовують файли та параметри, потрібні для застосування правил і показу стану фільтрів. Усі, хто бачить ваш екран, можуть побачити цей стан у віджеті або Центрі керування.</p>
+      <p>Коли ви вставляєте адреси чи вибираєте файл, AdBlocker зчитує дані на пристрої для попереднього перегляду. Програма зберігає підтверджені вами правила. Вона не надсилає введені дані або ваші списки розробнику чи постачальникам фільтрів.</p>
+    </section>
+
+    <section>
+      <h2>Оновлення фільтрів</h2>
+      <p>Вбудовані списки працюють без інтернету. Щоб перевірити наявність оновлень активних фільтрів, AdBlocker звертається до <a href="https://www.jsdelivr.com/terms/privacy-policy">jsDelivr</a> за списками HaGeZi й до <a href="https://easylist.to/">EasyList</a> за списками EasyList та EasyPrivacy. Автоматичні перевірки стандартно ввімкнено. Вони можуть відбуватися у фоновому режимі. На вкладці «Ще» їх можна вимкнути й надалі оновлювати списки вручну.</p>
+      <p>Ці сервіси та їхні мережеві провайдери отримують вашу IP-адресу, назву запитаного списку, час запиту й за наявності ідентифікатори кешу загальнодоступного файлу. Назва файлу може вказувати на категорію фільтра, яким ви користуєтеся. Кожен постачальник сам веде журнали й визначає строки їх зберігання.</p>
+    </section>
+
+    <section>
+      <h2>Покупки й сервіси Apple</h2>
+      <p>Apple обробляє покупки, передплати, повернення коштів і відновлення покупок. Щоб перевірити доступ до платних функцій, AdBlocker використовує відомості про транзакцію з App Store, зокрема ідентифікатор продукту, дату завершення дії та стан відкликання. Розробник не отримує реквізитів платіжної картки. Apple може надавати розробникам звіти й діагностичні дані відповідно до ваших параметрів і своєї політики конфіденційності.</p>
+      <p>Коли ви користуєтеся Siri або швидкими командами, сервіси Apple можуть обробляти ваш запит, зокрема вказану вами адресу. Залежно від налаштувань резервна копія пристрою може містити локальні дані програми. AdBlocker не має власного сервісу хмарної синхронізації.</p>
+      <p><a href="https://www.apple.com/legal/privacy/">Політика конфіденційності Apple</a></p>
+    </section>
+
+    <section>
+      <h2>Чим ви ділитеся</h2>
+      <p>Скопійована адреса потрапляє до системного буфера обміну. Під час експорту в текстовий файл потрапляють усі допустимі домени з ваших правил, навіть вимкнені або приховані пошуком. Програма пропускає старі записи зі шляхами чи портами й непідтримувані правила. Файл не містить станів перемикачів, довірених сайтів і параметрів.</p>
+      <p>Звіт про фільтри містить версію програми й стан кожної категорії. У ньому немає списків сайтів та історії перегляду. Ви вибираєте отримувача в системному меню «Поширити». Для файлів, вмісту буфера обміну й поширених копій діють налаштування та правила вибраних вами сервісів.</p>
+      <p>Якщо ви пишете розробнику, він використовує вашу електронну адресу й текст листа, щоб відповісти на запит. Не додавайте приватних відомостей про переглянуті сторінки.</p>
+    </section>
+
+    <section>
+      <h2>Керування даними й строки зберігання</h2>
+      <p>Щоб вимкнути окреме розширення, відкрийте «Параметри» → «Програми» → Safari → «Розширення». Щоб видалити запис у розділі «Власні правила» або «Довірені сайти», проведіть пальцем по ньому ліворуч. Якщо вимкнути фільтр або дочекатися завершення передплати, ваш вибір збережеться. Після редагування дайте Safari час застосувати нові правила.</p>
+      <p>Параметри й правила залишаються на пристрої, доки ви їх не зміните або не видалите. Під час оновлення програма замінює старі файли фільтрів. Система може очистити кеш завантажень.</p>
+      <p>Щоб видалити AdBlocker і локальні дані, виберіть «Видалити програму». Якщо вивантажити програму, документи й параметри збережуться. Резервними копіями пристрою, експортованими файлами й поширеними копіями потрібно керувати окремо. Видалення програми не скасовує передплату. Керувати передплатами можна в параметрах облікового запису Apple.</p>
+    </section>
+
+    <section>
+      <h2>Про цю сторінку</h2>
+      <p>На цій сторінці немає скриптів аналітики. Зовнішні посилання ведуть до сервісів із власними політиками конфіденційності.</p>
+    </section>
+
+    <div class="summary">
+      <p><strong>Написати до служби підтримки</strong> · <a href="mailto:adspornblock@gmail.com">adspornblock@gmail.com</a></p>
+      <p>Якщо у вас є запитання або запити щодо приватності, зокрема щодо зберігання чи видалення листування, напишіть розробнику на вказану вище адресу. Зміни до цієї політики з’являтимуться тут з оновленою датою.</p>
+    </div>
+
+    <footer>
+      <div class="links">
+        <a href="./#uk">Підтримка</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Умови використання</a>
+        <a href="https://apps.apple.com/app/id1585844334">Переглянути в App Store</a>
+      </div>
+      <p>Сайт розміщено на GitHub Pages. З міркувань безпеки GitHub реєструє IP-адреси відвідувачів. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Загальна заява GitHub про конфіденційність</a></p>
+    </footer>
+  </article>
+
+  <article id="de" lang="de" tabindex="-1" data-title="Datenschutzrichtlinie · AdBlocker">
+    <nav aria-label="Seitennavigation">
+      <a class="brand" href="./#de"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="leaf-de" x1="20%" y1="15%" x2="74%" y2="95%"><stop stop-color="#f6ff26"/><stop offset=".47" stop-color="#8ef500"/><stop offset="1" stop-color="#00b928"/></linearGradient></defs><rect width="64" height="64" rx="17" fill="#061f0b"/><path d="M30 5.3Q32 4 34 5.3C49 15 52 10 54 16L30.4 36.2Q29.9 36.6 29.3 36.1L21.5 28.7Q20 27.5 18.5 28.8L16.7 30.3Q15.3 32 16.8 33.4L27.4 44Q29.6 45.7 31.7 43.9L54.3 23C55 40 47 50 34 58Q32 59.3 29.3 58C14 49 8 38 9.3 17Q9.7 13.7 13 12.8Q23 10 30 5.3Z" fill="url(#leaf-de)"/></svg>AdBlocker</a>
+      <a href="./#de">Support</a>
+      <details>
+        <summary>Sprache · Deutsch</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Datenschutzrichtlinie</h1>
+    <p class="meta">iPhone · iPad · AdBlocker 2.0 · <time datetime="2026-12-31">Aktualisiert am 31. Dezember 2026</time></p>
+    <p class="lede">Safari wendet die Regeln von AdBlocker auf deinem Gerät an. AdBlocker hat keinen Einblick in deinen Browserverlauf, die besuchten Seiten oder die von Safari blockierten Anfragen. Du brauchst kein AdBlocker-Konto.</p>
+
+    <section>
+      <h2>So funktioniert die Blockierung</h2>
+      <p>Du bestimmst, welche Erweiterungen du aktivierst. AdBlocker erstellt die Regellisten auf deinem Gerät und stellt sie Safari über die Inhaltsblocker zur Verfügung. Die Zähler zeigen die Anzahl der aktiven Regeln an. Sie messen keinen Datenverkehr.</p>
+      <p>AdBlocker verwendet keine Werbe- oder Analyse-SDKs. Der Entwickler verkauft keine personenbezogenen Daten und verfolgt deine Aktivitäten nicht über Apps oder Websites hinweg.</p>
+    </section>
+
+    <section>
+      <h2>Was auf deinem Gerät bleibt</h2>
+      <p>AdBlocker speichert deine eigenen Regeln, vertrauenswürdige Websites, deaktivierte Regeln und Einstellungen. Hinzu kommen Filterdateien, Sicherungskopien für die Wiederherstellung, Angaben zu Versionen und Updates sowie Informationen darüber, welche Regellisten Safari angenommen hat. Die App und ihre Erweiterungen nutzen gemeinsam die Dateien und Einstellungen, die sie zum Anwenden der Regeln und zur Anzeige des Filterstatus brauchen. Wer deinen Bildschirm sehen kann, sieht unter Umständen auch den Status im Widget oder im Kontrollzentrum.</p>
+      <p>Wenn du Adressen einfügst oder eine Datei auswählst, liest AdBlocker die Daten für die Vorschau auf deinem Gerät ein. Die App speichert die von dir bestätigten Regeln. Weder deine Eingaben noch deine Listen werden an den Entwickler oder die Filteranbieter gesendet.</p>
+    </section>
+
+    <section>
+      <h2>Filterupdates</h2>
+      <p>Die mitgelieferten Listen funktionieren offline. Um aktive Filter auf Updates zu prüfen, ruft AdBlocker die HaGeZi-Listen bei <a href="https://www.jsdelivr.com/terms/privacy-policy">jsDelivr</a> und die Listen EasyList und EasyPrivacy bei <a href="https://easylist.to/">EasyList</a> ab. Die automatische Prüfung ist standardmäßig aktiviert und kann im Hintergrund laufen. Unter „Mehr“ kannst du sie abschalten. Manuelle Updates sind weiterhin möglich.</p>
+      <p>Diese Dienste und ihre Netzwerkanbieter erhalten deine IP-Adresse, den Namen der angeforderten Liste, den Zeitpunkt der Anfrage und gegebenenfalls Cache-Kennungen der öffentlichen Datei. Aus dem Dateinamen lässt sich unter Umständen die verwendete Filterkategorie ableiten. Jeder Anbieter verwaltet seine eigenen Protokolle und legt die Aufbewahrungsfristen selbst fest.</p>
+    </section>
+
+    <section>
+      <h2>Käufe und Apple-Dienste</h2>
+      <p>Apple wickelt Käufe, Abonnements, Erstattungen und die Wiederherstellung von Käufen ab. Um den Zugriff auf kostenpflichtige Funktionen zu prüfen, verwendet AdBlocker Transaktionsdaten aus dem App Store, etwa die Produktkennung, das Ablaufdatum und den Widerrufsstatus. Der Entwickler erhält keine Zahlungskartendaten. Je nach deinen Einstellungen bei Apple und gemäß den Datenschutzbestimmungen von Apple kann Apple Entwicklern Berichte und Diagnosedaten bereitstellen.</p>
+      <p>Wenn du Siri oder Kurzbefehle verwendest, können Apple-Dienste deine Anfrage einschließlich einer angegebenen Webadresse verarbeiten. Je nach deinen Einstellungen kann das Gerätebackup lokale App-Daten enthalten. AdBlocker betreibt keinen eigenen Dienst zur Cloud-Synchronisierung.</p>
+      <p><a href="https://www.apple.com/legal/privacy/">Datenschutzrichtlinie von Apple</a></p>
+    </section>
+
+    <section>
+      <h2>Was du selbst weitergibst</h2>
+      <p>Kopierte Adressen landen in der Zwischenablage des Systems. Beim Textexport werden alle gültigen Domains aus deinen eigenen Regeln übernommen, auch deaktivierte und durch die Suche ausgeblendete Einträge. Ältere Einträge mit Pfaden oder Ports und nicht unterstützte Regeln werden übersprungen. Schalterstellungen, vertrauenswürdige Websites und Einstellungen sind in der Datei nicht enthalten.</p>
+      <p>Der Filterstatusbericht enthält die App-Version und den Status der einzelnen Kategorien. Deine Websitelisten und dein Browserverlauf sind nicht enthalten. Du wählst das Ziel im Teilen-Menü des Systems aus. Für Dateien, Inhalte der Zwischenablage und geteilte Kopien gelten die Einstellungen und Richtlinien der gewählten Ziele.</p>
+      <p>Wenn du dem Entwickler eine E-Mail schreibst, verwendet er deine E-Mail-Adresse und deine Nachricht, um dir zu antworten. Bitte lass private Angaben zu besuchten Seiten weg.</p>
+    </section>
+
+    <section>
+      <h2>Deine Optionen und die Speicherdauer</h2>
+      <p>Einzelne Erweiterungen kannst du unter „Einstellungen“ → „Apps“ → „Safari“ → „Erweiterungen“ ausschalten. Wische unter „Eigene Regeln“ oder „Vertrauenswürdige Websites“ auf einem Eintrag nach links, um ihn zu löschen. Wenn du einen Filter ausschaltest oder dein Abo ausläuft, bleibt deine Auswahl gespeichert. Nach Änderungen kann es etwas dauern, bis Safari die neuen Regeln anwendet.</p>
+      <p>Einstellungen und Regeln bleiben auf deinem Gerät, bis du sie änderst oder entfernst. Bei Updates ersetzt die App ältere Filterdateien. Das System kann zwischengespeicherte Downloads löschen.</p>
+      <p>Mit „App löschen“ entfernst du AdBlocker und die lokalen App-Daten. Beim Auslagern bleiben Dokumente und Einstellungen erhalten. Gerätebackups, exportierte Dateien und geteilte Kopien verwaltest du getrennt. Das Löschen der App beendet dein Abo nicht. Abos verwaltest du in den Einstellungen deines Apple Accounts.</p>
+    </section>
+
+    <section>
+      <h2>Diese Seite</h2>
+      <p>Diese Seite enthält keine Analyseskripte. Externe Links führen zu Diensten mit eigenen Datenschutzbestimmungen.</p>
+    </section>
+
+    <div class="summary">
+      <p><strong>Support kontaktieren</strong> · <a href="mailto:adspornblock@gmail.com">adspornblock@gmail.com</a></p>
+      <p>Bei Fragen oder Anliegen zum Datenschutz, auch zur Aufbewahrung oder Löschung deiner Korrespondenz, erreichst du den Entwickler unter der oben genannten Adresse. Änderungen an dieser Erklärung erscheinen hier mit aktualisiertem Datum.</p>
+    </div>
+
+    <footer>
+      <div class="links">
+        <a href="./#de">Support</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Nutzungsbedingungen</a>
+        <a href="https://apps.apple.com/app/id1585844334">Im App Store ansehen</a>
+      </div>
+      <p>Diese Website wird auf GitHub Pages gehostet. GitHub protokolliert die IP-Adressen der Besucher aus Sicherheitsgründen. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Allgemeine Datenschutzerklärung von GitHub</a></p>
+    </footer>
+  </article>
+
+  <article id="es" lang="es" tabindex="-1" data-title="Política de privacidad · AdBlocker">
+    <nav aria-label="Navegación por la página">
+      <a class="brand" href="./#es"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="leaf-es" x1="20%" y1="15%" x2="74%" y2="95%"><stop stop-color="#f6ff26"/><stop offset=".47" stop-color="#8ef500"/><stop offset="1" stop-color="#00b928"/></linearGradient></defs><rect width="64" height="64" rx="17" fill="#061f0b"/><path d="M30 5.3Q32 4 34 5.3C49 15 52 10 54 16L30.4 36.2Q29.9 36.6 29.3 36.1L21.5 28.7Q20 27.5 18.5 28.8L16.7 30.3Q15.3 32 16.8 33.4L27.4 44Q29.6 45.7 31.7 43.9L54.3 23C55 40 47 50 34 58Q32 59.3 29.3 58C14 49 8 38 9.3 17Q9.7 13.7 13 12.8Q23 10 30 5.3Z" fill="url(#leaf-es)"/></svg>AdBlocker</a>
+      <a href="./#es">Soporte</a>
+      <details>
+        <summary>Idioma · Español (España)</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Política de privacidad</h1>
+    <p class="meta">iPhone · iPad · AdBlocker 2.0 · <time datetime="2026-12-31">Actualizado el 31 de diciembre de 2026</time></p>
+    <p class="lede">Safari aplica las reglas de AdBlocker en tu dispositivo. AdBlocker no tiene acceso al historial de navegación, a las páginas que visitas ni a las solicitudes que bloquea Safari. No necesitas una cuenta de AdBlocker.</p>
+
+    <section>
+      <h2>Cómo funciona el bloqueo</h2>
+      <p>Tú eliges qué extensiones activar. AdBlocker crea listas de reglas en el dispositivo y las pasa a Safari a través de sus extensiones de bloqueo de contenido. Los contadores indican cuántas reglas hay activas. No miden el tráfico.</p>
+      <p>AdBlocker no usa SDK de publicidad ni de análisis. El desarrollador no vende datos personales ni rastrea tu actividad entre apps o sitios web.</p>
+    </section>
+
+    <section>
+      <h2>Qué se guarda en el dispositivo</h2>
+      <p>AdBlocker guarda tus reglas personalizadas, los sitios de confianza, las reglas desactivadas y los ajustes. También conserva los archivos de los filtros, copias de seguridad para la recuperación de datos, información sobre versiones y actualizaciones y un registro de las listas de reglas que ha aceptado Safari. La app y sus extensiones comparten los archivos y ajustes necesarios para aplicar las reglas y mostrar el estado de los filtros. Quien pueda ver tu pantalla también podrá ver ese estado en el widget o en el centro de control.</p>
+      <p>Cuando pegas direcciones o seleccionas un archivo, AdBlocker lee los datos en tu dispositivo para mostrarte una vista previa. La app guarda las reglas que confirmas. No envía esos datos ni tus listas al desarrollador ni a los proveedores de filtros.</p>
+    </section>
+
+    <section>
+      <h2>Actualización de los filtros</h2>
+      <p>Las listas incluidas en la app funcionan sin conexión. Para buscar actualizaciones de los filtros activos, AdBlocker consulta <a href="https://www.jsdelivr.com/terms/privacy-policy">jsDelivr</a> para las listas de HaGeZi y <a href="https://easylist.to/">EasyList</a> para EasyList y EasyPrivacy. La búsqueda automática está activada por omisión y puede ejecutarse en segundo plano. Puedes desactivarla en «Más» y seguir actualizando las listas manualmente.</p>
+      <p>Estos servicios y sus proveedores de red reciben tu dirección IP, el nombre de la lista solicitada, la hora de la solicitud y, si están disponibles, los identificadores de caché del archivo público. El nombre del archivo puede indicar qué categoría de filtro usas. Cada proveedor gestiona sus propios registros y decide cuánto tiempo los conserva.</p>
+    </section>
+
+    <section>
+      <h2>Compras y servicios de Apple</h2>
+      <p>Apple gestiona las compras, las suscripciones, los reembolsos y la restauración de compras. Para comprobar el acceso a las funciones de pago, AdBlocker usa datos de la transacción que facilita el App Store, como el identificador del producto, la fecha de caducidad y el estado de revocación. El desarrollador no recibe los datos de tu tarjeta. Apple puede facilitar informes y datos de diagnóstico a los desarrolladores según tus ajustes y su política de privacidad.</p>
+      <p>Si usas Siri o Atajos, los servicios de Apple pueden procesar tu petición, incluida la dirección que indiques. Según tus ajustes, la copia de seguridad del dispositivo puede incluir datos locales de la app. AdBlocker no tiene un servicio propio de sincronización en la nube.</p>
+      <p><a href="https://www.apple.com/legal/privacy/">Política de privacidad de Apple</a></p>
+    </section>
+
+    <section>
+      <h2>Qué eliges compartir</h2>
+      <p>Al copiar una dirección, esta se guarda en el portapapeles del sistema. El archivo de texto exportado incluye todos los dominios válidos de tus reglas personalizadas, incluso los desactivados o los que la búsqueda oculta. La app omite las entradas antiguas con rutas o puertos y las reglas no compatibles. El archivo no incluye el estado de los interruptores, los sitios de confianza ni los ajustes.</p>
+      <p>El informe de filtros incluye la versión de la app y el estado de cada categoría. No contiene tus listas de sitios ni tu historial de navegación. Eliges el destinatario en el menú Compartir del sistema. A los archivos, al contenido del portapapeles y a las copias compartidas se les aplican los ajustes y las políticas de los destinos que elijas.</p>
+      <p>Si escribes al desarrollador por correo electrónico, usará tu dirección de correo y tu mensaje para responderte. Evita incluir detalles privados de tu navegación.</p>
+    </section>
+
+    <section>
+      <h2>Tus opciones y la conservación de los datos</h2>
+      <p>Puedes desactivar cada extensión en Ajustes → Apps → Safari → Extensiones. Para borrar una entrada de «Reglas personalizadas» o «Sitios de confianza», desliza el dedo hacia la izquierda sobre ella. Si desactivas un filtro o caduca la suscripción, se conservarán tus preferencias. Después de editar las reglas, dale tiempo a Safari para que aplique la nueva lista.</p>
+      <p>Los ajustes y las reglas permanecen en el dispositivo hasta que los cambies o elimines. Al actualizarse, la app sustituye los archivos antiguos de los filtros. El sistema puede borrar las descargas almacenadas en caché.</p>
+      <p>Selecciona «Eliminar app» para borrar AdBlocker y sus datos locales. Si eliges «Desinstalar app», se conservan los documentos y los ajustes. Gestiona por separado las copias de seguridad del dispositivo, los archivos exportados y las copias compartidas. Eliminar la app no cancela la suscripción. Puedes gestionar tus suscripciones en los ajustes de tu cuenta de Apple.</p>
+    </section>
+
+    <section>
+      <h2>Sobre esta página</h2>
+      <p>Esta página no contiene scripts de análisis. Los enlaces externos llevan a servicios que tienen sus propias políticas de privacidad.</p>
+    </section>
+
+    <div class="summary">
+      <p><strong>Contactar con el equipo de soporte</strong> · <a href="mailto:adspornblock@gmail.com">adspornblock@gmail.com</a></p>
+      <p>Si tienes dudas o solicitudes sobre privacidad, incluso sobre la conservación o eliminación de tu correspondencia, escribe al desarrollador a la dirección indicada arriba. Los cambios en esta política se publicarán aquí con la fecha de actualización.</p>
+    </div>
+
+    <footer>
+      <div class="links">
+        <a href="./#es">Soporte</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Condiciones de uso</a>
+        <a href="https://apps.apple.com/app/id1585844334">Ver en App Store</a>
+      </div>
+      <p>GitHub Pages aloja este sitio web. GitHub registra las direcciones IP de los visitantes por motivos de seguridad. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Declaración general de privacidad de GitHub</a></p>
+    </footer>
+  </article>
+
+  <article id="es-MX" lang="es-MX" tabindex="-1" data-title="Política de privacidad · AdBlocker">
+    <nav aria-label="Navegación de la página">
+      <a class="brand" href="./#es-MX"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="leaf-es-MX" x1="20%" y1="15%" x2="74%" y2="95%"><stop stop-color="#f6ff26"/><stop offset=".47" stop-color="#8ef500"/><stop offset="1" stop-color="#00b928"/></linearGradient></defs><rect width="64" height="64" rx="17" fill="#061f0b"/><path d="M30 5.3Q32 4 34 5.3C49 15 52 10 54 16L30.4 36.2Q29.9 36.6 29.3 36.1L21.5 28.7Q20 27.5 18.5 28.8L16.7 30.3Q15.3 32 16.8 33.4L27.4 44Q29.6 45.7 31.7 43.9L54.3 23C55 40 47 50 34 58Q32 59.3 29.3 58C14 49 8 38 9.3 17Q9.7 13.7 13 12.8Q23 10 30 5.3Z" fill="url(#leaf-es-MX)"/></svg>AdBlocker</a>
+      <a href="./#es-MX">Soporte</a>
+      <details>
+        <summary>Idioma · Español (México)</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Política de privacidad</h1>
+    <p class="meta">iPhone · iPad · AdBlocker 2.0 · <time datetime="2026-12-31">Actualizado el 31 de diciembre de 2026</time></p>
+    <p class="lede">Safari aplica las reglas de AdBlocker en tu dispositivo. AdBlocker no tiene acceso al historial de navegación, a las páginas que visitas ni a las solicitudes que bloquea Safari. No necesitas una cuenta de AdBlocker.</p>
+
+    <section>
+      <h2>Cómo funciona el bloqueo</h2>
+      <p>Tú decides qué extensiones activar. AdBlocker crea listas de reglas en tu dispositivo y las comparte con Safari mediante sus extensiones de bloqueo de contenido. Los contadores muestran cuántas reglas están activas. No miden el tráfico.</p>
+      <p>AdBlocker no usa SDK de publicidad ni de análisis. El desarrollador no vende datos personales ni rastrea tu actividad entre apps o sitios web.</p>
+    </section>
+
+    <section>
+      <h2>Qué se guarda en el dispositivo</h2>
+      <p>AdBlocker guarda tus reglas personalizadas, tus sitios de confianza, las reglas desactivadas y la configuración. También conserva los archivos de los filtros, respaldos para recuperar los datos, información sobre versiones y actualizaciones y un registro de las listas de reglas que aceptó Safari. La app y sus extensiones comparten los archivos y la configuración que necesitan para aplicar las reglas y mostrar el estado de los filtros. Quien pueda ver tu pantalla también podrá ver ese estado en el widget o en el centro de control.</p>
+      <p>Cuando pegas direcciones o seleccionas un archivo, AdBlocker lee los datos en tu dispositivo para mostrarte una vista previa. La app guarda las reglas que confirmas. No envía esos datos ni tus listas al desarrollador ni a los proveedores de filtros.</p>
+    </section>
+
+    <section>
+      <h2>Actualización de los filtros</h2>
+      <p>Las listas incluidas en la app funcionan sin conexión. Para buscar actualizaciones de los filtros activos, AdBlocker consulta <a href="https://www.jsdelivr.com/terms/privacy-policy">jsDelivr</a> para las listas de HaGeZi y <a href="https://easylist.to/">EasyList</a> para EasyList y EasyPrivacy. La búsqueda automática está activada de forma predeterminada y puede ejecutarse en segundo plano. Puedes desactivarla en “Más” y seguir actualizando las listas manualmente.</p>
+      <p>Estos servicios y sus proveedores de red reciben tu dirección IP, el nombre de la lista solicitada, la hora de la solicitud y, si están disponibles, los identificadores de caché del archivo público. El nombre del archivo puede indicar qué categoría de filtro usas. Cada proveedor administra sus propios registros y decide cuánto tiempo los conserva.</p>
+    </section>
+
+    <section>
+      <h2>Compras y servicios de Apple</h2>
+      <p>Apple procesa las compras, las suscripciones, los reembolsos y la restauración de compras. Para verificar el acceso a las funciones de pago, AdBlocker usa datos de la transacción que proporciona App Store, como el identificador del producto, la fecha de vencimiento y el estado de revocación. El desarrollador no recibe los datos de tu tarjeta. Apple puede proporcionar informes y datos de diagnóstico a los desarrolladores según tu configuración y su política de privacidad.</p>
+      <p>Si usas Siri o Atajos, los servicios de Apple pueden procesar tu solicitud, incluida la dirección que proporciones. Según tu configuración, el respaldo del dispositivo puede incluir datos locales de la app. AdBlocker no tiene un servicio propio de sincronización en la nube.</p>
+      <p><a href="https://www.apple.com/legal/privacy/">Política de privacidad de Apple</a></p>
+    </section>
+
+    <section>
+      <h2>Qué eliges compartir</h2>
+      <p>Al copiar una dirección, esta se guarda en el portapapeles del sistema. El archivo de texto exportado incluye todos los dominios válidos de tus reglas personalizadas, incluso los desactivados o los que la búsqueda oculta. La app omite las entradas antiguas con rutas o puertos y las reglas no compatibles. El archivo no incluye el estado de los interruptores, los sitios de confianza ni la configuración.</p>
+      <p>El informe de filtros incluye la versión de la app y el estado de cada categoría. No contiene tus listas de sitios ni tu historial de navegación. Tú eliges al destinatario en el menú Compartir del sistema. Los archivos, el contenido del portapapeles y las copias compartidas se rigen por la configuración y las políticas de los destinos que elijas.</p>
+      <p>Si escribes al desarrollador por correo electrónico, usará tu dirección de correo y tu mensaje para responderte. Evita incluir detalles privados de tu navegación.</p>
+    </section>
+
+    <section>
+      <h2>Tus opciones y la conservación de los datos</h2>
+      <p>Puedes desactivar cada extensión en Configuración → Apps → Safari → Extensiones. Para borrar una entrada de “Reglas personalizadas” o “Sitios de confianza”, desliza el dedo hacia la izquierda sobre ella. Si desactivas un filtro o vence la suscripción, se conservarán tus preferencias. Después de editar las reglas, dale tiempo a Safari para que aplique la nueva lista.</p>
+      <p>La configuración y las reglas permanecen en el dispositivo hasta que las cambies o elimines. Al actualizarse, la app reemplaza los archivos antiguos de los filtros. El sistema puede borrar las descargas almacenadas en caché.</p>
+      <p>Selecciona “Eliminar app” para borrar AdBlocker y sus datos locales. Si eliges “Desinstalar app”, se conservan los documentos y la configuración. Administra por separado los respaldos del dispositivo, los archivos exportados y las copias compartidas. Eliminar la app no cancela la suscripción. Puedes administrar tus suscripciones en la configuración de tu cuenta de Apple.</p>
+    </section>
+
+    <section>
+      <h2>Sobre esta página</h2>
+      <p>Esta página no contiene scripts de análisis. Los enlaces externos llevan a servicios que tienen sus propias políticas de privacidad.</p>
+    </section>
+
+    <div class="summary">
+      <p><strong>Contactar al equipo de soporte</strong> · <a href="mailto:adspornblock@gmail.com">adspornblock@gmail.com</a></p>
+      <p>Si tienes preguntas o solicitudes sobre privacidad, incluso sobre cómo se guardan o eliminan tus mensajes, escríbele al desarrollador a la dirección que aparece arriba. Los cambios en esta política se publicarán aquí con la fecha de actualización.</p>
+    </div>
+
+    <footer>
+      <div class="links">
+        <a href="./#es-MX">Soporte</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Términos de uso</a>
+        <a href="https://apps.apple.com/app/id1585844334">Ver en App Store</a>
+      </div>
+      <p>Este sitio se aloja en GitHub Pages. GitHub registra las direcciones IP de quienes lo visitan por motivos de seguridad. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Declaración general de privacidad de GitHub</a></p>
+    </footer>
+  </article>
+
+  <article id="fr" lang="fr" tabindex="-1" data-title="Politique de confidentialité · AdBlocker">
+    <nav aria-label="Navigation dans la page">
+      <a class="brand" href="./#fr"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="leaf-fr" x1="20%" y1="15%" x2="74%" y2="95%"><stop stop-color="#f6ff26"/><stop offset=".47" stop-color="#8ef500"/><stop offset="1" stop-color="#00b928"/></linearGradient></defs><rect width="64" height="64" rx="17" fill="#061f0b"/><path d="M30 5.3Q32 4 34 5.3C49 15 52 10 54 16L30.4 36.2Q29.9 36.6 29.3 36.1L21.5 28.7Q20 27.5 18.5 28.8L16.7 30.3Q15.3 32 16.8 33.4L27.4 44Q29.6 45.7 31.7 43.9L54.3 23C55 40 47 50 34 58Q32 59.3 29.3 58C14 49 8 38 9.3 17Q9.7 13.7 13 12.8Q23 10 30 5.3Z" fill="url(#leaf-fr)"/></svg>AdBlocker</a>
+      <a href="./#fr">Assistance</a>
+      <details>
+        <summary>Langue · Français (France)</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Politique de confidentialité</h1>
+    <p class="meta">iPhone · iPad · AdBlocker 2.0 · <time datetime="2026-12-31">Mise à jour le 31 décembre 2026</time></p>
+    <p class="lede">Safari applique les règles d’AdBlocker sur votre appareil. AdBlocker n’a accès ni à votre historique de navigation, ni aux pages que vous consultez, ni aux requêtes bloquées par Safari. Vous n’avez pas besoin de compte AdBlocker.</p>
+
+    <section>
+      <h2>Fonctionnement du blocage</h2>
+      <p>Vous choisissez les extensions à activer. AdBlocker crée des listes de règles sur l’appareil et les transmet à Safari par l’intermédiaire de ses extensions de blocage de contenu. Les compteurs indiquent le nombre de règles actives. Ils ne mesurent pas le trafic.</p>
+      <p>AdBlocker n’utilise aucun SDK publicitaire ou d’analyse. Le développeur ne vend pas de données personnelles et ne suit pas votre activité d’une app ou d’un site à l’autre.</p>
+    </section>
+
+    <section>
+      <h2>Données conservées sur l’appareil</h2>
+      <p>AdBlocker enregistre vos règles personnalisées, vos sites de confiance, les règles désactivées et vos réglages. L’app conserve aussi les fichiers des filtres, des copies de sauvegarde pour la restauration, des informations sur les versions et les mises à jour ainsi qu’un historique des listes de règles acceptées par Safari. L’app et ses extensions partagent les fichiers et les réglages nécessaires pour appliquer les règles et afficher l’état des filtres. Toute personne qui voit votre écran peut voir cet état dans le widget ou le centre de contrôle.</p>
+      <p>Lorsque vous collez des adresses ou choisissez un fichier, AdBlocker lit les données sur votre appareil pour afficher un aperçu. L’app enregistre les règles que vous confirmez. Elle n’envoie ni ces données ni vos listes au développeur ou aux fournisseurs de filtres.</p>
+    </section>
+
+    <section>
+      <h2>Mises à jour des filtres</h2>
+      <p>Les listes intégrées fonctionnent hors ligne. Pour vérifier si des mises à jour sont disponibles pour les filtres actifs, AdBlocker consulte <a href="https://www.jsdelivr.com/terms/privacy-policy">jsDelivr</a> pour les listes HaGeZi et <a href="https://easylist.to/">EasyList</a> pour EasyList et EasyPrivacy. Les vérifications automatiques sont activées par défaut et peuvent s’effectuer en arrière-plan. Vous pouvez les désactiver dans « Plus » et continuer à mettre les listes à jour manuellement.</p>
+      <p>Ces services et leurs fournisseurs de réseau reçoivent votre adresse IP, le nom de la liste demandée, l’heure de la requête et, le cas échéant, les identifiants de cache du fichier public. Le nom du fichier peut indiquer la catégorie de filtre utilisée. Chaque fournisseur gère ses propres journaux et fixe leur durée de conservation.</p>
+    </section>
+
+    <section>
+      <h2>Achats et services Apple</h2>
+      <p>Apple gère les achats, les abonnements, les remboursements et la restauration des achats. Pour vérifier l’accès aux fonctionnalités payantes, AdBlocker utilise des données de transaction fournies par l’App Store, comme l’identifiant du produit, la date d’expiration et l’état de révocation. Le développeur ne reçoit pas les coordonnées de votre carte bancaire. Apple peut fournir aux développeurs des rapports et des données de diagnostic selon vos réglages et sa politique de confidentialité.</p>
+      <p>Si vous utilisez Siri ou Raccourcis, les services Apple peuvent traiter votre demande, y compris l’adresse que vous indiquez. Selon vos réglages, la sauvegarde de l’appareil peut comprendre les données locales de l’app. AdBlocker n’a pas son propre service de synchronisation dans le cloud.</p>
+      <p><a href="https://www.apple.com/legal/privacy/">Politique de confidentialité d’Apple</a></p>
+    </section>
+
+    <section>
+      <h2>Données que vous choisissez de partager</h2>
+      <p>Une adresse copiée est placée dans le presse-papiers du système. Le fichier texte exporté contient tous les domaines valides de vos règles personnalisées, même ceux qui sont désactivés ou masqués par la recherche. L’app ignore les anciennes entrées avec un chemin ou un port et les règles non prises en charge. Le fichier n’inclut ni l’état des interrupteurs, ni les sites de confiance, ni les réglages.</p>
+      <p>Le rapport sur les filtres indique la version de l’app et l’état de chaque catégorie. Il ne contient ni vos listes de sites ni votre historique de navigation. Vous choisissez le destinataire dans le menu de partage du système. Les fichiers, le contenu du presse-papiers et les copies partagées sont soumis aux réglages et aux politiques des destinations que vous choisissez.</p>
+      <p>Si vous écrivez au développeur par e-mail, il utilise votre adresse e-mail et votre message pour vous répondre. Évitez de communiquer des détails privés sur votre navigation.</p>
+    </section>
+
+    <section>
+      <h2>Vos choix et la conservation des données</h2>
+      <p>Vous pouvez désactiver chaque extension dans Réglages → Apps → Safari → Extensions. Pour supprimer une entrée de « Règles personnalisées » ou « Sites de confiance », balayez-la vers la gauche. Si vous désactivez un filtre ou si votre abonnement expire, vos choix restent enregistrés. Après toute modification, laissez à Safari le temps d’appliquer la nouvelle liste.</p>
+      <p>Vos réglages et vos règles restent sur l’appareil jusqu’à ce que vous les modifiiez ou les supprimiez. Lors des mises à jour, l’app remplace les anciens fichiers de filtres. Le système peut effacer les téléchargements mis en cache.</p>
+      <p>Choisissez « Supprimer l’app » pour retirer AdBlocker et ses données locales. L’option « Décharger l’app » conserve vos documents et réglages. Gérez séparément les sauvegardes de l’appareil, les fichiers exportés et les copies partagées. La suppression de l’app ne résilie pas l’abonnement. Vous pouvez gérer vos abonnements dans les réglages de votre compte Apple.</p>
+    </section>
+
+    <section>
+      <h2>À propos de cette page</h2>
+      <p>Cette page ne contient aucun script d’analyse. Les liens externes mènent à des services qui ont leur propre politique de confidentialité.</p>
+    </section>
+
+    <div class="summary">
+      <p><strong>Contacter l’assistance</strong> · <a href="mailto:adspornblock@gmail.com">adspornblock@gmail.com</a></p>
+      <p>Pour toute question ou demande concernant la confidentialité, y compris la conservation ou la suppression de vos échanges, écrivez au développeur à l’adresse ci-dessus. Toute modification de cette politique sera publiée ici avec la date de mise à jour.</p>
+    </div>
+
+    <footer>
+      <div class="links">
+        <a href="./#fr">Assistance</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Conditions d’utilisation</a>
+        <a href="https://apps.apple.com/app/id1585844334">Voir sur l’App Store</a>
+      </div>
+      <p>Ce site est hébergé par GitHub Pages. GitHub enregistre les adresses IP des visiteurs à des fins de sécurité. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Déclaration générale de confidentialité de GitHub</a></p>
+    </footer>
+  </article>
+
+  <article id="fr-CA" lang="fr-CA" tabindex="-1" data-title="Politique de confidentialité · AdBlocker">
+    <nav aria-label="Navigation sur la page">
+      <a class="brand" href="./#fr-CA"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="leaf-fr-CA" x1="20%" y1="15%" x2="74%" y2="95%"><stop stop-color="#f6ff26"/><stop offset=".47" stop-color="#8ef500"/><stop offset="1" stop-color="#00b928"/></linearGradient></defs><rect width="64" height="64" rx="17" fill="#061f0b"/><path d="M30 5.3Q32 4 34 5.3C49 15 52 10 54 16L30.4 36.2Q29.9 36.6 29.3 36.1L21.5 28.7Q20 27.5 18.5 28.8L16.7 30.3Q15.3 32 16.8 33.4L27.4 44Q29.6 45.7 31.7 43.9L54.3 23C55 40 47 50 34 58Q32 59.3 29.3 58C14 49 8 38 9.3 17Q9.7 13.7 13 12.8Q23 10 30 5.3Z" fill="url(#leaf-fr-CA)"/></svg>AdBlocker</a>
+      <a href="./#fr-CA">Soutien</a>
+      <details>
+        <summary>Langue · Français (Canada)</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Politique de confidentialité</h1>
+    <p class="meta">iPhone · iPad · AdBlocker 2.0 · <time datetime="2026-12-31">Mise à jour le 31 décembre 2026</time></p>
+    <p class="lede">Safari applique les règles d’AdBlocker sur votre appareil. AdBlocker n’a accès ni à votre historique de navigation, ni aux pages que vous consultez, ni aux requêtes bloquées par Safari. Vous n’avez pas besoin de compte AdBlocker.</p>
+
+    <section>
+      <h2>Fonctionnement du blocage</h2>
+      <p>Vous choisissez les extensions à activer. AdBlocker crée des listes de règles sur l’appareil et les transmet à Safari par l’intermédiaire de ses extensions de blocage de contenu. Les compteurs indiquent le nombre de règles actives. Ils ne mesurent pas le trafic.</p>
+      <p>AdBlocker n’utilise aucun SDK publicitaire ou d’analyse. Le développeur ne vend pas de renseignements personnels et ne suit pas vos activités d’une app ou d’un site Web à l’autre.</p>
+    </section>
+
+    <section>
+      <h2>Données conservées sur l’appareil</h2>
+      <p>AdBlocker enregistre vos règles personnalisées, vos sites de confiance, les règles désactivées et vos réglages. L’app conserve aussi les fichiers des filtres, des copies de sauvegarde pour la restauration, des renseignements sur les versions et les mises à jour ainsi qu’un historique des listes de règles acceptées par Safari. L’app et ses extensions partagent les fichiers et les réglages nécessaires pour appliquer les règles et afficher l’état des filtres. Toute personne qui voit votre écran peut voir cet état dans le widget ou le centre de contrôle.</p>
+      <p>Lorsque vous collez des adresses ou choisissez un fichier, AdBlocker lit les données sur votre appareil pour afficher un aperçu. L’app enregistre les règles que vous confirmez. Elle n’envoie ni ces données ni vos listes au développeur ou aux fournisseurs de filtres.</p>
+    </section>
+
+    <section>
+      <h2>Mises à jour des filtres</h2>
+      <p>Les listes intégrées fonctionnent hors ligne. Pour vérifier si des mises à jour sont disponibles pour les filtres actifs, AdBlocker consulte <a href="https://www.jsdelivr.com/terms/privacy-policy">jsDelivr</a> pour les listes HaGeZi et <a href="https://easylist.to/">EasyList</a> pour EasyList et EasyPrivacy. Les vérifications automatiques sont activées par défaut et peuvent s’effectuer en arrière-plan. Vous pouvez les désactiver dans « Plus » et continuer à mettre les listes à jour manuellement.</p>
+      <p>Ces services et leurs fournisseurs de réseau reçoivent votre adresse IP, le nom de la liste demandée, l’heure de la requête et, le cas échéant, les identifiants de cache du fichier public. Le nom du fichier peut indiquer la catégorie de filtre utilisée. Chaque fournisseur gère ses propres journaux et fixe leur durée de conservation.</p>
+    </section>
+
+    <section>
+      <h2>Achats et services Apple</h2>
+      <p>Apple traite les achats, les abonnements, les remboursements et la restauration des achats. Pour vérifier l’accès aux fonctionnalités payantes, AdBlocker utilise des données de transaction fournies par l’App Store, comme l’identifiant du produit, la date d’expiration et l’état de révocation. Le développeur ne reçoit pas les renseignements de votre carte de paiement. Apple peut transmettre aux développeurs des rapports et des données de diagnostic selon vos réglages et sa politique de confidentialité.</p>
+      <p>Si vous utilisez Siri ou Raccourcis, les services d’Apple peuvent traiter votre demande, y compris l’adresse que vous précisez. Selon vos réglages, la sauvegarde de l’appareil peut comprendre les données locales de l’app. AdBlocker n’a pas son propre service de synchronisation infonuagique.</p>
+      <p><a href="https://www.apple.com/legal/privacy/">Politique de confidentialité d’Apple</a></p>
+    </section>
+
+    <section>
+      <h2>Données que vous choisissez de partager</h2>
+      <p>Une adresse copiée est placée dans le presse-papiers du système. Le fichier texte exporté contient tous les domaines valides de vos règles personnalisées, même ceux qui sont désactivés ou masqués par la recherche. L’app ignore les anciennes entrées avec un chemin ou un port et les règles non prises en charge. Le fichier n’inclut ni l’état des commutateurs, ni les sites de confiance, ni les réglages.</p>
+      <p>Le rapport sur les filtres indique la version de l’app et l’état de chaque catégorie. Il ne contient ni vos listes de sites ni votre historique de navigation. Vous choisissez le destinataire dans le menu de partage du système. Les fichiers, le contenu du presse-papiers et les copies partagées sont soumis aux réglages et aux politiques des destinations que vous choisissez.</p>
+      <p>Si vous écrivez au développeur par courriel, il utilise votre adresse courriel et votre message pour répondre à votre demande. Évitez d’inclure des renseignements privés sur votre navigation.</p>
+    </section>
+
+    <section>
+      <h2>Vos choix et la conservation des données</h2>
+      <p>Vous pouvez désactiver chaque extension dans Réglages → Apps → Safari → Extensions. Pour supprimer une entrée de « Règles personnalisées » ou « Sites de confiance », balayez-la vers la gauche. Si vous désactivez un filtre ou si votre abonnement expire, vos choix restent enregistrés. Après toute modification, laissez à Safari le temps d’appliquer la nouvelle liste.</p>
+      <p>Vos réglages et vos règles restent sur l’appareil jusqu’à ce que vous les modifiiez ou les supprimiez. Lors des mises à jour, l’app remplace les anciens fichiers de filtres. Le système peut effacer les téléchargements mis en cache.</p>
+      <p>Choisissez « Supprimer l’app » pour retirer AdBlocker et ses données locales. L’option « Décharger l’app » conserve vos documents et réglages. Gérez séparément les sauvegardes de l’appareil, les fichiers exportés et les copies partagées. La suppression de l’app n’annule pas l’abonnement. Vous pouvez gérer vos abonnements dans les réglages de votre compte Apple.</p>
+    </section>
+
+    <section>
+      <h2>À propos de cette page</h2>
+      <p>Cette page ne contient aucun script d’analyse. Les liens externes mènent à des services qui ont leur propre politique de confidentialité.</p>
+    </section>
+
+    <div class="summary">
+      <p><strong>Joindre le soutien</strong> · <a href="mailto:adspornblock@gmail.com">adspornblock@gmail.com</a></p>
+      <p>Pour toute question ou demande concernant la confidentialité, y compris la conservation ou la suppression de vos courriels, écrivez au développeur à l’adresse ci-dessus. Toute modification de cette politique sera publiée ici avec la date de mise à jour.</p>
+    </div>
+
+    <footer>
+      <div class="links">
+        <a href="./#fr-CA">Soutien</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Conditions d’utilisation</a>
+        <a href="https://apps.apple.com/app/id1585844334">Afficher dans l’App Store</a>
+      </div>
+      <p>Ce site est hébergé par GitHub Pages. GitHub enregistre les adresses IP des visiteurs à des fins de sécurité. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Déclaration générale de confidentialité de GitHub</a></p>
+    </footer>
+  </article>
+
+  <article id="pt-BR" lang="pt-BR" tabindex="-1" data-title="Política de Privacidade · AdBlocker">
+    <nav aria-label="Navegação da página">
+      <a class="brand" href="./#pt-BR"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="leaf-pt-BR" x1="20%" y1="15%" x2="74%" y2="95%"><stop stop-color="#f6ff26"/><stop offset=".47" stop-color="#8ef500"/><stop offset="1" stop-color="#00b928"/></linearGradient></defs><rect width="64" height="64" rx="17" fill="#061f0b"/><path d="M30 5.3Q32 4 34 5.3C49 15 52 10 54 16L30.4 36.2Q29.9 36.6 29.3 36.1L21.5 28.7Q20 27.5 18.5 28.8L16.7 30.3Q15.3 32 16.8 33.4L27.4 44Q29.6 45.7 31.7 43.9L54.3 23C55 40 47 50 34 58Q32 59.3 29.3 58C14 49 8 38 9.3 17Q9.7 13.7 13 12.8Q23 10 30 5.3Z" fill="url(#leaf-pt-BR)"/></svg>AdBlocker</a>
+      <a href="./#pt-BR">Suporte</a>
+      <details>
+        <summary>Idioma · Português (Brasil)</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Política de Privacidade</h1>
+    <p class="meta">iPhone · iPad · AdBlocker 2.0 · <time datetime="2026-12-31">Atualizado em 31 de dezembro de 2026</time></p>
+    <p class="lede">O Safari aplica as regras do AdBlocker no seu aparelho. O AdBlocker não tem acesso ao seu histórico de navegação, às páginas que você visita nem às solicitações que o Safari bloqueia. Você não precisa de uma conta do AdBlocker.</p>
+
+    <section>
+      <h2>Como funciona o bloqueio</h2>
+      <p>Você escolhe quais extensões ativar. O AdBlocker cria listas de regras no aparelho e as envia ao Safari por meio das extensões de bloqueio de conteúdo. Os contadores mostram quantas regras estão ativas. Eles não medem o tráfego.</p>
+      <p>O AdBlocker não usa SDKs de publicidade ou análise. O desenvolvedor não vende dados pessoais nem rastreia suas atividades em outros apps ou sites.</p>
+    </section>
+
+    <section>
+      <h2>O que fica no aparelho</h2>
+      <p>O AdBlocker armazena suas regras, sites confiáveis, regras desativadas e ajustes. Também mantém arquivos de filtros, cópias de segurança para recuperação, informações sobre versões e atualizações e registros das listas de regras aceitas pelo Safari. O app e suas extensões compartilham os arquivos e ajustes necessários para aplicar as regras e exibir o status dos filtros. Quem vê a tela do aparelho pode ver esse status no widget ou na Central de Controle.</p>
+      <p>Quando você cola endereços ou escolhe um arquivo, o AdBlocker lê os dados no próprio aparelho e exibe uma prévia. O app salva as regras que você confirma. Ele não envia esses dados nem suas listas ao desenvolvedor ou aos provedores de filtros.</p>
+    </section>
+
+    <section>
+      <h2>Atualizações dos filtros</h2>
+      <p>As listas incluídas no app funcionam sem internet. Para verificar se há atualizações dos filtros ativos, o AdBlocker consulta o <a href="https://www.jsdelivr.com/terms/privacy-policy">jsDelivr</a> para obter as listas HaGeZi e o <a href="https://easylist.to/">EasyList</a> para obter as listas EasyList e EasyPrivacy. As verificações automáticas vêm ativadas e podem ocorrer em segundo plano. Você pode desativá-las em “Mais” e continuar atualizando as listas manualmente.</p>
+      <p>Esses serviços e seus provedores de rede recebem seu endereço IP, o nome da lista solicitada, o horário da solicitação e, quando disponíveis, os identificadores de cache do arquivo público. O nome do arquivo pode indicar a categoria de filtro que você usa. Cada provedor gerencia seus próprios registros e define por quanto tempo os mantém.</p>
+    </section>
+
+    <section>
+      <h2>Compras e serviços da Apple</h2>
+      <p>A Apple processa compras, assinaturas, reembolsos e restaurações de compras. Para verificar o acesso aos recursos pagos, o AdBlocker usa dados da transação enviados pela App Store, como o identificador do produto, a data de vencimento e o estado de revogação. O desenvolvedor não recebe os dados do seu cartão. A Apple pode fornecer relatórios e dados de diagnóstico aos desenvolvedores de acordo com os seus ajustes e com a política de privacidade da Apple.</p>
+      <p>Se você usar a Siri ou o app Atalhos, os serviços da Apple poderão processar sua solicitação, inclusive um endereço que você informar. Dependendo dos ajustes, o backup do aparelho pode incluir dados locais do app. O AdBlocker não tem serviço próprio de sincronização na nuvem.</p>
+      <p><a href="https://www.apple.com/legal/privacy/">Política de Privacidade da Apple</a></p>
+    </section>
+
+    <section>
+      <h2>O que você decide compartilhar</h2>
+      <p>Ao copiar um endereço, você o coloca na área de transferência do sistema. O arquivo de texto exportado inclui todos os domínios válidos das suas regras, mesmo os desativados ou ocultos pela busca. O app ignora entradas antigas com caminhos ou portas e regras não compatíveis. O arquivo não inclui o estado dos seletores, os sites confiáveis nem os ajustes.</p>
+      <p>O relatório dos filtros inclui a versão do app e o status de cada categoria. Suas listas de sites e seu histórico de navegação ficam de fora. Você escolhe o destinatário no menu de compartilhamento do sistema. Os arquivos, o conteúdo da área de transferência e as cópias compartilhadas seguem os ajustes e as políticas dos destinos escolhidos.</p>
+      <p>Se você enviar um e-mail ao desenvolvedor, ele usará seu endereço de e-mail e sua mensagem para responder à solicitação. Evite incluir detalhes privados da sua navegação.</p>
+    </section>
+
+    <section>
+      <h2>Seus controles e a retenção de dados</h2>
+      <p>Desative cada extensão em Ajustes → Apps → Safari → Extensões. Para apagar uma entrada em “Regras próprias” ou “Sites confiáveis”, deslize o dedo para a esquerda sobre ela. Se você desativar um filtro ou a assinatura expirar, suas escolhas continuarão salvas. Ao editar regras, aguarde até que o Safari aplique a nova lista.</p>
+      <p>Os ajustes e as regras ficam no aparelho até que você os altere ou apague. A cada atualização, o app substitui os arquivos de filtros antigos. O sistema pode limpar o cache dos downloads.</p>
+      <p>Escolha “Apagar App” para remover o AdBlocker e seus dados locais. A opção “Desinstalar App” mantém os documentos e ajustes. Gerencie separadamente os backups do aparelho, os arquivos exportados e as cópias compartilhadas. Apagar o app não cancela a assinatura. Você pode gerenciar suas assinaturas nos ajustes da Conta Apple.</p>
+    </section>
+
+    <section>
+      <h2>Sobre esta página</h2>
+      <p>Esta página não usa scripts de análise. Os links externos levam a serviços que têm suas próprias políticas de privacidade.</p>
+    </section>
+
+    <div class="summary">
+      <p><strong>Entrar em contato com o suporte</strong> · <a href="mailto:adspornblock@gmail.com">adspornblock@gmail.com</a></p>
+      <p>Para dúvidas ou solicitações sobre privacidade, inclusive sobre como suas mensagens são armazenadas ou apagadas, escreva ao desenvolvedor no endereço acima. Alterações nesta política serão publicadas aqui com a nova data de atualização.</p>
+    </div>
+
+    <footer>
+      <div class="links">
+        <a href="./#pt-BR">Suporte</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Termos de Uso</a>
+        <a href="https://apps.apple.com/app/id1585844334">Ver na App Store</a>
+      </div>
+      <p>Este site usa o GitHub Pages para hospedagem. O GitHub registra os endereços IP de quem visita o site por motivos de segurança. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Declaração Geral de Privacidade do GitHub</a></p>
+    </footer>
+  </article>
+
+  <article id="en" lang="en" tabindex="-1" data-title="Privacy Policy · AdBlocker">
+    <nav aria-label="Page navigation">
+      <a class="brand" href="./#en"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="leaf-en" x1="20%" y1="15%" x2="74%" y2="95%"><stop stop-color="#f6ff26"/><stop offset=".47" stop-color="#8ef500"/><stop offset="1" stop-color="#00b928"/></linearGradient></defs><rect width="64" height="64" rx="17" fill="#061f0b"/><path d="M30 5.3Q32 4 34 5.3C49 15 52 10 54 16L30.4 36.2Q29.9 36.6 29.3 36.1L21.5 28.7Q20 27.5 18.5 28.8L16.7 30.3Q15.3 32 16.8 33.4L27.4 44Q29.6 45.7 31.7 43.9L54.3 23C55 40 47 50 34 58Q32 59.3 29.3 58C14 49 8 38 9.3 17Q9.7 13.7 13 12.8Q23 10 30 5.3Z" fill="url(#leaf-en)"/></svg>AdBlocker</a>
+      <a href="./#en">Support</a>
+      <details>
+        <summary>Language · English</summary>
+        <div class="languages">
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Privacy Policy</h1>
+    <p class="meta">iPhone · iPad · AdBlocker 2.0 · <time datetime="2026-12-31">Updated December 31, 2026</time></p>
+    <p class="lede">Safari applies AdBlocker’s rules on your device. AdBlocker can’t see your browsing history, the pages you visit or the requests Safari blocks. You don’t need an AdBlocker account.</p>
+
+    <section>
+      <h2>How blocking works</h2>
+      <p>You choose which extensions to enable. AdBlocker builds lists of rules on your device and shares them with Safari through its content blockers. The counts show how many rules are active. They don’t measure traffic.</p>
+      <p>AdBlocker uses no advertising or analytics SDKs. The developer doesn’t sell personal information or track you across apps or websites.</p>
+    </section>
+
+    <section>
+      <h2>What stays on your device</h2>
+      <p>AdBlocker stores your custom rules, trusted sites, disabled rules and settings. It also keeps filter files, backup copies for recovery, version and update information, and records of the rule lists Safari accepted. The app and its extensions share the files and settings needed to apply rules and show filter status. Anyone who can see your screen may see that status in the widget or Control Center.</p>
+      <p>When you paste addresses or choose a file, AdBlocker reads the input locally to show you a preview. It saves the rules you confirm. It doesn’t send that input or your lists to the developer or filter providers.</p>
+    </section>
+
+    <section>
+      <h2>Filter updates</h2>
+      <p>The included lists work offline. To check for updates to active filters, AdBlocker contacts <a href="https://www.jsdelivr.com/terms/privacy-policy">jsDelivr</a> for HaGeZi lists and <a href="https://easylist.to/">EasyList</a> for EasyList and EasyPrivacy. Automatic checks are on by default and can run in the background. You can turn them off under “More” and still update manually.</p>
+      <p>These services and their network providers receive your IP address, the name of the requested list, the time of the request and, when available, cache identifiers for the public file. The file name can indicate which category you use. Each provider manages its own logs and decides how long to keep them.</p>
+    </section>
+
+    <section>
+      <h2>Purchases and Apple services</h2>
+      <p>Apple handles purchases, subscriptions, refunds and restorations. To check access to paid features, AdBlocker uses App Store transaction details such as the product ID, expiration date and revocation status. The developer doesn’t receive your payment card details. Apple may provide reports and diagnostics to developers according to your Apple settings and its privacy policy.</p>
+      <p>If you use Siri or Shortcuts, Apple services may process your request, including an address you provide. Depending on your settings, your device backup may include local app data. AdBlocker has no cloud sync service of its own.</p>
+      <p><a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a></p>
+    </section>
+
+    <section>
+      <h2>What you choose to share</h2>
+      <p>Copying an address puts it on the system clipboard. A text export includes all valid custom domains, even those turned off or hidden by a search. It skips legacy entries with paths or ports and unsupported rules. It omits switch states, trusted sites and settings.</p>
+      <p>The filter status report includes the app version and category states. It excludes your site lists and browsing history. You choose the recipient in the system share sheet. Files, clipboard contents and shared copies are subject to the settings and policies of the destinations you choose.</p>
+      <p>If you email the developer, your email address and message are used to answer your request. Please leave out private browsing details.</p>
+    </section>
+
+    <section>
+      <h2>Your controls and data retention</h2>
+      <p>Turn off individual extensions in Settings → Apps → Safari → Extensions. Swipe left to delete an entry in “Custom Rules” or “Trusted sites”. Turning a filter off or letting a subscription expire preserves your saved choices. After an edit, give Safari time to apply the new rules.</p>
+      <p>Settings and rules stay on your device until you change or remove them. Updates replace older filter files. The system can clear cached downloads.</p>
+      <p>Choose Delete App to remove AdBlocker and its local data. Offloading keeps documents and settings. Manage device backups, exports and shared copies separately. Deleting the app doesn’t cancel your subscription. You can manage subscriptions in your Apple Account settings.</p>
+    </section>
+
+    <section>
+      <h2>This page</h2>
+      <p>There are no analytics scripts on this page. External links lead to services with their own privacy policies.</p>
+    </section>
+
+    <div class="summary">
+      <p><strong>Contact support</strong> · <a href="mailto:adspornblock@gmail.com">adspornblock@gmail.com</a></p>
+      <p>For privacy questions or requests, including questions about keeping or deleting your correspondence, contact the developer at the address above. Updates to this policy will appear here with a revised date.</p>
+    </div>
+
+    <footer>
+      <div class="links">
+        <a href="./#en">Support</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a>
+        <a href="https://apps.apple.com/app/id1585844334">View on the App Store</a>
+      </div>
+      <p>GitHub Pages hosts this site. GitHub logs visitors’ IP addresses for security. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a></p>
+    </footer>
+  </article>
 </main>
+<script>
+  (() => {
+    const pages = Array.from(document.querySelectorAll("article[lang]"));
+    const find = value => pages.find(page => page.id.toLowerCase() === value);
+    const requested = new URLSearchParams(location.search).get("lang");
+    const fragment = () => find(location.hash.slice(1).toLowerCase());
+    const fromApp = () => {
+      const code = (requested || "").toLowerCase().replaceAll("_", "-");
+      const base = code.split("-")[0];
+      return find(code) || find(base === "pt" ? "pt-br" : base) || find("en");
+    };
+    const update = () => {
+      const page = fragment() || (requested ? fromApp() : find("en"));
+      if ((location.hash || requested) && location.hash !== "#" + page.id) {
+        location.replace("#" + page.id);
+      }
+      document.documentElement.lang = page.lang;
+      document.title = page.dataset.title;
+      for (const other of pages) other.querySelector("details").open = false;
+    };
+    addEventListener("hashchange", update);
+    update();
+  })();
+</script>
 </body>
 </html>
