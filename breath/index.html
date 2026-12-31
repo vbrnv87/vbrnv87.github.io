@@ -5,97 +5,730 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <meta name="referrer" content="no-referrer">
-  <title>Breath support</title>
   <meta name="description" content="Find your first practice, bring back a purchase or check what happens to your journal when you update.">
   <link rel="canonical" href="https://vbrnv87.github.io/breath/">
-  <link rel="alternate" hreflang="en" href="https://vbrnv87.github.io/breath/?lang=en">
-  <link rel="alternate" hreflang="ru" href="https://vbrnv87.github.io/breath/ru/">
-  <link rel="alternate" hreflang="uk" href="https://vbrnv87.github.io/breath/uk/">
-  <link rel="alternate" hreflang="de" href="https://vbrnv87.github.io/breath/de/">
-  <link rel="alternate" hreflang="es" href="https://vbrnv87.github.io/breath/es/">
-  <link rel="alternate" hreflang="es-MX" href="https://vbrnv87.github.io/breath/es-MX/">
-  <link rel="alternate" hreflang="fr" href="https://vbrnv87.github.io/breath/fr/">
-  <link rel="alternate" hreflang="fr-CA" href="https://vbrnv87.github.io/breath/fr-CA/">
-  <link rel="alternate" hreflang="pt-BR" href="https://vbrnv87.github.io/breath/pt-BR/">
-  <link rel="alternate" hreflang="x-default" href="https://vbrnv87.github.io/breath/">
-  <script src="./language.js"></script>
-  <link rel="stylesheet" href="./site.css">
+  <title>Breath support</title>
+  <style>
+    :root { color-scheme:light dark; --paper:#f6fafc; --ink:#091729; --body:#263e55; --note:#49617a; --link:#006477; --line:#c9dce6; --soft:#e1f3f8; }
+    @media (prefers-color-scheme:dark) {
+      :root { --paper:#091729; --ink:#f6fafc; --body:#e1ecf5; --note:#abc2d7; --link:#72e9ef; --line:#294563; --soft:#142e45; }
+    }
+    * { box-sizing:border-box }
+    body { margin:0; color:var(--body); background:var(--paper); font:1.0625rem/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; -webkit-text-size-adjust:100%; overflow-wrap:anywhere; }
+    main { max-width:45rem; margin:auto; padding:clamp(2rem,6vw,4.7rem) clamp(1.25rem,4vw,2rem) 4rem; }
+    h1,h2 { color:var(--ink); line-height:1.16; text-wrap:balance; }
+    h1 { font-size:clamp(2.2rem,6vw,3rem); margin:.6rem 0; letter-spacing:-.025em; }
+    h2 { font-size:1.4rem; letter-spacing:-.012em; margin:2.1rem 0 .65rem; }
+    p { margin:0 0 .9rem; }
+    a { color:var(--link); text-underline-offset:.18em; }
+    a:focus-visible { outline:3px solid currentColor; outline-offset:3px; }
+    .brand { display:flex; align-items:center; gap:.68rem; color:var(--ink); font-size:1.25rem; font-weight:650; }
+    .brand { margin-right:auto; letter-spacing:-.03em; }
+    .mark { width:1.75rem; height:1.75rem; flex-shrink:0; }
+    nav, .links { display:flex; flex-wrap:wrap; align-items:center; gap:.75rem 1.15rem; }
+    nav { padding-bottom:1.45rem; border-bottom:1px solid var(--line); margin-bottom:1.8rem; }
+    nav a, .links a { padding-block:.5rem; }
+    article:focus { outline:none; }
+    article { display:none; }
+    #en, article:target { display:block; }
+    article:target ~ #en { display:none; }
+    details { margin:0; }
+    summary { cursor:pointer; padding-block:.5rem; color:var(--link); }
+    summary:focus-visible { outline:3px solid currentColor; outline-offset:3px; }
+    .languages { display:grid; grid-template-columns:repeat(auto-fit,minmax(11.5rem,1fr)); gap:.125rem .875rem; padding:.75rem 1rem; border-radius:.75rem; background:var(--soft); }
+    .languages a { padding:.375rem 0; }
+    details[open] { width:100%; }
+    .summary a { display:inline-block; text-underline-offset:.2em; }
+    .summary p:last-child { margin-bottom:0; }
+    @media print { nav, .links { display:none; } }
+    .meta,footer { font-size:.94rem; color:var(--note); }
+    .meta { text-wrap:balance; }
+    .summary { margin:1.65rem 0; padding:1.15rem 1.3rem; color:var(--ink); background:var(--soft); border-radius:1rem; }
+    footer { border-top:1px solid var(--line); margin-top:2rem; padding-top:1.25rem; }
+    @media print { h1,h2 { break-after:avoid } body { background:white; color:black; font-size:11pt } main { padding:0 } }
+    article { scroll-margin-block-start:clamp(2rem,6vw,4.7rem); }
+    .languages { grid-template-columns:repeat(auto-fit,minmax(min(100%,11.5rem),1fr)); }
+    .brand { text-decoration:none; }
+    .mark { width:2.1rem; height:2.1rem; }
+    .summary a { font-weight:600; }
+    .links { margin-bottom:.8rem; }
+    .lede { color:var(--note); margin-top:.85rem; }
+    @media (max-width:38rem) { .brand { flex-basis:100%; } nav { gap:.3rem 1rem; } }
+  </style>
 </head>
 <body>
-<div class="wrap">
-  <header class="top">
-    <a class="brand" href="./?lang=en"><span class="mark" aria-hidden="true"></span>Breath</a>
-    <nav class="links" aria-label="Page navigation">
-        <a href="./?lang=en" aria-current="page">Support</a>
-        <a href="./privacy.html?lang=en">Privacy Policy</a>
+<main>
+  <article id="ru" lang="ru" tabindex="-1" data-title="Поддержка Breath">
+    <nav aria-label="Навигация по странице">
+      <a class="brand" href="./#ru"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="17" fill="#10274b"/><circle cx="32" cy="32" r="23" fill="#246393"/><circle cx="32" cy="32" r="22.5" stroke="#77edf7" stroke-width="1.5" fill="none"/><circle cx="32" cy="32" r="16" fill="#459fbe"/><circle cx="32" cy="32" r="10" fill="#9cf9fc"/></svg>Breath</a>
+      <a href="privacy.html#ru">Политика конфиденциальности</a>
       <details>
-        <summary aria-label="Language · English">English</summary>
-        <div class="switch">
-            <a lang="en" hreflang="en" href="./?lang=en" aria-current="page">English</a>
-            <a lang="ru" hreflang="ru" href="./ru/">Русский</a>
-            <a lang="uk" hreflang="uk" href="./uk/">Українська</a>
-            <a lang="de" hreflang="de" href="./de/">Deutsch</a>
-            <a lang="es" hreflang="es" href="./es/">Español (España)</a>
-            <a lang="es-MX" hreflang="es-MX" href="./es-MX/">Español (México)</a>
-            <a lang="fr" hreflang="fr" href="./fr/">Français (France)</a>
-            <a lang="fr-CA" hreflang="fr-CA" href="./fr-CA/">Français (Canada)</a>
-            <a lang="pt-BR" hreflang="pt-BR" href="./pt-BR/">Português (Brasil)</a>
+        <summary>Язык · Русский</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
         </div>
       </details>
     </nav>
-  </header>
-  <main>
-    <div class="hero">
-      <p class="meta">iPhone · iPad · Breath 3.0</p>
-      <h1>Breath support</h1>
-      <p>Find your first practice, bring back a purchase or check what happens to your journal when you update.</p>
-      <a class="cta" href="#contact">Contact support <span aria-hidden="true">↓</span></a>
+    <h1>Поддержка Breath</h1>
+    <p class="meta">iPhone · iPad · Breath 3.0</p>
+    <p class="lede">Узнайте, как начать первое занятие, восстановить покупку и что произойдёт с журналом при обновлении.</p>
+    <div class="summary">
+      <p><strong>Написать в поддержку</strong> · <a href="mailto:mybreathpro@gmail.com">mybreathpro@gmail.com</a></p>
+      <p>Опишите, что вы нажали, какого результата ожидали и что произошло. Укажите модель устройства, версию Breath и версию iOS или iPadOS. Не присылайте сведения о здоровье, пароли и платёжные данные.</p>
     </div>
-    <div class="content">
-      <section>
-        <h2>How do I start?</h2>
-        <p>On For Me, tap Breathe for 1 minute. Tap the circle to begin or pause. Follow the arrows for each inhale and exhale. Stop ends the session without saving it. Completed sessions appear in Calendar.</p>
-      </section>
-      <section>
-        <h2>Which features are free?</h2>
-        <p>The one-minute practice, SOS calm, four methods and the first level of all 16 programs are free. You can save favorites and rate your mood. Premium adds all 22 methods, later levels, custom exercises, voice cues, background sounds, charts and the breath hold timer.</p>
-      </section>
-      <section>
-        <h2>How do I restore Premium?</h2>
-        <p>Use the Apple Account you bought it with. In Breath, go to Settings and tap Restore. If the check fails, reconnect to the internet and try again. Restoring purchases checks your access. It cannot recover a deleted journal.</p>
-      </section>
-      <section>
-        <h2>How do I change or cancel a subscription?</h2>
-        <p>In the Settings app on your device, tap your name, then Subscriptions and choose Breath. Monthly and annual subscriptions renew automatically until canceled. Lifetime access is a one-time purchase. Deleting the app does not cancel a subscription.</p>
-        <p><a href="https://support.apple.com/en-us/118428">Managing subscriptions</a></p>
-      </section>
-      <section>
-        <h2>Where are my earlier exercises?</h2>
-        <p>When updating, keep Breath installed on the same device. Back up the device before updating. If a custom exercise is missing, open Settings → Help → Check original files in Breath. Choose the exercise to restore from the local backup, if available.</p>
-      </section>
-      <section>
-        <h2>Can I use Breath without Health or notifications?</h2>
-        <p>Yes. You can practice without either permission. For reminders, choose a program on For Me, open its menu and tap Reminders. Health is optional. Only active time from completed practices is added.</p>
-      </section>
-      <section>
-        <h2>What if I feel uncomfortable?</h2>
-        <p>Stop and breathe normally. Practice seated or lying down, never in water or while driving. Breath is for general well-being and does not diagnose or treat medical conditions.</p>
-      </section>
-      <aside id="contact">
-        <h2>Contact support</h2>
-        <p>Tell us what you tapped, what you expected and what happened. Include your device model and the versions of Breath and iOS or iPadOS. Please leave out health information, passwords and payment details.</p>
-        <p><a href="mailto:mybreathpro@gmail.com">mybreathpro@gmail.com</a></p>
-      </aside>
+
+    <section>
+      <h2>С чего начать?</h2>
+      <p>На вкладке «Для меня» нажмите «Подышать 1 минуту». Коснитесь круга, чтобы начать занятие или поставить его на паузу. Стрелки подскажут, когда вдыхать и выдыхать. Кнопка «Стоп» завершит занятие без сохранения. Занятия, пройденные до конца, появятся на вкладке «Календарь».</p>
+    </section>
+
+    <section>
+      <h2>Что доступно бесплатно?</h2>
+      <p>Бесплатны минутная практика, «SOS-успокоение», четыре метода и первый уровень каждой из 16 программ. Можно добавлять занятия в избранное и отмечать самочувствие. С Premium доступны все 22 метода, следующие уровни программ, свои упражнения, голосовые подсказки, фоновые звуки, графики и таймер задержки дыхания.</p>
+    </section>
+
+    <section>
+      <h2>Как восстановить Premium?</h2>
+      <p>Войдите в Аккаунт Apple, с которого совершили покупку. В Breath откройте «Настройки» и нажмите «Восстановить». Если проверка не удалась, заново подключитесь к интернету и повторите попытку. При восстановлении покупок Breath проверяет ваш доступ к Premium. Вернуть удалённый журнал таким способом нельзя.</p>
+    </section>
+
+    <section>
+      <h2>Как изменить или отменить подписку?</h2>
+      <p>Откройте «Настройки» устройства, нажмите на своё имя и выберите «Подписки» → Breath. Месячная и годовая подписки продлеваются автоматически до отмены. Пожизненный доступ оплачивается один раз. Удаление приложения не отменяет подписку.</p>
+      <p><a href="https://support.apple.com/ru-ru/118428">Управление подписками</a></p>
+    </section>
+
+    <section>
+      <h2>Где найти упражнения из прошлой версии?</h2>
+      <p>Перед обновлением создайте резервную копию устройства. Обновите Breath на том же устройстве, не удаляя приложение. Если своего упражнения нет в списке, откройте в Breath «Настройки» → «Помощь» → «Проверить исходные файлы». Если упражнение есть в локальной резервной копии, выберите его для восстановления.</p>
+    </section>
+
+    <section>
+      <h2>Можно ли заниматься в Breath без доступа к «Здоровью» и без уведомлений?</h2>
+      <p>Да, оба разрешения необязательны. Для настройки напоминаний выберите программу на вкладке «Для меня», откройте её меню и нажмите «Напоминания». По желанию можно подключить «Здоровье». Туда записывается только активное время завершённых занятий.</p>
+    </section>
+
+    <section>
+      <h2>Что делать, если мне некомфортно?</h2>
+      <p>Остановитесь и дышите как обычно. Занимайтесь сидя или лёжа. Никогда не выполняйте упражнения в воде или за рулём. Breath помогает заботиться об общем самочувствии. Приложение не ставит диагнозов и не лечит заболевания.</p>
+    </section>
+
+    <footer>
+      <div class="links">
+        <a href="privacy.html#ru">Политика конфиденциальности</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Условия использования</a>
+        <a href="https://apps.apple.com/app/id1586625079">Открыть в App Store</a>
+      </div>
+      <p>Сайт размещён на GitHub Pages. В целях безопасности GitHub регистрирует IP-адреса посетителей. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Общее заявление GitHub о конфиденциальности</a></p>
+    </footer>
+  </article>
+
+  <article id="uk" lang="uk" tabindex="-1" data-title="Підтримка Breath">
+    <nav aria-label="Навігація сторінкою">
+      <a class="brand" href="./#uk"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="17" fill="#10274b"/><circle cx="32" cy="32" r="23" fill="#246393"/><circle cx="32" cy="32" r="22.5" stroke="#77edf7" stroke-width="1.5" fill="none"/><circle cx="32" cy="32" r="16" fill="#459fbe"/><circle cx="32" cy="32" r="10" fill="#9cf9fc"/></svg>Breath</a>
+      <a href="privacy.html#uk">Політика конфіденційності</a>
+      <details>
+        <summary>Мова · Українська</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Підтримка Breath</h1>
+    <p class="meta">iPhone · iPad · Breath 3.0</p>
+    <p class="lede">Дізнайтеся, як почати перше заняття, відновити покупку та що станеться з журналом після оновлення.</p>
+    <div class="summary">
+      <p><strong>Написати до служби підтримки</strong> · <a href="mailto:mybreathpro@gmail.com">mybreathpro@gmail.com</a></p>
+      <p>Опишіть, що ви натиснули, якого результату очікували та що сталося. Укажіть модель пристрою, версію Breath і версію iOS або iPadOS. Не надсилайте відомості про здоров’я, паролі чи платіжні дані.</p>
     </div>
-  </main>
-  <footer>
-    <div class="footerlinks">
-      <a href="./privacy.html?lang=en">Privacy Policy</a>
-      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a>
-      <a href="https://apps.apple.com/app/id1586625079">View on the App Store</a>
+
+    <section>
+      <h2>З чого почати?</h2>
+      <p>На вкладці «Для мене» натисніть «Подихати 1 хвилину». Торкніться кола, щоб почати заняття або призупинити його. Стрілки підкажуть, коли вдихати й видихати. Кнопка «Стоп» завершить заняття без збереження. Пройдені до кінця заняття з’являться на вкладці «Календар».</p>
+    </section>
+
+    <section>
+      <h2>Які функції безкоштовні?</h2>
+      <p>Безкоштовно доступні хвилинне заняття, «SOS · Заспокоїтися», чотири методи й перший рівень кожної з 16 програм. Можна додавати практики до улюблених і оцінювати самопочуття. З Premium доступні всі 22 методи, наступні рівні програм, власні вправи, голосові підказки, фонові звуки, графіки й таймер затримки дихання.</p>
+    </section>
+
+    <section>
+      <h2>Як відновити Premium?</h2>
+      <p>Увійдіть у той обліковий запис Apple, з якого здійснили покупку. У Breath відкрийте «Параметри» й натисніть «Відновити». Якщо перевірка не вдалася, знову підключіться до інтернету й повторіть спробу. Під час відновлення покупок Breath перевіряє ваш доступ до Premium. Відновити видалений журнал у такий спосіб неможливо.</p>
+    </section>
+
+    <section>
+      <h2>Як змінити або скасувати підписку?</h2>
+      <p>Відкрийте «Параметри» на пристрої, торкніться свого імені й виберіть «Підписки» → Breath. Місячна й річна підписки поновлюються автоматично, доки ви їх не скасуєте. За довічний доступ ви платите один раз. Видалення програми не скасовує підписку.</p>
+      <p><a href="https://support.apple.com/uk-ua/118428">Керування підписками</a></p>
+    </section>
+
+    <section>
+      <h2>Де знайти вправи з попередньої версії?</h2>
+      <p>Перед оновленням створіть резервну копію пристрою. Оновіть Breath на тому самому пристрої, не видаляючи програму. Якщо бракує власної вправи, у Breath відкрийте «Параметри» → «Довідка» → «Перевірити вихідні файли». Якщо вправа є в локальній резервній копії, виберіть її для відновлення.</p>
+    </section>
+
+    <section>
+      <h2>Чи можна користуватися Breath без доступу до «Здоров’я» та без сповіщень?</h2>
+      <p>Так, ви можете займатися без обох дозволів. Щоб налаштувати нагадування, виберіть програму на вкладці «Для мене», відкрийте її меню й натисніть «Нагадування». Підключати «Здоров’я» необов’язково. До цієї програми додається лише активний час завершених занять.</p>
+    </section>
+
+    <section>
+      <h2>Що робити, якщо я відчуваю дискомфорт?</h2>
+      <p>Зупиніться й дихайте як зазвичай. Займайтеся сидячи або лежачи. Ніколи не виконуйте вправи у воді чи за кермом. Breath допомагає дбати про загальне самопочуття. Програма не діагностує та не лікує захворювань.</p>
+    </section>
+
+    <footer>
+      <div class="links">
+        <a href="privacy.html#uk">Політика конфіденційності</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Умови використання</a>
+        <a href="https://apps.apple.com/app/id1586625079">Переглянути в App Store</a>
+      </div>
+      <p>Сайт розміщено на GitHub Pages. З міркувань безпеки GitHub реєструє IP-адреси відвідувачів. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Загальна заява GitHub про конфіденційність</a></p>
+    </footer>
+  </article>
+
+  <article id="de" lang="de" tabindex="-1" data-title="Hilfe zu Breath">
+    <nav aria-label="Seitennavigation">
+      <a class="brand" href="./#de"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="17" fill="#10274b"/><circle cx="32" cy="32" r="23" fill="#246393"/><circle cx="32" cy="32" r="22.5" stroke="#77edf7" stroke-width="1.5" fill="none"/><circle cx="32" cy="32" r="16" fill="#459fbe"/><circle cx="32" cy="32" r="10" fill="#9cf9fc"/></svg>Breath</a>
+      <a href="privacy.html#de">Datenschutzrichtlinie</a>
+      <details>
+        <summary>Sprache · Deutsch</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Hilfe zu Breath</h1>
+    <p class="meta">iPhone · iPad · Breath 3.0</p>
+    <p class="lede">Hier erfährst du, wie du deine erste Übung startest, einen Kauf wiederherstellst und was bei einem Update mit deinem Tagebuch passiert.</p>
+    <div class="summary">
+      <p><strong>Support kontaktieren</strong> · <a href="mailto:mybreathpro@gmail.com">mybreathpro@gmail.com</a></p>
+      <p>Beschreibe, worauf du getippt hast, was du erwartet hast und was passiert ist. Nenne dein Gerätemodell sowie die Versionen von Breath und iOS oder iPadOS. Bitte sende keine Gesundheitsdaten, Passwörter oder Zahlungsinformationen.</p>
     </div>
-    <p>GitHub Pages hosts this site. GitHub logs visitors’ IP addresses for security. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a></p>
-  </footer>
-</div>
+
+    <section>
+      <h2>Wie fange ich an?</h2>
+      <p>Tippe unter „Für mich“ auf „1 Minute atmen“. Tippe auf den Kreis, um zu starten oder zu pausieren. Folge beim Ein- und Ausatmen den Pfeilen. Mit „Stopp“ beendest du die Sitzung, ohne sie zu sichern. Abgeschlossene Sitzungen erscheinen im Kalender.</p>
+    </section>
+
+    <section>
+      <h2>Welche Funktionen sind kostenlos?</h2>
+      <p>Die einminütige Übung, „SOS für mehr Ruhe“, vier Methoden und die erste Stufe aller 16 Programme sind kostenlos. Du kannst Favoriten sichern und deine Stimmung festhalten. Mit Premium erhältst du alle 22 Methoden, die weiteren Programmstufen, eigene Übungen, Sprachansagen, Hintergrundklänge, Diagramme und den Timer fürs Luftanhalten.</p>
+    </section>
+
+    <section>
+      <h2>Wie stelle ich Premium wieder her?</h2>
+      <p>Verwende denselben Apple Account wie beim Kauf. Öffne in Breath die „Einstellungen“ und tippe auf „Wiederherstellen“. Falls die Prüfung fehlschlägt, stelle die Internetverbindung wieder her und versuche es erneut. Beim Wiederherstellen von Käufen prüft Breath deinen Zugriff. Ein gelöschtes Tagebuch lässt sich damit nicht zurückholen.</p>
+    </section>
+
+    <section>
+      <h2>Wie ändere oder kündige ich ein Abo?</h2>
+      <p>Öffne auf deinem Gerät die App „Einstellungen“. Tippe auf deinen Namen, dann auf „Abonnements“ und wähle „Breath“. Monats- und Jahresabos verlängern sich automatisch, bis du sie kündigst. Den lebenslangen Zugriff kaufst du einmalig. Wenn du die App löschst, läuft dein Abo weiter.</p>
+      <p><a href="https://support.apple.com/de-de/118428">Abonnements verwalten</a></p>
+    </section>
+
+    <section>
+      <h2>Wo finde ich meine früheren Übungen?</h2>
+      <p>Lass Breath beim Update auf demselben Gerät installiert. Erstelle vorher ein Backup des Geräts. Fehlt eine eigene Übung, öffne in Breath „Einstellungen“ → „Hilfe“ → „Originaldateien prüfen“. Wähle die Übung aus, um sie aus dem lokalen Backup wiederherzustellen, sofern sie dort vorhanden ist.</p>
+    </section>
+
+    <section>
+      <h2>Kann ich Breath ohne Health oder Mitteilungen nutzen?</h2>
+      <p>Ja. Du kannst auch ohne diese beiden Berechtigungen üben. Für Erinnerungen wählst du unter „Für mich“ ein Programm aus, öffnest sein Menü und tippst auf „Erinnerungen“. Die Nutzung von Health ist optional. Nur die aktive Zeit abgeschlossener Übungen wird eingetragen.</p>
+    </section>
+
+    <section>
+      <h2>Was soll ich tun, wenn ich mich unwohl fühle?</h2>
+      <p>Hör auf und atme normal weiter. Übe im Sitzen oder Liegen, niemals im Wasser oder beim Fahren. Breath dient dem allgemeinen Wohlbefinden. Die App stellt keine Diagnosen und behandelt keine Krankheiten.</p>
+    </section>
+
+    <footer>
+      <div class="links">
+        <a href="privacy.html#de">Datenschutzrichtlinie</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Nutzungsbedingungen</a>
+        <a href="https://apps.apple.com/app/id1586625079">Im App Store ansehen</a>
+      </div>
+      <p>Diese Website wird auf GitHub Pages gehostet. GitHub protokolliert die IP-Adressen der Besucher aus Sicherheitsgründen. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Allgemeine Datenschutzerklärung von GitHub</a></p>
+    </footer>
+  </article>
+
+  <article id="es" lang="es" tabindex="-1" data-title="Soporte de Breath">
+    <nav aria-label="Navegación por la página">
+      <a class="brand" href="./#es"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="17" fill="#10274b"/><circle cx="32" cy="32" r="23" fill="#246393"/><circle cx="32" cy="32" r="22.5" stroke="#77edf7" stroke-width="1.5" fill="none"/><circle cx="32" cy="32" r="16" fill="#459fbe"/><circle cx="32" cy="32" r="10" fill="#9cf9fc"/></svg>Breath</a>
+      <a href="privacy.html#es">Política de privacidad</a>
+      <details>
+        <summary>Idioma · Español (España)</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Soporte de Breath</h1>
+    <p class="meta">iPhone · iPad · Breath 3.0</p>
+    <p class="lede">Descubre cómo empezar una sesión, restaurar una compra y conservar tu diario al actualizar Breath.</p>
+    <div class="summary">
+      <p><strong>Contactar con el equipo de soporte</strong> · <a href="mailto:mybreathpro@gmail.com">mybreathpro@gmail.com</a></p>
+      <p>Cuéntanos qué tocaste, qué esperabas que ocurriera y qué pasó. Incluye el modelo del dispositivo, la versión de Breath y la de iOS o iPadOS. Evita enviar datos de salud, contraseñas o información de pago.</p>
+    </div>
+
+    <section>
+      <h2>¿Cómo empiezo?</h2>
+      <p>En «Para mí», toca «Respirar 1 minuto». Toca el círculo para empezar o hacer una pausa. Sigue las flechas al inspirar y espirar. Si tocas «Parar», la sesión terminará sin guardarse. Las sesiones completadas aparecen en «Calendario».</p>
+    </section>
+
+    <section>
+      <h2>¿Qué funciones son gratuitas?</h2>
+      <p>La sesión de un minuto, «SOS de calma», cuatro métodos y el primer nivel de cada uno de los 16 programas son gratis. También puedes guardar favoritos y valorar tu estado de ánimo. Con Premium tienes acceso a los 22 métodos, los niveles siguientes, los ejercicios personalizados, la guía de voz, los sonidos de fondo, los gráficos y el cronómetro de apnea.</p>
+    </section>
+
+    <section>
+      <h2>¿Cómo restauro Premium?</h2>
+      <p>Usa la cuenta de Apple con la que hiciste la compra. En Breath, abre «Ajustes» y toca «Restaurar». Si la comprobación falla, vuelve a conectarte a internet e inténtalo de nuevo. Restaurar las compras permite comprobar tu acceso. Un diario eliminado no se puede recuperar de esta forma.</p>
+    </section>
+
+    <section>
+      <h2>¿Cómo cambio o cancelo una suscripción?</h2>
+      <p>Abre la app Ajustes del dispositivo, toca tu nombre y luego «Suscripciones». Elige Breath. Las suscripciones mensuales y anuales se renuevan automáticamente hasta que las canceles. El acceso de por vida se compra con un pago único. Eliminar la app no cancela la suscripción.</p>
+      <p><a href="https://support.apple.com/es-es/118428">Gestionar suscripciones</a></p>
+    </section>
+
+    <section>
+      <h2>¿Dónde están mis ejercicios anteriores?</h2>
+      <p>Haz una copia de seguridad del dispositivo antes de actualizar. Actualiza Breath en ese mismo dispositivo sin eliminar la app. Si falta un ejercicio personalizado, ve a «Ajustes» → «Ayuda» → «Comprobar archivos originales» en Breath. Si hay una copia de seguridad local, elige el ejercicio que quieres restaurar.</p>
+    </section>
+
+    <section>
+      <h2>¿Puedo usar Breath sin Salud ni notificaciones?</h2>
+      <p>Sí, puedes practicar sin conceder ninguno de los dos permisos. Para recibir recordatorios, elige un programa en «Para mí», abre su menú y toca «Recordatorios». El acceso a Salud es opcional. Solo se añade el tiempo activo de las sesiones completadas.</p>
+    </section>
+
+    <section>
+      <h2>¿Qué hago si siento molestias?</h2>
+      <p>Para y respira con normalidad. Practica en posición sentada o tumbada, nunca en el agua ni al volante. Breath está pensada para el bienestar general. No diagnostica ni trata enfermedades.</p>
+    </section>
+
+    <footer>
+      <div class="links">
+        <a href="privacy.html#es">Política de privacidad</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Condiciones de uso</a>
+        <a href="https://apps.apple.com/app/id1586625079">Ver en App Store</a>
+      </div>
+      <p>GitHub Pages aloja este sitio web. GitHub registra las direcciones IP de los visitantes por motivos de seguridad. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Declaración general de privacidad de GitHub</a></p>
+    </footer>
+  </article>
+
+  <article id="es-MX" lang="es-MX" tabindex="-1" data-title="Soporte de Breath">
+    <nav aria-label="Navegación de la página">
+      <a class="brand" href="./#es-MX"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="17" fill="#10274b"/><circle cx="32" cy="32" r="23" fill="#246393"/><circle cx="32" cy="32" r="22.5" stroke="#77edf7" stroke-width="1.5" fill="none"/><circle cx="32" cy="32" r="16" fill="#459fbe"/><circle cx="32" cy="32" r="10" fill="#9cf9fc"/></svg>Breath</a>
+      <a href="privacy.html#es-MX">Política de privacidad</a>
+      <details>
+        <summary>Idioma · Español (México)</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Soporte de Breath</h1>
+    <p class="meta">iPhone · iPad · Breath 3.0</p>
+    <p class="lede">Aprende a iniciar tu primera sesión, restaurar una compra y verificar qué pasa con tu diario al actualizar Breath.</p>
+    <div class="summary">
+      <p><strong>Contactar al equipo de soporte</strong> · <a href="mailto:mybreathpro@gmail.com">mybreathpro@gmail.com</a></p>
+      <p>Cuéntanos qué tocaste, qué esperabas y qué pasó. Incluye el modelo de tu dispositivo, la versión de Breath y la de iOS o iPadOS. Omite los datos de salud, las contraseñas y la información de pago.</p>
+    </div>
+
+    <section>
+      <h2>¿Cómo comienzo?</h2>
+      <p>En «Para mí», toca «Respirar 1 minuto». Toca el círculo para comenzar o hacer una pausa. Sigue las flechas al inhalar y exhalar. Si tocas «Detener», la sesión terminará sin guardarse. Las sesiones completadas aparecen en «Calendario».</p>
+    </section>
+
+    <section>
+      <h2>¿Qué funciones son gratuitas?</h2>
+      <p>La sesión de un minuto, «SOS de calma», cuatro métodos y el primer nivel de cada uno de los 16 programas son gratis. También puedes guardar favoritos y valorar tu estado de ánimo. Con Premium tienes acceso a los 22 métodos, los niveles siguientes, los ejercicios personalizados, la guía de voz, los sonidos de fondo, las gráficas y el cronómetro de apnea.</p>
+    </section>
+
+    <section>
+      <h2>¿Cómo restauro Premium?</h2>
+      <p>Usa la cuenta de Apple con la que hiciste la compra. En Breath, abre «Configuración» y toca «Restaurar». Si falla la verificación, vuelve a conectarte a internet e inténtalo de nuevo. Restaurar las compras verifica tu acceso. No permite recuperar un diario eliminado.</p>
+    </section>
+
+    <section>
+      <h2>¿Cómo cambio o cancelo una suscripción?</h2>
+      <p>En la app Configuración de tu dispositivo, toca tu nombre, selecciona «Suscripciones» y elige Breath. Las suscripciones mensuales y anuales se renuevan automáticamente hasta que las canceles. El acceso de por vida se paga una sola vez. Eliminar la app no cancela la suscripción.</p>
+      <p><a href="https://support.apple.com/es-mx/118428">Administrar suscripciones</a></p>
+    </section>
+
+    <section>
+      <h2>¿Dónde están mis ejercicios anteriores?</h2>
+      <p>Respalda tu dispositivo antes de actualizar. Actualiza Breath en el mismo dispositivo sin eliminar la app. Si falta un ejercicio personalizado, ve a «Configuración» → «Ayuda» → «Verificar archivos originales» en Breath. Si tienes un respaldo local, elige el ejercicio que quieres restaurar.</p>
+    </section>
+
+    <section>
+      <h2>¿Puedo usar Breath sin Salud ni notificaciones?</h2>
+      <p>Sí, puedes practicar sin conceder ninguno de los dos permisos. Para recibir recordatorios, elige un programa en «Para mí», abre su menú y toca «Recordatorios». El acceso a Salud es opcional. Solo se agrega el tiempo activo de las sesiones completadas.</p>
+    </section>
+
+    <section>
+      <h2>¿Qué hago si siento alguna molestia?</h2>
+      <p>Detente y respira con normalidad. Practica en posición sentada o recostada, nunca en el agua ni mientras manejas. Breath está pensada para el bienestar general. No diagnostica ni trata enfermedades.</p>
+    </section>
+
+    <footer>
+      <div class="links">
+        <a href="privacy.html#es-MX">Política de privacidad</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Términos de uso</a>
+        <a href="https://apps.apple.com/app/id1586625079">Ver en App Store</a>
+      </div>
+      <p>Este sitio se aloja en GitHub Pages. GitHub registra las direcciones IP de quienes lo visitan por motivos de seguridad. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Declaración general de privacidad de GitHub</a></p>
+    </footer>
+  </article>
+
+  <article id="fr" lang="fr" tabindex="-1" data-title="Assistance Breath">
+    <nav aria-label="Navigation dans la page">
+      <a class="brand" href="./#fr"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="17" fill="#10274b"/><circle cx="32" cy="32" r="23" fill="#246393"/><circle cx="32" cy="32" r="22.5" stroke="#77edf7" stroke-width="1.5" fill="none"/><circle cx="32" cy="32" r="16" fill="#459fbe"/><circle cx="32" cy="32" r="10" fill="#9cf9fc"/></svg>Breath</a>
+      <a href="privacy.html#fr">Politique de confidentialité</a>
+      <details>
+        <summary>Langue · Français (France)</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Assistance Breath</h1>
+    <p class="meta">iPhone · iPad · Breath 3.0</p>
+    <p class="lede">Découvrez comment commencer une séance, restaurer un achat ou conserver votre journal lors d’une mise à jour.</p>
+    <div class="summary">
+      <p><strong>Contacter l’assistance</strong> · <a href="mailto:mybreathpro@gmail.com">mybreathpro@gmail.com</a></p>
+      <p>Indiquez-nous ce que vous avez touché, le résultat attendu et ce qui s’est passé. Précisez le modèle de votre appareil, la version de Breath et celle d’iOS ou d’iPadOS. N’incluez aucune donnée de santé, aucun mot de passe ni aucune information de paiement.</p>
+    </div>
+
+    <section>
+      <h2>Comment commencer ?</h2>
+      <p>Dans « Pour moi », touchez « Respirer 1 minute ». Touchez le cercle pour commencer ou faire une pause. Suivez les flèches pour inspirer et expirer. « Arrêter » met fin à la séance sans l’enregistrer. Les séances terminées apparaissent dans « Calendrier ».</p>
+    </section>
+
+    <section>
+      <h2>Quelles fonctions sont gratuites ?</h2>
+      <p>La séance d’une minute, « SOS calme », quatre méthodes et le premier niveau de chacun des 16 programmes sont gratuits. Vous pouvez aussi enregistrer des favoris et noter votre humeur. Premium donne accès aux 22 méthodes, aux niveaux suivants, aux exercices personnalisés, au guidage vocal, aux ambiances sonores, aux graphiques et au chronomètre d’apnée.</p>
+    </section>
+
+    <section>
+      <h2>Comment restaurer Premium ?</h2>
+      <p>Utilisez le compte Apple qui a servi à l’achat. Dans Breath, ouvrez « Réglages » et touchez « Restaurer ». Si la vérification échoue, reconnectez-vous à Internet et réessayez. La restauration des achats vérifie vos droits d’accès. Elle ne permet pas de récupérer un journal supprimé.</p>
+    </section>
+
+    <section>
+      <h2>Comment modifier ou résilier un abonnement ?</h2>
+      <p>Ouvrez l’app Réglages de votre appareil. Touchez votre nom, puis « Abonnements » et choisissez Breath. Les abonnements mensuels et annuels se renouvellent automatiquement jusqu’à leur résiliation. L’accès à vie s’achète en une seule fois. Supprimer l’app ne résilie pas l’abonnement.</p>
+      <p><a href="https://support.apple.com/fr-fr/118428">Gérer vos abonnements</a></p>
+    </section>
+
+    <section>
+      <h2>Où sont mes anciens exercices ?</h2>
+      <p>Avant la mise à jour, sauvegardez votre appareil. Faites la mise à jour sur ce même appareil sans supprimer Breath. S’il manque un exercice personnalisé, ouvrez « Réglages » → « Aide » → « Vérifier les fichiers d’origine » dans Breath. Si une sauvegarde locale est disponible, choisissez l’exercice à restaurer.</p>
+    </section>
+
+    <section>
+      <h2>Puis-je utiliser Breath sans Santé ni notifications ?</h2>
+      <p>Oui, les deux autorisations sont facultatives. Pour recevoir des rappels, choisissez un programme dans « Pour moi », ouvrez son menu et touchez « Rappels ». Si vous activez Santé, seul le temps actif des séances terminées y est ajouté.</p>
+    </section>
+
+    <section>
+      <h2>Que faire si je ressens une gêne ?</h2>
+      <p>Arrêtez-vous et respirez normalement. Pratiquez en position assise ou allongée, jamais dans l’eau ni au volant. Breath est conçu pour le bien-être général. L’app ne diagnostique ni ne traite de maladie.</p>
+    </section>
+
+    <footer>
+      <div class="links">
+        <a href="privacy.html#fr">Politique de confidentialité</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Conditions d’utilisation</a>
+        <a href="https://apps.apple.com/app/id1586625079">Voir sur l’App Store</a>
+      </div>
+      <p>Ce site est hébergé par GitHub Pages. GitHub enregistre les adresses IP des visiteurs à des fins de sécurité. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Déclaration générale de confidentialité de GitHub</a></p>
+    </footer>
+  </article>
+
+  <article id="fr-CA" lang="fr-CA" tabindex="-1" data-title="Soutien pour Breath">
+    <nav aria-label="Navigation sur la page">
+      <a class="brand" href="./#fr-CA"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="17" fill="#10274b"/><circle cx="32" cy="32" r="23" fill="#246393"/><circle cx="32" cy="32" r="22.5" stroke="#77edf7" stroke-width="1.5" fill="none"/><circle cx="32" cy="32" r="16" fill="#459fbe"/><circle cx="32" cy="32" r="10" fill="#9cf9fc"/></svg>Breath</a>
+      <a href="privacy.html#fr-CA">Politique de confidentialité</a>
+      <details>
+        <summary>Langue · Français (Canada)</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Soutien pour Breath</h1>
+    <p class="meta">iPhone · iPad · Breath 3.0</p>
+    <p class="lede">Découvrez comment commencer votre première séance, restaurer un achat ou garder votre journal lors d’une mise à jour.</p>
+    <div class="summary">
+      <p><strong>Joindre le soutien</strong> · <a href="mailto:mybreathpro@gmail.com">mybreathpro@gmail.com</a></p>
+      <p>Précisez ce que vous avez touché à l’écran, le résultat attendu et ce qui s’est produit. Indiquez le modèle de votre appareil, la version de Breath et celle d’iOS ou d’iPadOS. N’incluez pas de renseignements sur votre santé, de mots de passe ni de renseignements de paiement.</p>
+    </div>
+
+    <section>
+      <h2>Comment commencer?</h2>
+      <p>Dans « Pour moi », touchez « Respirer 1 minute ». Touchez le cercle pour commencer ou faire une pause. Suivez les flèches pour inspirer et expirer. « Arrêter » met fin à la séance sans l’enregistrer. Les séances terminées s’affichent dans « Calendrier ».</p>
+    </section>
+
+    <section>
+      <h2>Quelles fonctionnalités sont gratuites?</h2>
+      <p>La séance d’une minute, « SOS calme », quatre méthodes et le premier niveau de chacun des 16 programmes sont gratuits. Vous pouvez aussi enregistrer des favoris et noter votre humeur. Premium donne accès aux 22 méthodes, aux niveaux suivants, aux exercices personnalisés, au guidage vocal, aux ambiances sonores, aux graphiques et au chronomètre d’apnée.</p>
+    </section>
+
+    <section>
+      <h2>Comment restaurer Premium?</h2>
+      <p>Utilisez le même compte Apple que lors de l’achat. Dans Breath, ouvrez « Réglages » et touchez « Restaurer ». Si la vérification échoue, rétablissez votre connexion Internet et réessayez. La restauration des achats vérifie votre accès. Elle ne permet pas de récupérer un journal supprimé.</p>
+    </section>
+
+    <section>
+      <h2>Comment modifier ou annuler un abonnement?</h2>
+      <p>Dans l’app Réglages de votre appareil, touchez votre nom, puis « Abonnements » et choisissez Breath. Les abonnements mensuels et annuels se renouvellent automatiquement jusqu’à leur annulation. L’accès à vie est un achat unique. Supprimer l’app n’annule pas l’abonnement.</p>
+      <p><a href="https://support.apple.com/fr-ca/118428">Gérer vos abonnements</a></p>
+    </section>
+
+    <section>
+      <h2>Où trouver mes exercices précédents?</h2>
+      <p>Avant la mise à jour, sauvegardez votre appareil. Faites la mise à jour sur ce même appareil sans supprimer Breath. S’il manque un exercice personnalisé, ouvrez « Réglages » → « Aide » → « Vérifier les fichiers d’origine » dans Breath. Si une sauvegarde locale est disponible, choisissez l’exercice à restaurer.</p>
+    </section>
+
+    <section>
+      <h2>Puis-je utiliser Breath sans Santé ni notifications?</h2>
+      <p>Oui. Vous pouvez faire vos exercices sans accorder ces autorisations. Pour recevoir des rappels, choisissez un programme dans « Pour moi », ouvrez son menu et touchez « Rappels ». L’accès à Santé est facultatif. Seul le temps actif des séances terminées y est ajouté.</p>
+    </section>
+
+    <section>
+      <h2>Que faire en cas d’inconfort?</h2>
+      <p>Arrêtez et respirez normalement. Faites les exercices en position assise ou allongée, jamais dans l’eau ni en conduisant. Breath est une app de bien-être général. Elle ne sert pas à diagnostiquer ou à traiter des maladies.</p>
+    </section>
+
+    <footer>
+      <div class="links">
+        <a href="privacy.html#fr-CA">Politique de confidentialité</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Conditions d’utilisation</a>
+        <a href="https://apps.apple.com/app/id1586625079">Afficher dans l’App Store</a>
+      </div>
+      <p>Ce site est hébergé par GitHub Pages. GitHub enregistre les adresses IP des visiteurs à des fins de sécurité. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Déclaration générale de confidentialité de GitHub</a></p>
+    </footer>
+  </article>
+
+  <article id="pt-BR" lang="pt-BR" tabindex="-1" data-title="Suporte do Breath">
+    <nav aria-label="Navegação da página">
+      <a class="brand" href="./#pt-BR"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="17" fill="#10274b"/><circle cx="32" cy="32" r="23" fill="#246393"/><circle cx="32" cy="32" r="22.5" stroke="#77edf7" stroke-width="1.5" fill="none"/><circle cx="32" cy="32" r="16" fill="#459fbe"/><circle cx="32" cy="32" r="10" fill="#9cf9fc"/></svg>Breath</a>
+      <a href="privacy.html#pt-BR">Política de Privacidade</a>
+      <details>
+        <summary>Idioma · Português (Brasil)</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Suporte do Breath</h1>
+    <p class="meta">iPhone · iPad · Breath 3.0</p>
+    <p class="lede">Saiba como começar sua primeira prática, restaurar uma compra e conferir o que acontece com o diário quando você atualiza o app.</p>
+    <div class="summary">
+      <p><strong>Entrar em contato com o suporte</strong> · <a href="mailto:mybreathpro@gmail.com">mybreathpro@gmail.com</a></p>
+      <p>Conte onde você tocou, o que esperava e o que aconteceu. Informe o modelo do dispositivo e as versões do Breath e do iOS ou iPadOS. Não envie informações de saúde, senhas nem dados de pagamento.</p>
+    </div>
+
+    <section>
+      <h2>Como faço para começar?</h2>
+      <p>Em “Para mim”, toque em “Respirar por 1 minuto”. Toque no círculo para começar ou pausar. Siga as setas para inspirar e expirar. Ao tocar em “Parar”, a sessão termina sem ser salva. As sessões concluídas aparecem no Calendário.</p>
+    </section>
+
+    <section>
+      <h2>Quais recursos são grátis?</h2>
+      <p>A prática de um minuto, o “SOS para se acalmar”, quatro métodos e o primeiro nível de cada um dos 16 programas são grátis. Você pode salvar favoritos e registrar como se sente. O Premium inclui os 22 métodos, os níveis seguintes, a criação de exercícios, a orientação por voz, os sons de fundo, os gráficos e o cronômetro de pausa respiratória.</p>
+    </section>
+
+    <section>
+      <h2>Como restauro o Premium?</h2>
+      <p>Use a mesma Conta Apple usada na compra. No Breath, abra os Ajustes e toque em “Restaurar”. Se a verificação falhar, reconecte o dispositivo à internet e tente novamente. A restauração das compras verifica seu acesso. Ela não recupera um diário apagado.</p>
+    </section>
+
+    <section>
+      <h2>Como altero ou cancelo uma assinatura?</h2>
+      <p>No app Ajustes do dispositivo, toque no seu nome, depois em Assinaturas e escolha Breath. As assinaturas mensais e anuais são renovadas automaticamente até o cancelamento. O acesso vitalício é uma compra única. Apagar o app não cancela a assinatura.</p>
+      <p><a href="https://support.apple.com/pt-br/118428">Gerenciar assinaturas</a></p>
+    </section>
+
+    <section>
+      <h2>Onde estão meus exercícios anteriores?</h2>
+      <p>Ao atualizar, mantenha o Breath instalado no mesmo dispositivo. Faça um backup do dispositivo antes da atualização. Se faltar algum exercício que você criou, abra Ajustes → Ajuda → Verificar arquivos originais no Breath. Escolha o exercício para restaurá-lo do backup local, se estiver disponível.</p>
+    </section>
+
+    <section>
+      <h2>Posso usar o Breath sem o app Saúde ou as notificações?</h2>
+      <p>Sim. Você pode praticar sem essas duas permissões. Para receber lembretes, escolha um programa em “Para mim”, abra o menu do programa e toque em “Lembretes”. O uso do app Saúde é opcional. Só o tempo ativo das práticas concluídas é registrado.</p>
+    </section>
+
+    <section>
+      <h2>O que faço se sentir desconforto?</h2>
+      <p>Pare e respire normalmente. Pratique em posição sentada ou deitada, nunca na água ou ao dirigir. O Breath ajuda a cuidar do bem-estar geral. O app não diagnostica nem trata doenças.</p>
+    </section>
+
+    <footer>
+      <div class="links">
+        <a href="privacy.html#pt-BR">Política de Privacidade</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Termos de Uso</a>
+        <a href="https://apps.apple.com/app/id1586625079">Ver na App Store</a>
+      </div>
+      <p>Este site usa o GitHub Pages para hospedagem. O GitHub registra os endereços IP de quem visita o site por motivos de segurança. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Declaração Geral de Privacidade do GitHub</a></p>
+    </footer>
+  </article>
+
+  <article id="en" lang="en" tabindex="-1" data-title="Breath support">
+    <nav aria-label="Page navigation">
+      <a class="brand" href="./#en"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="17" fill="#10274b"/><circle cx="32" cy="32" r="23" fill="#246393"/><circle cx="32" cy="32" r="22.5" stroke="#77edf7" stroke-width="1.5" fill="none"/><circle cx="32" cy="32" r="16" fill="#459fbe"/><circle cx="32" cy="32" r="10" fill="#9cf9fc"/></svg>Breath</a>
+      <a href="privacy.html#en">Privacy Policy</a>
+      <details>
+        <summary>Language · English</summary>
+        <div class="languages">
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Breath support</h1>
+    <p class="meta">iPhone · iPad · Breath 3.0</p>
+    <p class="lede">Find your first practice, bring back a purchase or check what happens to your journal when you update.</p>
+    <div class="summary">
+      <p><strong>Contact support</strong> · <a href="mailto:mybreathpro@gmail.com">mybreathpro@gmail.com</a></p>
+      <p>Tell us what you tapped, what you expected and what happened. Include your device model and the versions of Breath and iOS or iPadOS. Please leave out health information, passwords and payment details.</p>
+    </div>
+
+    <section>
+      <h2>How do I start?</h2>
+      <p>On For Me, tap Breathe for 1 minute. Tap the circle to begin or pause. Follow the arrows for each inhale and exhale. Stop ends the session without saving it. Completed sessions appear in Calendar.</p>
+    </section>
+
+    <section>
+      <h2>Which features are free?</h2>
+      <p>The one-minute practice, SOS calm, four methods and the first level of all 16 programs are free. You can save favorites and rate your mood. Premium adds all 22 methods, later levels, custom exercises, voice cues, background sounds, charts and the breath hold timer.</p>
+    </section>
+
+    <section>
+      <h2>How do I restore Premium?</h2>
+      <p>Use the Apple Account you bought it with. In Breath, go to Settings and tap Restore. If the check fails, reconnect to the internet and try again. Restoring purchases checks your access. It cannot recover a deleted journal.</p>
+    </section>
+
+    <section>
+      <h2>How do I change or cancel a subscription?</h2>
+      <p>In the Settings app on your device, tap your name, then Subscriptions and choose Breath. Monthly and annual subscriptions renew automatically until canceled. Lifetime access is a one-time purchase. Deleting the app does not cancel a subscription.</p>
+      <p><a href="https://support.apple.com/en-us/118428">Managing subscriptions</a></p>
+    </section>
+
+    <section>
+      <h2>Where are my earlier exercises?</h2>
+      <p>When updating, keep Breath installed on the same device. Back up the device before updating. If a custom exercise is missing, open Settings → Help → Check original files in Breath. Choose the exercise to restore from the local backup, if available.</p>
+    </section>
+
+    <section>
+      <h2>Can I use Breath without Health or notifications?</h2>
+      <p>Yes. You can practice without either permission. For reminders, choose a program on For Me, open its menu and tap Reminders. Health is optional. Only active time from completed practices is added.</p>
+    </section>
+
+    <section>
+      <h2>What if I feel uncomfortable?</h2>
+      <p>Stop and breathe normally. Practice seated or lying down, never in water or while driving. Breath is for general well-being and does not diagnose or treat medical conditions.</p>
+    </section>
+
+    <footer>
+      <div class="links">
+        <a href="privacy.html#en">Privacy Policy</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a>
+        <a href="https://apps.apple.com/app/id1586625079">View on the App Store</a>
+      </div>
+      <p>GitHub Pages hosts this site. GitHub logs visitors’ IP addresses for security. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a></p>
+    </footer>
+  </article>
+</main>
+<script>
+  (() => {
+    const pages = Array.from(document.querySelectorAll("article[lang]"));
+    const find = value => pages.find(page => page.id.toLowerCase() === value);
+    const requested = new URLSearchParams(location.search).get("lang");
+    const fragment = () => find(location.hash.slice(1).toLowerCase());
+    const fromApp = () => {
+      const code = (requested || "").toLowerCase().replaceAll("_", "-");
+      const base = code.split("-")[0];
+      return find(code) || find(base === "pt" ? "pt-br" : base) || find("en");
+    };
+    const update = () => {
+      const page = fragment() || (requested ? fromApp() : find("en"));
+      if ((location.hash || requested) && location.hash !== "#" + page.id) {
+        location.replace("#" + page.id);
+      }
+      document.documentElement.lang = page.lang;
+      document.title = page.dataset.title;
+      for (const other of pages) other.querySelector("details").open = false;
+    };
+    addEventListener("hashchange", update);
+    update();
+  })();
+</script>
 </body>
 </html>

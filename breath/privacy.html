@@ -5,102 +5,793 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <meta name="referrer" content="no-referrer">
-  <title>Privacy Policy · Breath</title>
   <meta name="description" content="You can use Breath without an account. Your practice history stays on your device. Breath has no ads, third-party analytics or tracking. The developer cannot see your journal.">
   <link rel="canonical" href="https://vbrnv87.github.io/breath/privacy.html">
-  <link rel="alternate" hreflang="en" href="https://vbrnv87.github.io/breath/privacy.html?lang=en">
-  <link rel="alternate" hreflang="ru" href="https://vbrnv87.github.io/breath/ru/privacy.html">
-  <link rel="alternate" hreflang="uk" href="https://vbrnv87.github.io/breath/uk/privacy.html">
-  <link rel="alternate" hreflang="de" href="https://vbrnv87.github.io/breath/de/privacy.html">
-  <link rel="alternate" hreflang="es" href="https://vbrnv87.github.io/breath/es/privacy.html">
-  <link rel="alternate" hreflang="es-MX" href="https://vbrnv87.github.io/breath/es-MX/privacy.html">
-  <link rel="alternate" hreflang="fr" href="https://vbrnv87.github.io/breath/fr/privacy.html">
-  <link rel="alternate" hreflang="fr-CA" href="https://vbrnv87.github.io/breath/fr-CA/privacy.html">
-  <link rel="alternate" hreflang="pt-BR" href="https://vbrnv87.github.io/breath/pt-BR/privacy.html">
-  <link rel="alternate" hreflang="x-default" href="https://vbrnv87.github.io/breath/privacy.html">
-  <script src="./language.js"></script>
-  <link rel="stylesheet" href="./site.css">
+  <title>Privacy Policy · Breath</title>
+  <style>
+    :root { color-scheme:light dark; --paper:#f6fafc; --ink:#091729; --body:#263e55; --note:#49617a; --link:#006477; --line:#c9dce6; --soft:#e1f3f8; }
+    @media (prefers-color-scheme:dark) {
+      :root { --paper:#091729; --ink:#f6fafc; --body:#e1ecf5; --note:#abc2d7; --link:#72e9ef; --line:#294563; --soft:#142e45; }
+    }
+    * { box-sizing:border-box }
+    body { margin:0; color:var(--body); background:var(--paper); font:1.0625rem/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; -webkit-text-size-adjust:100%; overflow-wrap:anywhere; }
+    main { max-width:45rem; margin:auto; padding:clamp(2rem,6vw,4.7rem) clamp(1.25rem,4vw,2rem) 4rem; }
+    h1,h2 { color:var(--ink); line-height:1.16; text-wrap:balance; }
+    h1 { font-size:clamp(2.2rem,6vw,3rem); margin:.6rem 0; letter-spacing:-.025em; }
+    h2 { font-size:1.4rem; letter-spacing:-.012em; margin:2.1rem 0 .65rem; }
+    p { margin:0 0 .9rem; }
+    a { color:var(--link); text-underline-offset:.18em; }
+    a:focus-visible { outline:3px solid currentColor; outline-offset:3px; }
+    .brand { display:flex; align-items:center; gap:.68rem; color:var(--ink); font-size:1.25rem; font-weight:650; }
+    .brand { margin-right:auto; letter-spacing:-.03em; }
+    .mark { width:1.75rem; height:1.75rem; flex-shrink:0; }
+    nav, .links { display:flex; flex-wrap:wrap; align-items:center; gap:.75rem 1.15rem; }
+    nav { padding-bottom:1.45rem; border-bottom:1px solid var(--line); margin-bottom:1.8rem; }
+    nav a, .links a { padding-block:.5rem; }
+    article:focus { outline:none; }
+    article { display:none; }
+    #en, article:target { display:block; }
+    article:target ~ #en { display:none; }
+    details { margin:0; }
+    summary { cursor:pointer; padding-block:.5rem; color:var(--link); }
+    summary:focus-visible { outline:3px solid currentColor; outline-offset:3px; }
+    .languages { display:grid; grid-template-columns:repeat(auto-fit,minmax(11.5rem,1fr)); gap:.125rem .875rem; padding:.75rem 1rem; border-radius:.75rem; background:var(--soft); }
+    .languages a { padding:.375rem 0; }
+    details[open] { width:100%; }
+    .summary a { display:inline-block; text-underline-offset:.2em; }
+    .summary p:last-child { margin-bottom:0; }
+    @media print { nav, .links { display:none; } }
+    .meta,footer { font-size:.94rem; color:var(--note); }
+    .meta { text-wrap:balance; }
+    .summary { margin:1.65rem 0; padding:1.15rem 1.3rem; color:var(--ink); background:var(--soft); border-radius:1rem; }
+    footer { border-top:1px solid var(--line); margin-top:2rem; padding-top:1.25rem; }
+    @media print { h1,h2 { break-after:avoid } body { background:white; color:black; font-size:11pt } main { padding:0 } }
+    article { scroll-margin-block-start:clamp(2rem,6vw,4.7rem); }
+    .languages { grid-template-columns:repeat(auto-fit,minmax(min(100%,11.5rem),1fr)); }
+    .brand { text-decoration:none; }
+    .mark { width:2.1rem; height:2.1rem; }
+    .summary a { font-weight:600; }
+    .links { margin-bottom:.8rem; }
+    .lede { color:var(--note); margin-top:.85rem; }
+    @media (max-width:38rem) { .brand { flex-basis:100%; } nav { gap:.3rem 1rem; } }
+  </style>
 </head>
 <body>
-<div class="wrap">
-  <header class="top">
-    <a class="brand" href="./?lang=en"><span class="mark" aria-hidden="true"></span>Breath</a>
-    <nav class="links" aria-label="Page navigation">
-        <a href="./?lang=en">Support</a>
-        <a href="./privacy.html?lang=en" aria-current="page">Privacy Policy</a>
+<main>
+  <article id="ru" lang="ru" tabindex="-1" data-title="Политика конфиденциальности · Breath">
+    <nav aria-label="Навигация по странице">
+      <a class="brand" href="./#ru"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="17" fill="#10274b"/><circle cx="32" cy="32" r="23" fill="#246393"/><circle cx="32" cy="32" r="22.5" stroke="#77edf7" stroke-width="1.5" fill="none"/><circle cx="32" cy="32" r="16" fill="#459fbe"/><circle cx="32" cy="32" r="10" fill="#9cf9fc"/></svg>Breath</a>
+      <a href="./#ru">Поддержка</a>
       <details>
-        <summary aria-label="Language · English">English</summary>
-        <div class="switch">
-            <a lang="en" hreflang="en" href="./privacy.html?lang=en" aria-current="page">English</a>
-            <a lang="ru" hreflang="ru" href="./ru/privacy.html">Русский</a>
-            <a lang="uk" hreflang="uk" href="./uk/privacy.html">Українська</a>
-            <a lang="de" hreflang="de" href="./de/privacy.html">Deutsch</a>
-            <a lang="es" hreflang="es" href="./es/privacy.html">Español (España)</a>
-            <a lang="es-MX" hreflang="es-MX" href="./es-MX/privacy.html">Español (México)</a>
-            <a lang="fr" hreflang="fr" href="./fr/privacy.html">Français (France)</a>
-            <a lang="fr-CA" hreflang="fr-CA" href="./fr-CA/privacy.html">Français (Canada)</a>
-            <a lang="pt-BR" hreflang="pt-BR" href="./pt-BR/privacy.html">Português (Brasil)</a>
+        <summary>Язык · Русский</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
         </div>
       </details>
     </nav>
-  </header>
-  <main>
-    <div class="hero">
-      <p class="meta">iPhone · iPad · <time datetime="2026-12-31">Updated December 31, 2026</time></p>
-      <h1>Privacy Policy</h1>
-      <p>You can use Breath without an account. Your practice history stays on your device. Breath has no ads, third-party analytics or tracking. The developer cannot see your journal.</p>
+    <h1>Политика конфиденциальности</h1>
+    <p class="meta"><time datetime="2026-12-31">Обновлено 31 декабря 2026 года</time></p>
+    <p class="lede">Для занятий в Breath не нужна учётная запись. История занятий хранится на вашем устройстве. В Breath нет рекламы, сторонней аналитики и отслеживания. Разработчик не имеет доступа к вашему журналу.</p>
+
+
+    <section>
+      <h2>Что Breath хранит на устройстве</h2>
+      <p>Breath сохраняет даты, длительность и подробности занятий, ваши оценки самочувствия и результаты замеров задержки дыхания. По этим данным приложение показывает календарь, серии дней с занятиями и прогресс.</p>
+      <p>Breath также сохраняет программы и уровни, избранное, ваши упражнения, цель на день, время напоминаний и настройки. При обновлении приложение может перенести прежние записи на вашем устройстве.</p>
+      <p>У Breath нет сервера для этих данных. Приложение не синхронизирует журнал между устройствами. В зависимости от настроек Apple может включать данные приложения в резервную копию устройства.</p>
+    </section>
+
+    <section>
+      <h2>Приложение «Здоровье» от Apple</h2>
+      <p>Если вы включите «Здоровье» в Breath и дадите разрешение, Breath через HealthKit запишет время начала и окончания активных отрезков завершённых занятий как минуты осознанности. Паузы не учитываются. Breath не читает данные из «Здоровья» и не передаёт туда оценки самочувствия.</p>
+      <p>Вы можете выключить «Здоровье» в Breath. Чтобы отозвать разрешение, откройте «Здоровье», нажмите на свой профиль и найдите Breath в разделе «Приложения» или «Приложения и службы». Уже записанные минуты нужно удалять отдельно в «Здоровье». Apple хранит и синхронизирует данные в соответствии с вашими настройками.</p>
+      <p><a href="https://support.apple.com/ru-ru/108779">Управление данными в «Здоровье»</a></p>
+    </section>
+
+    <section>
+      <h2>Уведомления, виджеты и Live Activities</h2>
+      <p>С вашего разрешения Breath планирует напоминания на устройстве. Breath передаёт своему виджету на этом устройстве время и длительность занятий, серию и цель. Во время занятия функция Live Activities может показывать фазу дыхания и таймер. Те, кто видит ваш экран, могут заметить и эти сведения. Вы можете убрать виджет, а в системных настройках управлять уведомлениями и Live Activities.</p>
+    </section>
+
+    <section>
+      <h2>Как передаются упражнения</h2>
+      <p>Когда вы делитесь своим упражнением, в файл попадают его название, последовательность и длительность действий, а также число повторов. Журнал и оценки самочувствия в файл не входят. Вы сами выбираете получателя или сервис. Breath читает файлы упражнений, которые вы открываете. Копиями, сохранёнными за пределами Breath, распоряжается получатель или сервис.</p>
+    </section>
+
+    <section>
+      <h2>Покупки</h2>
+      <p>Apple обрабатывает платежи, подписки и возвраты средств. Чтобы открыть или восстановить доступ к Premium, Breath проверяет покупки из App Store на устройстве. Разработчик не получает реквизитов платёжной карты.</p>
+      <p><a href="https://www.apple.com/legal/privacy/en-ww/">Политика конфиденциальности Apple</a></p>
+    </section>
+
+    <section>
+      <h2>Поддержка и ваши возможности</h2>
+      <p>Кнопка «Написать нам» открывает черновик письма с версиями приложения и операционной системы. Вы можете изменить или удалить черновик. Поддержка получит ваш адрес электронной почты, текст письма и вложения, только если вы отправите письмо. Не включайте в него конфиденциальные сведения о здоровье.</p>
+      <p>Разработчик использует письмо для ответа на ваш запрос и хранит его лишь столько, сколько нужно для решения вопроса или выполнения требований закона. По указанным ниже контактам можно запросить копию переписки, её исправление или удаление. Разработчик не продаёт персональные данные и не передаёт их для рекламы.</p>
+    </section>
+
+    <section>
+      <h2>Удаление записей</h2>
+      <p>Breath хранит записи на устройстве, пока вы не удалите их или само приложение. Удалить своё упражнение можно в разделе «Мои упражнения». При удалении программы занятий или упражнения предыдущие занятия остаются в календаре. Чтобы удалить весь локальный журнал, выберите «Удалить приложение» на каждом устройстве. Если выбрать «Сгрузить приложение», данные сохранятся.</p>
+      <p>Удаление Breath не отменяет подписки и не удаляет записи в «Здоровье», резервные копии и файлы, которыми вы поделились. Управляйте ими отдельно в Аккаунте Apple, в «Здоровье», в настройках резервного копирования или в приложении, где сохранили файл.</p>
+    </section>
+    <div class="summary">
+      <p><strong>Написать в поддержку</strong> · <a href="mailto:mybreathpro@gmail.com">mybreathpro@gmail.com</a></p>
+      <p>С вопросами и запросами о конфиденциальности обращайтесь к разработчику Breath — Evgeniya Baranova. Обновления этой политики появятся на этой странице с новой датой.</p>
     </div>
-    <div class="content">
-      <section>
-        <h2>What Breath saves on your device</h2>
-        <p>Breath saves session dates, durations and details, any mood ratings you enter and your breath hold results. These records are used to show your calendar, streaks and progress.</p>
-        <p>Breath also saves programs and levels, favorites, custom exercises, your daily goal, reminder times and settings. During an update, Breath can import earlier records on your device.</p>
-        <p>Breath has no server for this information and does not sync your journal between devices. Depending on your settings, Apple may include app data in a device backup.</p>
-      </section>
-      <section>
-        <h2>Apple Health</h2>
-        <p>If you enable Health in Breath and grant permission, Breath uses HealthKit to save the start and end times of active intervals in completed practices as Mindful Minutes. Pauses are excluded. Breath does not read Health data or send mood ratings to Health.</p>
-        <p>You can turn off Health in Breath. To revoke access, open Health, tap your profile and find Breath under Apps or Apps and Services. Delete existing minutes in Health separately. Apple manages storage and syncing according to your settings.</p>
-        <p><a href="https://support.apple.com/en-us/108779">Managing your Health data</a></p>
-      </section>
-      <section>
-        <h2>Notifications, widgets and Live Activities</h2>
-        <p>With permission, Breath schedules reminders locally. It shares practice times, durations, your streak and goal with its own widget on your device. A Live Activity can show the phase and timer. People who see your screen may see these details. You can remove the widget and manage notifications and Live Activities in system settings.</p>
-      </section>
-      <section>
-        <h2>Sharing an exercise</h2>
-        <p>If you share a custom exercise, the file includes its name, steps, timing and repetitions. It leaves out your journal and mood ratings. You choose the recipient or service. Breath reads exercise files you choose to open. Copies saved elsewhere remain under the control of the recipient or service.</p>
-      </section>
-      <section>
-        <h2>Purchases</h2>
-        <p>Apple handles payments, subscriptions and refunds. Breath checks App Store purchases on the device to unlock or restore Premium. The developer does not receive payment card details.</p>
-        <p><a href="https://www.apple.com/legal/privacy/en-ww/">Apple’s privacy policy</a></p>
-      </section>
-      <section>
-        <h2>Support and your choices</h2>
-        <p>Contact Us opens an email draft with the app and operating system versions. You can edit or discard it. Only if you send it will support receive your email address, message and attachments. Please leave out sensitive health information.</p>
-        <p>The developer uses your email to answer your request and keeps it only as long as needed to resolve it or meet legal obligations. Use the contact below to ask for a copy, correction or deletion of your correspondence. The developer does not sell personal data or share it for advertising.</p>
-      </section>
-      <section>
-        <h2>Deleting your records</h2>
-        <p>Breath keeps records locally until you remove them or delete the app. You can delete custom exercises in My exercises. Removing a program or exercise keeps previous sessions in Calendar. To remove the entire local journal, choose Delete App on each device. Offloading the app preserves its data.</p>
-        <p>Deleting Breath does not cancel subscriptions or remove Apple Health records, backups or shared files. Manage these separately in your Apple Account, Health, backup settings or the app where you saved the file.</p>
-      </section>
-      <aside id="contact">
-        <h2>Contact support</h2>
-        <p>For privacy questions or requests, contact Evgeniya Baranova, the developer of Breath. Updates to this policy will appear here with a revised date.</p>
-        <p><a href="mailto:mybreathpro@gmail.com">mybreathpro@gmail.com</a></p>
-      </aside>
+
+    <footer>
+      <div class="links">
+        <a href="./#ru">Поддержка</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Условия использования</a>
+        <a href="https://apps.apple.com/app/id1586625079">Открыть в App Store</a>
+      </div>
+      <p>Сайт размещён на GitHub Pages. В целях безопасности GitHub регистрирует IP-адреса посетителей. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Общее заявление GitHub о конфиденциальности</a></p>
+    </footer>
+  </article>
+
+  <article id="uk" lang="uk" tabindex="-1" data-title="Політика конфіденційності · Breath">
+    <nav aria-label="Навігація сторінкою">
+      <a class="brand" href="./#uk"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="17" fill="#10274b"/><circle cx="32" cy="32" r="23" fill="#246393"/><circle cx="32" cy="32" r="22.5" stroke="#77edf7" stroke-width="1.5" fill="none"/><circle cx="32" cy="32" r="16" fill="#459fbe"/><circle cx="32" cy="32" r="10" fill="#9cf9fc"/></svg>Breath</a>
+      <a href="./#uk">Підтримка</a>
+      <details>
+        <summary>Мова · Українська</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Політика конфіденційності</h1>
+    <p class="meta"><time datetime="2026-12-31">Оновлено 31 грудня 2026 року</time></p>
+    <p class="lede">Для користування Breath не потрібен обліковий запис. Історія занять зберігається на вашому пристрої. У Breath немає реклами, сторонньої аналітики чи відстеження. Розробниця не має доступу до вашого журналу.</p>
+
+
+    <section>
+      <h2>Що Breath зберігає на пристрої</h2>
+      <p>Breath зберігає дати, тривалість і подробиці занять, ваші оцінки самопочуття й результати вимірювання затримки дихання. За цими даними програма показує календар, серії занять і прогрес.</p>
+      <p>Breath також зберігає програми й рівні, улюблені практики, власні вправи, ціль на день, час нагадувань і параметри. Під час оновлення Breath може імпортувати попередні записи на вашому пристрої.</p>
+      <p>Breath не має сервера для цих даних і не синхронізує журнал між пристроями. Залежно від ваших налаштувань Apple може включати дані програми до резервної копії пристрою.</p>
+    </section>
+
+    <section>
+      <h2>Програма «Здоров’я» від Apple</h2>
+      <p>Якщо ви ввімкнете «Здоров’я» в Breath і надасте дозвіл, Breath за допомогою HealthKit записуватиме час початку й завершення активних відрізків кожного завершеного заняття як хвилини усвідомленості. Паузи не враховуються. Breath не читає даних із програми «Здоров’я» й не передає до неї оцінок самопочуття.</p>
+      <p>Ви можете вимкнути «Здоров’я» в Breath. Щоб відкликати дозвіл, відкрийте «Здоров’я», торкніться свого профілю й знайдіть Breath у розділі «Програми» або «Програми та служби». Уже записані хвилини потрібно видаляти окремо в програмі «Здоров’я». Apple зберігає й синхронізує дані відповідно до ваших налаштувань.</p>
+      <p><a href="https://support.apple.com/uk-ua/108779">Керування даними в програмі «Здоров’я»</a></p>
+    </section>
+
+    <section>
+      <h2>Сповіщення, віджети й Live Activities</h2>
+      <p>З вашого дозволу Breath планує нагадування на пристрої. Breath передає своєму віджету на цьому пристрої час і тривалість занять, серію та ціль. Під час заняття функція Live Activities може показувати фазу дихання й таймер. Кожен, хто бачить ваш екран, може побачити й ці відомості. Ви можете прибрати віджет, а в системних параметрах керувати сповіщеннями та Live Activities.</p>
+    </section>
+
+    <section>
+      <h2>Поширення вправи</h2>
+      <p>Коли ви поширюєте власну вправу, у файл потрапляють її назва, послідовність і тривалість дій та кількість повторів. Журнал і оцінки самопочуття до файлу не входять. Ви самі вибираєте отримувача або сервіс. Breath читає файли вправ, які ви вирішили відкрити. Копіями, збереженими за межами Breath, розпоряджається отримувач або сервіс.</p>
+    </section>
+
+    <section>
+      <h2>Покупки</h2>
+      <p>Apple обробляє платежі, підписки й повернення коштів. Щоб відкрити чи відновити доступ до Premium, Breath перевіряє покупки з App Store на пристрої. Розробниця не отримує реквізитів платіжної картки.</p>
+      <p><a href="https://www.apple.com/legal/privacy/en-ww/">Політика конфіденційності Apple</a></p>
+    </section>
+
+    <section>
+      <h2>Підтримка й ваші можливості</h2>
+      <p>Кнопка «Написати нам» відкриває чернетку листа з версіями програми й операційної системи. Ви можете змінити або видалити чернетку. Служба підтримки отримає вашу електронну адресу, текст листа та вкладення, лише якщо ви його надішлете. Не додавайте конфіденційних відомостей про здоров’я.</p>
+      <p>Розробниця використовує ваш лист, щоб відповісти на запит, і зберігає його лише стільки, скільки потрібно для розв’язання питання або виконання вимог законодавства. Щоб отримати копію листування чи попросити виправити або видалити його, зверніться за контактами нижче. Розробниця не продає персональні дані й не передає їх для реклами.</p>
+    </section>
+
+    <section>
+      <h2>Видалення записів</h2>
+      <p>Breath зберігає записи на пристрої, доки ви не видалите їх або саму програму. Щоб видалити власну вправу, відкрийте розділ «Мої вправи». Після видалення програми занять або вправи попередні заняття залишаються в календарі. Щоб видалити весь локальний журнал, виберіть «Видалити програму» на кожному пристрої. Якщо вивантажити програму, її дані збережуться.</p>
+      <p>Видалення Breath не скасовує підписок і не видаляє записів у програмі «Здоров’я», резервних копій чи поширених файлів. Керуйте ними окремо в обліковому записі Apple, у програмі «Здоров’я», у параметрах резервного копіювання або в програмі, де ви зберегли файл.</p>
+    </section>
+    <div class="summary">
+      <p><strong>Написати до служби підтримки</strong> · <a href="mailto:mybreathpro@gmail.com">mybreathpro@gmail.com</a></p>
+      <p>Якщо у вас є запитання чи запити щодо конфіденційності, зверніться до розробниці Breath — Evgeniya Baranova. Оновлена політика з’явиться на цій сторінці з новою датою.</p>
     </div>
-  </main>
-  <footer>
-    <div class="footerlinks">
-      <a href="./?lang=en">Support</a>
-      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a>
-      <a href="https://apps.apple.com/app/id1586625079">View on the App Store</a>
+
+    <footer>
+      <div class="links">
+        <a href="./#uk">Підтримка</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Умови використання</a>
+        <a href="https://apps.apple.com/app/id1586625079">Переглянути в App Store</a>
+      </div>
+      <p>Сайт розміщено на GitHub Pages. З міркувань безпеки GitHub реєструє IP-адреси відвідувачів. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Загальна заява GitHub про конфіденційність</a></p>
+    </footer>
+  </article>
+
+  <article id="de" lang="de" tabindex="-1" data-title="Datenschutzrichtlinie · Breath">
+    <nav aria-label="Seitennavigation">
+      <a class="brand" href="./#de"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="17" fill="#10274b"/><circle cx="32" cy="32" r="23" fill="#246393"/><circle cx="32" cy="32" r="22.5" stroke="#77edf7" stroke-width="1.5" fill="none"/><circle cx="32" cy="32" r="16" fill="#459fbe"/><circle cx="32" cy="32" r="10" fill="#9cf9fc"/></svg>Breath</a>
+      <a href="./#de">Support</a>
+      <details>
+        <summary>Sprache · Deutsch</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Datenschutzrichtlinie</h1>
+    <p class="meta"><time datetime="2026-12-31">Aktualisiert am 31. Dezember 2026</time></p>
+    <p class="lede">Du kannst Breath ohne Konto verwenden. Dein Übungsverlauf bleibt auf deinem Gerät. Breath enthält keine Werbung und nutzt weder Analysedienste Dritter noch Tracking. Die Entwicklerin hat keinen Einblick in dein Tagebuch.</p>
+
+
+    <section>
+      <h2>Was Breath auf deinem Gerät speichert</h2>
+      <p>Breath speichert Datum, Dauer und Details deiner Sitzungen, deine Angaben zur Stimmung und die Ergebnisse beim Luftanhalten. Damit zeigt dir die App deinen Kalender, deine Serien und deinen Fortschritt an.</p>
+      <p>Breath speichert außerdem Programme und Stufen, Favoriten, eigene Übungen, dein Tagesziel, Erinnerungszeiten und Einstellungen. Bei einem Update kann Breath frühere Einträge auf deinem Gerät importieren.</p>
+      <p>Breath hat keinen Server für diese Daten und synchronisiert dein Tagebuch nicht zwischen Geräten. Je nach deinen Einstellungen kann Apple App-Daten in ein Gerätebackup aufnehmen.</p>
+    </section>
+
+    <section>
+      <h2>Apple Health</h2>
+      <p>Wenn du Health in Breath aktivierst und den Zugriff erlaubst, speichert Breath über HealthKit den Beginn und das Ende der aktiven Abschnitte abgeschlossener Übungen als Achtsamkeitsminuten. Pausen zählen nicht mit. Breath liest keine Daten aus Health und sendet keine Stimmungsbewertungen an Health.</p>
+      <p>Du kannst Health in Breath deaktivieren. Um die Berechtigung zu entziehen, öffne Health, tippe auf dein Profil und suche unter „Apps“ oder „Apps und Dienste“ nach Breath. Bereits erfasste Minuten löschst du separat in Health. Apple verwaltet die Speicherung und Synchronisierung gemäß deinen Einstellungen.</p>
+      <p><a href="https://support.apple.com/de-de/108779">Gesundheitsdaten verwalten</a></p>
+    </section>
+
+    <section>
+      <h2>Mitteilungen, Widgets und Live-Aktivitäten</h2>
+      <p>Mit deiner Erlaubnis plant Breath Erinnerungen lokal. Die App stellt ihrem eigenen Widget auf deinem Gerät Übungszeiten, Dauer, Serie und Ziel zur Verfügung. Eine Live-Aktivität kann die Atemphase und den Timer anzeigen. Wer deinen Bildschirm sieht, kann diese Angaben sehen. Du kannst das Widget entfernen und Mitteilungen sowie Live-Aktivitäten in den Systemeinstellungen verwalten.</p>
+    </section>
+
+    <section>
+      <h2>Übungen teilen</h2>
+      <p>Wenn du eine eigene Übung teilst, enthält die Datei ihren Namen, die Schritte, die Zeitangaben und die Wiederholungen. Dein Tagebuch und deine Stimmungsbewertungen sind nicht enthalten. Du entscheidest, mit wem oder über welchen Dienst du die Datei teilst. Breath liest die Übungsdateien, die du zum Öffnen auswählst. Über andernorts gespeicherte Kopien verfügen die Empfänger oder der jeweilige Dienst.</p>
+    </section>
+
+    <section>
+      <h2>Käufe</h2>
+      <p>Apple kümmert sich um Zahlungen, Abonnements und Rückerstattungen. Breath prüft deine App Store-Käufe auf dem Gerät, um Premium freizuschalten oder wiederherzustellen. Die Entwicklerin erhält keine Zahlungskartendaten.</p>
+      <p><a href="https://www.apple.com/legal/privacy/en-ww/">Datenschutzrichtlinie von Apple</a></p>
+    </section>
+
+    <section>
+      <h2>Support und deine Möglichkeiten</h2>
+      <p>„Kontakt aufnehmen“ öffnet einen E-Mail-Entwurf mit den Versionen der App und des Betriebssystems. Du kannst ihn bearbeiten oder verwerfen. Erst wenn du ihn sendest, erhält der Support deine E-Mail-Adresse, deine Nachricht und die Anhänge. Bitte lass sensible Gesundheitsdaten weg.</p>
+      <p>Die Entwicklerin verwendet deine E-Mail, um deine Anfrage zu beantworten. Sie bewahrt sie nur so lange auf, wie es für die Bearbeitung oder zur Erfüllung gesetzlicher Pflichten erforderlich ist. Über den unten angegebenen Kontakt kannst du eine Kopie, Berichtigung oder Löschung deines Schriftverkehrs anfordern. Die Entwicklerin verkauft keine personenbezogenen Daten und gibt sie nicht für Werbezwecke weiter.</p>
+    </section>
+
+    <section>
+      <h2>Einträge löschen</h2>
+      <p>Breath speichert deine Einträge lokal, bis du sie entfernst oder die App löschst. Eigene Übungen kannst du unter „Meine Übungen“ löschen. Wenn du ein Programm oder eine Übung entfernst, bleiben frühere Sitzungen im Kalender. Um das gesamte lokale Tagebuch zu entfernen, wähle auf jedem Gerät „App löschen“. Beim Auslagern der App bleiben ihre Daten erhalten.</p>
+      <p>Wenn du Breath löschst, bleiben Abonnements, Einträge in Apple Health, Backups und geteilte Dateien bestehen. Verwalte sie separat in deinem Apple Account, in Health, in den Backup-Einstellungen oder in der App, in der du die Datei gesichert hast.</p>
+    </section>
+    <div class="summary">
+      <p><strong>Support kontaktieren</strong> · <a href="mailto:mybreathpro@gmail.com">mybreathpro@gmail.com</a></p>
+      <p>Wende dich bei Fragen oder Anliegen zum Datenschutz an Evgeniya Baranova, die Entwicklerin von Breath. Änderungen dieser Richtlinie erscheinen hier mit aktualisiertem Datum.</p>
     </div>
-    <p>GitHub Pages hosts this site. GitHub logs visitors’ IP addresses for security. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a></p>
-  </footer>
-</div>
+
+    <footer>
+      <div class="links">
+        <a href="./#de">Support</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Nutzungsbedingungen</a>
+        <a href="https://apps.apple.com/app/id1586625079">Im App Store ansehen</a>
+      </div>
+      <p>Diese Website wird auf GitHub Pages gehostet. GitHub protokolliert die IP-Adressen der Besucher aus Sicherheitsgründen. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Allgemeine Datenschutzerklärung von GitHub</a></p>
+    </footer>
+  </article>
+
+  <article id="es" lang="es" tabindex="-1" data-title="Política de privacidad · Breath">
+    <nav aria-label="Navegación por la página">
+      <a class="brand" href="./#es"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="17" fill="#10274b"/><circle cx="32" cy="32" r="23" fill="#246393"/><circle cx="32" cy="32" r="22.5" stroke="#77edf7" stroke-width="1.5" fill="none"/><circle cx="32" cy="32" r="16" fill="#459fbe"/><circle cx="32" cy="32" r="10" fill="#9cf9fc"/></svg>Breath</a>
+      <a href="./#es">Soporte</a>
+      <details>
+        <summary>Idioma · Español (España)</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Política de privacidad</h1>
+    <p class="meta"><time datetime="2026-12-31">Actualizado el 31 de diciembre de 2026</time></p>
+    <p class="lede">Puedes usar Breath sin crear una cuenta. El historial de sesiones se queda en tu dispositivo. Breath no muestra anuncios, no usa herramientas de análisis de terceros ni realiza ningún seguimiento. La desarrolladora no tiene acceso a tu diario.</p>
+
+
+    <section>
+      <h2>Qué guarda Breath en tu dispositivo</h2>
+      <p>Breath guarda las fechas, la duración y los detalles de tus sesiones, las valoraciones de ánimo que introduzcas y tus tiempos de apnea. Con estos datos te muestra el calendario, las rachas y el progreso.</p>
+      <p>También guarda tus programas y niveles, favoritos, ejercicios personalizados, objetivo diario, horas de los recordatorios y ajustes. Al actualizarse, Breath puede importar los registros anteriores que haya en el dispositivo.</p>
+      <p>Breath no tiene un servidor para estos datos ni sincroniza tu diario entre dispositivos. Según tus ajustes, Apple puede incluir los datos de la app en una copia de seguridad del dispositivo.</p>
+    </section>
+
+    <section>
+      <h2>Salud de Apple</h2>
+      <p>Si activas Salud en Breath y das tu permiso, Breath usa HealthKit para registrar la hora de inicio y fin de los intervalos activos de las sesiones completadas como minutos de atención plena. Se excluyen las pausas. Breath no lee los datos de Salud ni le envía tus valoraciones de ánimo.</p>
+      <p>Puedes desactivar Salud en Breath. Para retirar el permiso, abre Salud, toca tu perfil y busca Breath en «Apps» o «Apps y servicios». Si quieres borrar los minutos ya registrados, hazlo por separado en Salud. Apple gestiona el almacenamiento y la sincronización según tus ajustes.</p>
+      <p><a href="https://support.apple.com/es-es/108779">Gestionar tus datos de salud</a></p>
+    </section>
+
+    <section>
+      <h2>Notificaciones, widgets y actividades en directo</h2>
+      <p>Con tu permiso, Breath programa recordatorios en el dispositivo. Comparte las horas y la duración de tus sesiones, tu racha y tu objetivo con su propio widget en ese mismo dispositivo. Una actividad en directo puede mostrar la fase y el cronómetro. Quien vea tu pantalla podrá ver estos datos. Puedes quitar el widget y gestionar las notificaciones y las actividades en directo en los ajustes del sistema.</p>
+    </section>
+
+    <section>
+      <h2>Compartir un ejercicio</h2>
+      <p>Cuando compartes un ejercicio personalizado, el archivo incluye su nombre, los pasos, sus tiempos y las repeticiones. No incluye tu diario ni tus valoraciones de ánimo. Tú eliges el destinatario o el servicio. Breath lee los archivos de ejercicios que decides abrir. Las copias guardadas en otro lugar quedan bajo el control del destinatario o del servicio.</p>
+    </section>
+
+    <section>
+      <h2>Compras</h2>
+      <p>Apple gestiona los pagos, las suscripciones y los reembolsos. Breath comprueba en tu dispositivo las compras realizadas en App Store para activar o restaurar Premium. La desarrolladora no recibe los datos de tu tarjeta de pago.</p>
+      <p><a href="https://www.apple.com/legal/privacy/en-ww/">Política de privacidad de Apple</a></p>
+    </section>
+
+    <section>
+      <h2>Soporte y opciones de privacidad</h2>
+      <p>Al tocar «Contactar» se abre un borrador de correo electrónico con las versiones de la app y del sistema operativo. Puedes modificarlo o descartarlo. El equipo de soporte solo recibe tu dirección de correo electrónico, tu mensaje y los archivos adjuntos si lo envías. Evita incluir información confidencial sobre tu salud.</p>
+      <p>La desarrolladora usa tu correo para responder a tu consulta y lo conserva solo el tiempo necesario para resolverla o cumplir sus obligaciones legales. Puedes solicitar una copia, rectificación o eliminación de tu correspondencia a través del contacto que figura más abajo. La desarrolladora no vende datos personales ni los comparte con fines publicitarios.</p>
+    </section>
+
+    <section>
+      <h2>Eliminar tus registros</h2>
+      <p>Breath conserva los registros en tu dispositivo hasta que los borres o elimines la app. Puedes borrar tus ejercicios personalizados en «Mis ejercicios». Al quitar un programa o un ejercicio, las sesiones anteriores se conservan en «Calendario». Para borrar todo el diario local, elige «Eliminar app» en cada dispositivo. La opción «Desinstalar app» conserva los datos.</p>
+      <p>Eliminar Breath no cancela las suscripciones ni borra los registros de Salud, las copias de seguridad o los archivos compartidos. Gestiona estos elementos por separado en tu cuenta de Apple, en Salud, en los ajustes de las copias de seguridad o en la app en la que guardaste el archivo.</p>
+    </section>
+    <div class="summary">
+      <p><strong>Contactar con el equipo de soporte</strong> · <a href="mailto:mybreathpro@gmail.com">mybreathpro@gmail.com</a></p>
+      <p>Si tienes dudas o solicitudes sobre privacidad, ponte en contacto con Evgeniya Baranova, la desarrolladora de Breath. Las actualizaciones de esta política se publicarán aquí con la nueva fecha de revisión.</p>
+    </div>
+
+    <footer>
+      <div class="links">
+        <a href="./#es">Soporte</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Condiciones de uso</a>
+        <a href="https://apps.apple.com/app/id1586625079">Ver en App Store</a>
+      </div>
+      <p>GitHub Pages aloja este sitio web. GitHub registra las direcciones IP de los visitantes por motivos de seguridad. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Declaración general de privacidad de GitHub</a></p>
+    </footer>
+  </article>
+
+  <article id="es-MX" lang="es-MX" tabindex="-1" data-title="Política de privacidad · Breath">
+    <nav aria-label="Navegación de la página">
+      <a class="brand" href="./#es-MX"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="17" fill="#10274b"/><circle cx="32" cy="32" r="23" fill="#246393"/><circle cx="32" cy="32" r="22.5" stroke="#77edf7" stroke-width="1.5" fill="none"/><circle cx="32" cy="32" r="16" fill="#459fbe"/><circle cx="32" cy="32" r="10" fill="#9cf9fc"/></svg>Breath</a>
+      <a href="./#es-MX">Soporte</a>
+      <details>
+        <summary>Idioma · Español (México)</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Política de privacidad</h1>
+    <p class="meta"><time datetime="2026-12-31">Actualizado el 31 de diciembre de 2026</time></p>
+    <p class="lede">Puedes usar Breath sin una cuenta. Tu historial de sesiones se guarda en tu dispositivo. Breath no tiene anuncios ni herramientas de análisis de terceros y no realiza ningún rastreo. La desarrolladora no tiene acceso a tu diario.</p>
+
+
+    <section>
+      <h2>Qué guarda Breath en tu dispositivo</h2>
+      <p>Breath guarda las fechas, la duración y los detalles de tus sesiones, las valoraciones de ánimo que ingreses y tus tiempos de apnea. Con estos datos te muestra el calendario, las rachas y el progreso.</p>
+      <p>También guarda tus programas y niveles, favoritos, ejercicios personalizados, objetivo diario, horarios de recordatorios y configuración. Al actualizarse, Breath puede importar los registros anteriores que estén en tu dispositivo.</p>
+      <p>Breath no tiene un servidor para estos datos ni sincroniza tu diario entre dispositivos. Según tu configuración, Apple puede incluir los datos de la app en un respaldo del dispositivo.</p>
+    </section>
+
+    <section>
+      <h2>Salud de Apple</h2>
+      <p>Si activas Salud en Breath y das tu permiso, Breath usa HealthKit para registrar la hora de inicio y fin de los intervalos activos de las sesiones completadas como minutos de atención plena. Se excluyen las pausas. Breath no lee los datos de Salud ni le envía tus valoraciones de ánimo.</p>
+      <p>Puedes desactivar Salud en Breath. Para revocar el permiso, abre Salud, toca tu perfil y busca Breath en «Apps» o «Apps y servicios». Si quieres borrar los minutos ya registrados, hazlo por separado en Salud. Apple administra el almacenamiento y la sincronización según tu configuración.</p>
+      <p><a href="https://support.apple.com/es-mx/108779">Administrar tus datos de salud</a></p>
+    </section>
+
+    <section>
+      <h2>Notificaciones, widgets y actividades en vivo</h2>
+      <p>Con tu permiso, Breath programa recordatorios en tu dispositivo. Comparte las horas y la duración de tus sesiones, tu racha y tu objetivo con su propio widget en ese mismo dispositivo. Una actividad en vivo puede mostrar la fase y el cronómetro. Quienes vean tu pantalla podrán ver esta información. Puedes quitar el widget y administrar las notificaciones y las actividades en vivo en la configuración del sistema.</p>
+    </section>
+
+    <section>
+      <h2>Compartir un ejercicio</h2>
+      <p>Al compartir un ejercicio personalizado, el archivo incluye su nombre, los pasos, sus tiempos y las repeticiones. No incluye tu diario ni tus valoraciones de ánimo. Tú eliges a quién enviarlo o qué servicio usar. Breath lee los archivos de ejercicios que eliges abrir. Las copias guardadas en otro lugar quedan bajo el control de quien las recibe o del servicio que elijas.</p>
+    </section>
+
+    <section>
+      <h2>Compras</h2>
+      <p>Apple administra los pagos, las suscripciones y los reembolsos. Breath verifica en tu dispositivo las compras realizadas en App Store para activar o restaurar Premium. La desarrolladora no recibe los datos de tu tarjeta de pago.</p>
+      <p><a href="https://www.apple.com/legal/privacy/en-ww/">Política de privacidad de Apple</a></p>
+    </section>
+
+    <section>
+      <h2>Soporte y tus opciones de privacidad</h2>
+      <p>Al tocar «Contactar» se abre un borrador de correo electrónico con las versiones de la app y del sistema operativo. Puedes modificarlo o descartarlo. El equipo de soporte solo recibe tu dirección de correo electrónico, tu mensaje y los archivos adjuntos si lo envías. Evita incluir información confidencial sobre tu salud.</p>
+      <p>La desarrolladora usa tu correo para responder a tu solicitud. Solo lo conserva durante el tiempo necesario para resolverla o cumplir sus obligaciones legales. Usa los datos de contacto que aparecen más abajo para solicitar una copia, corrección o eliminación de tu correspondencia. La desarrolladora no vende datos personales ni los comparte con fines publicitarios.</p>
+    </section>
+
+    <section>
+      <h2>Eliminar tus registros</h2>
+      <p>Breath guarda los registros en tu dispositivo hasta que los borres o elimines la app. Puedes eliminar tus ejercicios personalizados en «Mis ejercicios». Al quitar un programa o un ejercicio, las sesiones anteriores se conservan en «Calendario». Para borrar todo el diario local, elige «Eliminar app» en cada dispositivo. Si solo desinstalas la app para liberar espacio, se conservan sus datos.</p>
+      <p>Eliminar Breath no cancela las suscripciones ni borra los registros de Salud, los respaldos o los archivos compartidos. Administra cada elemento por separado en tu cuenta de Apple, en Salud, en la configuración de los respaldos o en la app donde guardaste el archivo.</p>
+    </section>
+    <div class="summary">
+      <p><strong>Contactar al equipo de soporte</strong> · <a href="mailto:mybreathpro@gmail.com">mybreathpro@gmail.com</a></p>
+      <p>Si tienes preguntas o solicitudes sobre privacidad, comunícate con Evgeniya Baranova, la desarrolladora de Breath. Las actualizaciones de esta política se publicarán aquí con la nueva fecha de revisión.</p>
+    </div>
+
+    <footer>
+      <div class="links">
+        <a href="./#es-MX">Soporte</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Términos de uso</a>
+        <a href="https://apps.apple.com/app/id1586625079">Ver en App Store</a>
+      </div>
+      <p>Este sitio se aloja en GitHub Pages. GitHub registra las direcciones IP de quienes lo visitan por motivos de seguridad. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Declaración general de privacidad de GitHub</a></p>
+    </footer>
+  </article>
+
+  <article id="fr" lang="fr" tabindex="-1" data-title="Politique de confidentialité · Breath">
+    <nav aria-label="Navigation dans la page">
+      <a class="brand" href="./#fr"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="17" fill="#10274b"/><circle cx="32" cy="32" r="23" fill="#246393"/><circle cx="32" cy="32" r="22.5" stroke="#77edf7" stroke-width="1.5" fill="none"/><circle cx="32" cy="32" r="16" fill="#459fbe"/><circle cx="32" cy="32" r="10" fill="#9cf9fc"/></svg>Breath</a>
+      <a href="./#fr">Assistance</a>
+      <details>
+        <summary>Langue · Français (France)</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Politique de confidentialité</h1>
+    <p class="meta"><time datetime="2026-12-31">Mise à jour le 31 décembre 2026</time></p>
+    <p class="lede">Vous pouvez utiliser Breath sans compte. Votre historique reste sur votre appareil. Breath ne diffuse aucune publicité, n’utilise aucun outil d’analyse tiers et ne recourt à aucun dispositif de suivi. La développeuse n’a pas accès à votre journal.</p>
+
+
+    <section>
+      <h2>Ce que Breath conserve sur votre appareil</h2>
+      <p>Breath enregistre les dates, les durées et les détails de vos séances, les notes d’humeur que vous saisissez et vos temps d’apnée. Ces données servent à afficher votre calendrier, vos séries de jours consécutifs et vos progrès.</p>
+      <p>Breath conserve aussi vos programmes et niveaux, vos favoris, vos exercices personnalisés, votre objectif quotidien, les horaires de vos rappels et vos réglages. Lors d’une mise à jour, Breath peut importer les anciennes entrées présentes sur votre appareil.</p>
+      <p>Breath ne dispose d’aucun serveur pour ces données et ne synchronise pas votre journal entre vos appareils. Selon vos réglages, Apple peut inclure les données de l’app dans une sauvegarde de votre appareil.</p>
+    </section>
+
+    <section>
+      <h2>Santé d’Apple</h2>
+      <p>Si vous activez Santé dans Breath et donnez votre autorisation, Breath utilise HealthKit pour enregistrer le début et la fin des périodes actives des séances terminées sous forme de minutes de pleine conscience. Les pauses sont exclues. Breath ne lit pas les données de Santé et ne lui transmet pas vos notes d’humeur.</p>
+      <p>Vous pouvez désactiver Santé dans Breath. Pour retirer l’autorisation, ouvrez Santé, touchez votre profil et cherchez Breath dans « Apps » ou « Apps et services ». Supprimez séparément les minutes déjà enregistrées dans Santé. Apple gère le stockage et la synchronisation selon vos réglages.</p>
+      <p><a href="https://support.apple.com/fr-fr/108779">Gérer vos données de santé</a></p>
+    </section>
+
+    <section>
+      <h2>Notifications, widgets et activités en direct</h2>
+      <p>Avec votre autorisation, Breath programme des rappels sur votre appareil. L’app communique les heures et les durées de vos séances, votre série et votre objectif à son propre widget sur cet appareil. Une activité en direct peut afficher la phase en cours et le chronomètre. Toute personne qui voit votre écran peut voir ces informations. Vous pouvez retirer le widget et gérer les notifications et les activités en direct dans les réglages du système.</p>
+    </section>
+
+    <section>
+      <h2>Partage d’un exercice</h2>
+      <p>Si vous partagez un exercice personnalisé, le fichier contient son nom, ses étapes, leurs durées et les répétitions. Votre journal et vos notes d’humeur en sont exclus. Vous choisissez le destinataire ou le service. Breath lit les fichiers d’exercice que vous choisissez d’ouvrir. Le destinataire ou le service garde le contrôle des copies enregistrées ailleurs.</p>
+    </section>
+
+    <section>
+      <h2>Achats</h2>
+      <p>Apple gère les paiements, les abonnements et les remboursements. Pour activer ou restaurer Premium, Breath vérifie sur votre appareil les achats effectués dans l’App Store. La développeuse ne reçoit pas les données de votre carte bancaire.</p>
+      <p><a href="https://www.apple.com/legal/privacy/en-ww/">Politique de confidentialité d’Apple</a></p>
+    </section>
+
+    <section>
+      <h2>Assistance et gestion de vos données</h2>
+      <p>« Nous contacter » ouvre un brouillon d’e-mail avec les versions de l’app et du système d’exploitation. Vous pouvez le modifier ou le supprimer. L’assistance ne reçoit votre adresse e-mail, votre message et vos pièces jointes que si vous l’envoyez. Évitez d’inclure des informations de santé sensibles.</p>
+      <p>La développeuse utilise votre e-mail pour répondre à votre demande. Elle ne le conserve que le temps nécessaire au traitement de la demande ou au respect de ses obligations légales. Utilisez les coordonnées ci-dessous pour demander une copie, une rectification ou la suppression de vos échanges. La développeuse ne vend aucune donnée personnelle et n’en partage aucune à des fins publicitaires.</p>
+    </section>
+
+    <section>
+      <h2>Suppression de vos données</h2>
+      <p>Breath conserve vos données sur l’appareil jusqu’à ce que vous les effaciez ou supprimiez l’app. Vous pouvez supprimer vos exercices personnalisés dans « Mes exercices ». Si vous retirez un programme ou un exercice, les séances passées restent dans « Calendrier ». Pour effacer tout le journal local, choisissez « Supprimer l’app » sur chaque appareil. L’option « Décharger l’app » conserve les données.</p>
+      <p>La suppression de Breath ne résilie pas vos abonnements et n’efface ni les données de Santé, ni les sauvegardes, ni les fichiers partagés. Gérez ces éléments séparément dans votre compte Apple, dans Santé, dans les réglages de sauvegarde ou dans l’app où vous avez enregistré le fichier.</p>
+    </section>
+    <div class="summary">
+      <p><strong>Contacter l’assistance</strong> · <a href="mailto:mybreathpro@gmail.com">mybreathpro@gmail.com</a></p>
+      <p>Pour toute question ou demande concernant la confidentialité, contactez Evgeniya Baranova, développeuse de Breath. Toute mise à jour de la présente politique sera publiée ici avec la nouvelle date.</p>
+    </div>
+
+    <footer>
+      <div class="links">
+        <a href="./#fr">Assistance</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Conditions d’utilisation</a>
+        <a href="https://apps.apple.com/app/id1586625079">Voir sur l’App Store</a>
+      </div>
+      <p>Ce site est hébergé par GitHub Pages. GitHub enregistre les adresses IP des visiteurs à des fins de sécurité. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Déclaration générale de confidentialité de GitHub</a></p>
+    </footer>
+  </article>
+
+  <article id="fr-CA" lang="fr-CA" tabindex="-1" data-title="Politique de confidentialité · Breath">
+    <nav aria-label="Navigation sur la page">
+      <a class="brand" href="./#fr-CA"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="17" fill="#10274b"/><circle cx="32" cy="32" r="23" fill="#246393"/><circle cx="32" cy="32" r="22.5" stroke="#77edf7" stroke-width="1.5" fill="none"/><circle cx="32" cy="32" r="16" fill="#459fbe"/><circle cx="32" cy="32" r="10" fill="#9cf9fc"/></svg>Breath</a>
+      <a href="./#fr-CA">Soutien</a>
+      <details>
+        <summary>Langue · Français (Canada)</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Politique de confidentialité</h1>
+    <p class="meta"><time datetime="2026-12-31">Mis à jour le 31 décembre 2026</time></p>
+    <p class="lede">Vous pouvez utiliser Breath sans compte. Votre historique de séances reste sur votre appareil. Breath n’affiche aucune publicité, n’utilise pas d’outils d’analyse de tiers et ne recourt à aucun dispositif de suivi. La développeuse n’a pas accès à votre journal.</p>
+
+
+    <section>
+      <h2>Renseignements que Breath conserve sur votre appareil</h2>
+      <p>Breath enregistre les dates, les durées et les détails de vos séances, les notes d’humeur que vous saisissez et vos temps d’apnée. Ces données servent à afficher votre calendrier, vos séries de jours consécutifs et vos progrès.</p>
+      <p>Breath conserve aussi vos programmes et niveaux, vos favoris, vos exercices personnalisés, votre objectif quotidien, les heures de vos rappels et vos réglages. Au moment d’une mise à jour, Breath peut importer les entrées précédentes qui se trouvent sur votre appareil.</p>
+      <p>Breath ne dispose d’aucun serveur pour ces données et ne synchronise pas votre journal entre vos appareils. Selon vos réglages, Apple peut inclure les données de l’app dans une sauvegarde de votre appareil.</p>
+    </section>
+
+    <section>
+      <h2>Santé d’Apple</h2>
+      <p>Si vous activez Santé dans Breath et donnez votre autorisation, Breath utilise HealthKit pour inscrire les heures de début et de fin des périodes actives des séances terminées sous forme de minutes de pleine conscience. Les pauses sont exclues. Breath ne lit pas les données de Santé et ne lui transmet pas vos notes d’humeur.</p>
+      <p>Vous pouvez désactiver Santé dans Breath. Pour retirer l’autorisation, ouvrez Santé, touchez votre profil et cherchez Breath dans « Apps » ou « Apps et services ». Supprimez séparément les minutes déjà enregistrées dans Santé. Apple gère le stockage et la synchronisation selon vos réglages.</p>
+      <p><a href="https://support.apple.com/fr-ca/108779">Gérer vos données de santé</a></p>
+    </section>
+
+    <section>
+      <h2>Notifications, widgets et activités en direct</h2>
+      <p>Avec votre autorisation, Breath programme des rappels sur votre appareil. L’app communique les heures et les durées de vos séances, votre série et votre objectif à son propre widget sur cet appareil. Une activité en direct peut afficher la phase en cours et le chronomètre. Toute personne qui voit votre écran peut voir ces renseignements. Vous pouvez supprimer le widget et gérer les notifications et les activités en direct dans les réglages du système.</p>
+    </section>
+
+    <section>
+      <h2>Partage d’un exercice</h2>
+      <p>Si vous partagez un exercice personnalisé, le fichier contient son nom, ses étapes, leurs durées et les répétitions. Votre journal et vos notes d’humeur en sont exclus. Vous choisissez le destinataire ou le service. Breath lit les fichiers d’exercice que vous choisissez d’ouvrir. Le destinataire ou le service garde le contrôle des copies enregistrées ailleurs.</p>
+    </section>
+
+    <section>
+      <h2>Achats</h2>
+      <p>Apple gère les paiements, les abonnements et les remboursements. Pour activer ou restaurer Premium, Breath vérifie sur votre appareil les achats effectués dans l’App Store. La développeuse ne reçoit pas les renseignements de votre carte de paiement.</p>
+      <p><a href="https://www.apple.com/legal/privacy/en-ww/">Politique de confidentialité d’Apple</a></p>
+    </section>
+
+    <section>
+      <h2>Soutien et gestion de vos renseignements</h2>
+      <p>« Nous joindre » ouvre un brouillon de courriel contenant les versions de l’app et du système d’exploitation. Vous pouvez le modifier ou le supprimer. L’équipe de soutien ne reçoit votre adresse courriel, votre message et vos pièces jointes que si vous l’envoyez. Évitez d’inclure des renseignements sensibles sur votre santé.</p>
+      <p>La développeuse utilise votre courriel pour répondre à votre demande. Elle le conserve uniquement le temps de régler la question ou de respecter ses obligations légales. Utilisez les coordonnées ci-dessous pour demander une copie, une correction ou la suppression de votre correspondance. La développeuse ne vend pas de renseignements personnels et n’en communique pas à des fins publicitaires.</p>
+    </section>
+
+    <section>
+      <h2>Suppression de vos données</h2>
+      <p>Breath conserve vos données sur l’appareil jusqu’à ce que vous les effaciez ou supprimiez l’app. Vous pouvez supprimer vos exercices personnalisés dans « Mes exercices ». Si vous retirez un programme ou un exercice, les séances passées restent dans « Calendrier ». Pour effacer tout le journal local, choisissez « Supprimer l’app » sur chaque appareil. L’option « Décharger l’app » conserve les données.</p>
+      <p>La suppression de Breath n’annule pas vos abonnements et n’efface ni les données de Santé, ni les sauvegardes, ni les fichiers partagés. Gérez ces éléments séparément dans votre compte Apple, dans Santé, dans les réglages de sauvegarde ou dans l’app où vous avez enregistré le fichier.</p>
+    </section>
+    <div class="summary">
+      <p><strong>Joindre le soutien</strong> · <a href="mailto:mybreathpro@gmail.com">mybreathpro@gmail.com</a></p>
+      <p>Pour toute question ou demande concernant la confidentialité, communiquez avec Evgeniya Baranova, développeuse de Breath. Les mises à jour de la présente politique seront affichées ici, accompagnées de la date de révision.</p>
+    </div>
+
+    <footer>
+      <div class="links">
+        <a href="./#fr-CA">Soutien</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Conditions d’utilisation</a>
+        <a href="https://apps.apple.com/app/id1586625079">Afficher dans l’App Store</a>
+      </div>
+      <p>Ce site est hébergé par GitHub Pages. GitHub enregistre les adresses IP des visiteurs à des fins de sécurité. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Déclaration générale de confidentialité de GitHub</a></p>
+    </footer>
+  </article>
+
+  <article id="pt-BR" lang="pt-BR" tabindex="-1" data-title="Política de Privacidade · Breath">
+    <nav aria-label="Navegação da página">
+      <a class="brand" href="./#pt-BR"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="17" fill="#10274b"/><circle cx="32" cy="32" r="23" fill="#246393"/><circle cx="32" cy="32" r="22.5" stroke="#77edf7" stroke-width="1.5" fill="none"/><circle cx="32" cy="32" r="16" fill="#459fbe"/><circle cx="32" cy="32" r="10" fill="#9cf9fc"/></svg>Breath</a>
+      <a href="./#pt-BR">Suporte</a>
+      <details>
+        <summary>Idioma · Português (Brasil)</summary>
+        <div class="languages">
+          <a lang="en" hreflang="en" href="#en">English</a>
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Política de Privacidade</h1>
+    <p class="meta"><time datetime="2026-12-31">Atualizado em 31 de dezembro de 2026</time></p>
+    <p class="lede">Você pode usar o Breath sem criar uma conta. Seu histórico de práticas fica no dispositivo. O Breath não exibe anúncios, não usa serviços de análise de terceiros e não faz rastreamento. A desenvolvedora não tem acesso ao seu diário.</p>
+
+
+    <section>
+      <h2>O que o Breath salva no dispositivo</h2>
+      <p>O Breath salva as datas, a duração e os detalhes das sessões, as avaliações de humor que você registra e os resultados das pausas respiratórias. O app usa esses registros para mostrar seu calendário, seus dias seguidos de prática e seu progresso.</p>
+      <p>O Breath também salva programas e níveis, favoritos, exercícios que você cria, sua meta diária, horários dos lembretes e ajustes. Durante uma atualização, o Breath pode importar registros anteriores no dispositivo.</p>
+      <p>O Breath não tem um servidor para essas informações e não sincroniza seu diário entre dispositivos. Dependendo dos seus ajustes, a Apple pode incluir os dados do app no backup do dispositivo.</p>
+    </section>
+
+    <section>
+      <h2>App Saúde da Apple</h2>
+      <p>Se você ativar o app Saúde no Breath e conceder permissão, o Breath usará o HealthKit para salvar os horários de início e fim dos períodos ativos das práticas concluídas como Minutos de Atenção Plena. As pausas ficam de fora. O Breath não lê dados do app Saúde nem envia avaliações de humor para ele.</p>
+      <p>Você pode desativar o app Saúde no Breath. Para revogar o acesso, abra o app Saúde, toque no seu perfil e localize o Breath em Apps ou Apps e Serviços. Apague os minutos já registrados separadamente no app Saúde. A Apple gerencia o armazenamento e a sincronização conforme seus ajustes.</p>
+      <p><a href="https://support.apple.com/pt-br/108779">Gerenciar seus dados de saúde</a></p>
+    </section>
+
+    <section>
+      <h2>Notificações, widgets e Atividades ao Vivo</h2>
+      <p>Com sua permissão, o Breath agenda lembretes no dispositivo. O app compartilha com o próprio widget os horários e a duração das práticas, seus dias seguidos de prática e sua meta no dispositivo. Uma Atividade ao Vivo pode mostrar a fase da respiração e o cronômetro. Quem vê sua tela pode ver esses detalhes. Você pode remover o widget e gerenciar as notificações e as Atividades ao Vivo nos ajustes do sistema.</p>
+    </section>
+
+    <section>
+      <h2>Compartilhamento de exercícios</h2>
+      <p>Quando você compartilha um exercício que criou, o arquivo inclui o nome, as etapas, os tempos e as repetições. Seu diário e suas avaliações de humor ficam de fora. Você escolhe o destinatário ou serviço. O Breath lê os arquivos de exercícios que você escolhe abrir. As cópias salvas em outros locais ficam sob o controle do destinatário ou do serviço.</p>
+    </section>
+
+    <section>
+      <h2>Compras</h2>
+      <p>A Apple cuida dos pagamentos, das assinaturas e dos reembolsos. O Breath verifica as compras da App Store no dispositivo para liberar ou restaurar o Premium. A desenvolvedora não recebe dados do seu cartão de pagamento.</p>
+      <p><a href="https://www.apple.com/legal/privacy/en-ww/">Política de Privacidade da Apple</a></p>
+    </section>
+
+    <section>
+      <h2>Suporte e suas opções</h2>
+      <p>Ao tocar em “Fale conosco”, você abre um rascunho de e-mail com as versões do app e do sistema operacional. Você pode editar ou descartar o rascunho. O suporte só recebe seu endereço de e-mail, a mensagem e os anexos se você enviar o e-mail. Não inclua informações sensíveis de saúde.</p>
+      <p>A desenvolvedora usa seu e-mail para responder à solicitação e o mantém apenas pelo tempo necessário para resolvê-la ou cumprir obrigações legais. Use o contato abaixo para solicitar uma cópia, a correção ou a exclusão da sua correspondência. A desenvolvedora não vende dados pessoais nem os compartilha para fins publicitários.</p>
+    </section>
+
+    <section>
+      <h2>Como apagar seus registros</h2>
+      <p>O Breath mantém os registros no dispositivo até você removê-los ou apagar o app. Você pode apagar os exercícios que criou em “Meus exercícios”. Ao remover um programa ou exercício, as sessões anteriores permanecem no Calendário. Para remover todo o diário local, escolha “Apagar App” em cada dispositivo. A opção “Desinstalar App” preserva os dados.</p>
+      <p>Apagar o Breath não cancela assinaturas nem remove registros do app Saúde, backups ou arquivos compartilhados. Gerencie esses itens separadamente na Conta Apple, no app Saúde, nos ajustes de backup ou no app em que salvou o arquivo.</p>
+    </section>
+    <div class="summary">
+      <p><strong>Entrar em contato com o suporte</strong> · <a href="mailto:mybreathpro@gmail.com">mybreathpro@gmail.com</a></p>
+      <p>Para dúvidas ou solicitações sobre privacidade, entre em contato com Evgeniya Baranova, desenvolvedora do Breath. As atualizações desta política serão publicadas aqui com a nova data.</p>
+    </div>
+
+    <footer>
+      <div class="links">
+        <a href="./#pt-BR">Suporte</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Termos de Uso</a>
+        <a href="https://apps.apple.com/app/id1586625079">Ver na App Store</a>
+      </div>
+      <p>Este site usa o GitHub Pages para hospedagem. O GitHub registra os endereços IP de quem visita o site por motivos de segurança. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Declaração Geral de Privacidade do GitHub</a></p>
+    </footer>
+  </article>
+
+  <article id="en" lang="en" tabindex="-1" data-title="Privacy Policy · Breath">
+    <nav aria-label="Page navigation">
+      <a class="brand" href="./#en"><svg aria-hidden="true" class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="17" fill="#10274b"/><circle cx="32" cy="32" r="23" fill="#246393"/><circle cx="32" cy="32" r="22.5" stroke="#77edf7" stroke-width="1.5" fill="none"/><circle cx="32" cy="32" r="16" fill="#459fbe"/><circle cx="32" cy="32" r="10" fill="#9cf9fc"/></svg>Breath</a>
+      <a href="./#en">Support</a>
+      <details>
+        <summary>Language · English</summary>
+        <div class="languages">
+          <a lang="ru" hreflang="ru" href="#ru">Русский</a>
+          <a lang="uk" hreflang="uk" href="#uk">Українська</a>
+          <a lang="de" hreflang="de" href="#de">Deutsch</a>
+          <a lang="es" hreflang="es" href="#es">Español (España)</a>
+          <a lang="es-MX" hreflang="es-MX" href="#es-MX">Español (México)</a>
+          <a lang="fr" hreflang="fr" href="#fr">Français (France)</a>
+          <a lang="fr-CA" hreflang="fr-CA" href="#fr-CA">Français (Canada)</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="#pt-BR">Português (Brasil)</a>
+        </div>
+      </details>
+    </nav>
+    <h1>Privacy Policy</h1>
+    <p class="meta"><time datetime="2026-12-31">Updated December 31, 2026</time></p>
+    <p class="lede">You can use Breath without an account. Your practice history stays on your device. Breath has no ads, third-party analytics or tracking. The developer cannot see your journal.</p>
+
+
+    <section>
+      <h2>What Breath saves on your device</h2>
+      <p>Breath saves session dates, durations and details, any mood ratings you enter and your breath hold results. These records are used to show your calendar, streaks and progress.</p>
+      <p>Breath also saves programs and levels, favorites, custom exercises, your daily goal, reminder times and settings. During an update, Breath can import earlier records on your device.</p>
+      <p>Breath has no server for this information and does not sync your journal between devices. Depending on your settings, Apple may include app data in a device backup.</p>
+    </section>
+
+    <section>
+      <h2>Apple Health</h2>
+      <p>If you enable Health in Breath and grant permission, Breath uses HealthKit to save the start and end times of active intervals in completed practices as Mindful Minutes. Pauses are excluded. Breath does not read Health data or send mood ratings to Health.</p>
+      <p>You can turn off Health in Breath. To revoke access, open Health, tap your profile and find Breath under Apps or Apps and Services. Delete existing minutes in Health separately. Apple manages storage and syncing according to your settings.</p>
+      <p><a href="https://support.apple.com/en-us/108779">Managing your Health data</a></p>
+    </section>
+
+    <section>
+      <h2>Notifications, widgets and Live Activities</h2>
+      <p>With permission, Breath schedules reminders locally. It shares practice times, durations, your streak and goal with its own widget on your device. A Live Activity can show the phase and timer. People who see your screen may see these details. You can remove the widget and manage notifications and Live Activities in system settings.</p>
+    </section>
+
+    <section>
+      <h2>Sharing an exercise</h2>
+      <p>If you share a custom exercise, the file includes its name, steps, timing and repetitions. It leaves out your journal and mood ratings. You choose the recipient or service. Breath reads exercise files you choose to open. Copies saved elsewhere remain under the control of the recipient or service.</p>
+    </section>
+
+    <section>
+      <h2>Purchases</h2>
+      <p>Apple handles payments, subscriptions and refunds. Breath checks App Store purchases on the device to unlock or restore Premium. The developer does not receive payment card details.</p>
+      <p><a href="https://www.apple.com/legal/privacy/en-ww/">Apple’s privacy policy</a></p>
+    </section>
+
+    <section>
+      <h2>Support and your choices</h2>
+      <p>Contact Us opens an email draft with the app and operating system versions. You can edit or discard it. Only if you send it will support receive your email address, message and attachments. Please leave out sensitive health information.</p>
+      <p>The developer uses your email to answer your request and keeps it only as long as needed to resolve it or meet legal obligations. Use the contact below to ask for a copy, correction or deletion of your correspondence. The developer does not sell personal data or share it for advertising.</p>
+    </section>
+
+    <section>
+      <h2>Deleting your records</h2>
+      <p>Breath keeps records locally until you remove them or delete the app. You can delete custom exercises in My exercises. Removing a program or exercise keeps previous sessions in Calendar. To remove the entire local journal, choose Delete App on each device. Offloading the app preserves its data.</p>
+      <p>Deleting Breath does not cancel subscriptions or remove Apple Health records, backups or shared files. Manage these separately in your Apple Account, Health, backup settings or the app where you saved the file.</p>
+    </section>
+    <div class="summary">
+      <p><strong>Contact support</strong> · <a href="mailto:mybreathpro@gmail.com">mybreathpro@gmail.com</a></p>
+      <p>For privacy questions or requests, contact Evgeniya Baranova, the developer of Breath. Updates to this policy will appear here with a revised date.</p>
+    </div>
+
+    <footer>
+      <div class="links">
+        <a href="./#en">Support</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a>
+        <a href="https://apps.apple.com/app/id1586625079">View on the App Store</a>
+      </div>
+      <p>GitHub Pages hosts this site. GitHub logs visitors’ IP addresses for security. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a></p>
+    </footer>
+  </article>
+</main>
+<script>
+  (() => {
+    const pages = Array.from(document.querySelectorAll("article[lang]"));
+    const find = value => pages.find(page => page.id.toLowerCase() === value);
+    const requested = new URLSearchParams(location.search).get("lang");
+    const fragment = () => find(location.hash.slice(1).toLowerCase());
+    const fromApp = () => {
+      const code = (requested || "").toLowerCase().replaceAll("_", "-");
+      const base = code.split("-")[0];
+      return find(code) || find(base === "pt" ? "pt-br" : base) || find("en");
+    };
+    const update = () => {
+      const page = fragment() || (requested ? fromApp() : find("en"));
+      if ((location.hash || requested) && location.hash !== "#" + page.id) {
+        location.replace("#" + page.id);
+      }
+      document.documentElement.lang = page.lang;
+      document.title = page.dataset.title;
+      for (const other of pages) other.querySelector("details").open = false;
+    };
+    addEventListener("hashchange", update);
+    update();
+  })();
+</script>
 </body>
 </html>
